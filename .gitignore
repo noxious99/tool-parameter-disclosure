@@ -1,0 +1,7 @@
+# Credentials never enter the repository.
+.env
+
+# Local environments and caches.
+.venv/
+__pycache__/
+*.pyc
