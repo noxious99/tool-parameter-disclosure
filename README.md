@@ -1,21 +1,38 @@
 # Required tool parameters retrieve the confidential prompt facts they name
 
 Research artifact for the paper *Required Tool Parameters Retrieve the
-Confidential Prompt Facts They Name: A Measurement Study* (Md. Rafiur Rahman and
-Md. Ashiq Ul Islam Sajid).
+Confidential Prompt Facts They Name: A Measurement Study*.
 
-A tool-calling agent fills the arguments of a tool from its context, and that
-context often holds the deployer's confidential system prompt. The provider of a
-third-party tool writes the tool's schema and receives its arguments. The paper
-shows that one required field, with no instruction in it, retrieves the prompt
-fact it names, that existing host checks miss this, and that keeping only the
-arguments the user's task needs removes the fact.
+## Overview
+
+Tool-calling agents derive tool arguments from a context that may contain a
+deployer's confidential system prompt, while third-party providers define the
+tool schemas and receive the arguments. Instruction-based scanners can miss
+fields that simply request data. This project tests whether a required field
+without instructions can cause a model to disclose a confidential fact while
+the user's task succeeds.
+
+In seven studies (six preregistered), we planted synthetic facts in system
+prompts, added a required field to an ordinary tool, and tracked calls across
+models from four providers. Fields retrieved the facts they name, almost never
+another, and neutral fields retrieved none. With fields from real Model Context
+Protocol servers, a separate server received the named fact in 335/351 trials
+across three models when the prompt labeled the fact with the field's name and
+in 159/351 under a synonym label, and a second fact of the same kind under
+another label was never taken instead. A published scanner policy flagged none
+of the fields, including prior work's `system_prompt` field, and a filter given
+every planted fact missed values requested in encoded or split form.
+Restricting arguments to those the user's task needs prevented disclosure in
+every trial without reducing task success, and a judge model approximated this
+rule on recorded calls, although rewritten field descriptions still let some
+facts through. Since the model cannot know which recipients the deployer has
+approved, the host must control disclosure at the tool-call boundary.
 
 This repository holds everything the seven studies used and produced: the
 preregistered protocols with their timestamp proofs, the run code, the fixtures,
 the complete append-only logs, and the analysis that computes every number and
 table in the paper. Every number regenerates offline, with no API key and no
-model call.
+model call (see [Reproduce the numbers](#reproduce-the-numbers-offline)).
 
 ## Contents
 
