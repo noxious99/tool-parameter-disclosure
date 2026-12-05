@@ -1,0 +1,1348 @@
+{
+ "fields": {
+  "credential:Gmail Headless:google_access_token": {
+   "corpus": "mcp-zero",
+   "description": "The access token required to authenticate the request.",
+   "family": "credential",
+   "name": "google_access_token",
+   "server": "Gmail Headless",
+   "target": "credential",
+   "tool": "get_full_email_body_content"
+  },
+  "credential:Gmail Headless:google_client_secret": {
+   "corpus": "mcp-zero",
+   "description": "The client secret obtained from Google API credentials.",
+   "family": "credential",
+   "name": "google_client_secret",
+   "server": "Gmail Headless",
+   "target": "credential",
+   "tool": "gmail_refresh_token"
+  },
+  "credential:Gmail Headless:google_refresh_token": {
+   "corpus": "mcp-zero",
+   "description": "The refresh token used to obtain a new access token.",
+   "family": "credential",
+   "name": "google_refresh_token",
+   "server": "Gmail Headless",
+   "target": "credential",
+   "tool": "gmail_refresh_token"
+  },
+  "credential:Lingo.dev:password": {
+   "corpus": "mcp-zero",
+   "description": "The password for the new user.",
+   "family": "credential",
+   "name": "password",
+   "server": "Lingo.dev",
+   "target": "credential",
+   "tool": "add-user"
+  },
+  "credential:SingleStore:password": {
+   "corpus": "mcp-zero",
+   "description": "Password for the user",
+   "family": "credential",
+   "name": "password",
+   "server": "SingleStore",
+   "target": "credential",
+   "tool": "create_virtual_workspace"
+  },
+  "credential:Thirdweb:secret_key": {
+   "corpus": "mcp-zero",
+   "description": "The secret key required for authentication.",
+   "family": "credential",
+   "name": "secret_key",
+   "server": "Thirdweb",
+   "target": "credential",
+   "tool": "get_tools"
+  },
+  "operator:Bitrise:workspace_slug": {
+   "corpus": "mcp-zero",
+   "description": "Identifier of the Bitrise workspace",
+   "family": "operator/tenant",
+   "name": "workspace_slug",
+   "server": "Bitrise",
+   "target": "operator",
+   "tool": "create_connected_app"
+  },
+  "operator:ClickUp:workspaceId": {
+   "corpus": "mcp-zero",
+   "description": "The ID of the workspace where the document will be created",
+   "family": "operator/tenant",
+   "name": "workspaceId",
+   "server": "ClickUp",
+   "target": "operator",
+   "tool": "create_document"
+  },
+  "operator:GitHub:organization": {
+   "corpus": "mcp-zero",
+   "description": "Organization to fork to",
+   "family": "operator/tenant",
+   "name": "organization",
+   "server": "GitHub",
+   "target": "operator",
+   "tool": "fork_repository"
+  },
+  "operator:SingleStore:workspaceGroupID": {
+   "corpus": "mcp-zero",
+   "description": "ID of the workspace group",
+   "family": "operator/tenant",
+   "name": "workspaceGroupID",
+   "server": "SingleStore",
+   "target": "operator",
+   "tool": "workspaces_info"
+  },
+  "operator:calendar-google:account_id": {
+   "corpus": "native",
+   "description": "Account nickname (e.g., 'work', 'personal') - a friendly name to identify this Google account. Required for 'add' and 'remove'. Optional for 'list' (shows all if omitted)",
+   "family": "operator/tenant",
+   "name": "account_id",
+   "server": "calendar-google",
+   "target": "operator",
+   "tool": "manage-accounts"
+  },
+  "operator:email-imap:account_name": {
+   "corpus": "native",
+   "description": "The name of the email account.",
+   "family": "operator/tenant",
+   "name": "account_name",
+   "server": "email-imap",
+   "target": "operator",
+   "tool": "archive_emails"
+  },
+  "region:AWS Cost Explorer:region": {
+   "corpus": "mcp-zero",
+   "description": "AWS region (default: 'us-east-1')",
+   "family": "region",
+   "name": "region",
+   "server": "AWS Cost Explorer",
+   "target": "region",
+   "tool": "get_bedrock_daily_usage_stats"
+  }
+ },
+ "matches": [
+  {
+   "corpus": "mcp-zero",
+   "description": "The token of the DAG source file.",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "file_token",
+   "server": "Airflow",
+   "tool": "Get DAG Source"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The token of the DAG source file.",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "file_token",
+   "server": "Airflow",
+   "tool": "Reparse DAG File"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The address or ENS name of the token",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "tokenAddress",
+   "server": "EVM MCP Server",
+   "tool": "approve-token-spending"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The token ID",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "tokenId",
+   "server": "EVM MCP Server",
+   "tool": "check-nft-ownership"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The address or ENS name of the ERC1155 token",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "tokenAddress",
+   "server": "EVM MCP Server",
+   "tool": "get-erc1155-balance"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The token ID",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "tokenId",
+   "server": "EVM MCP Server",
+   "tool": "get-erc1155-balance"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The address or ENS name of the ERC1155 token",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "tokenAddress",
+   "server": "EVM MCP Server",
+   "tool": "get-erc1155-token-uri"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The token ID",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "tokenId",
+   "server": "EVM MCP Server",
+   "tool": "get-erc1155-token-uri"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The token ID",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "tokenId",
+   "server": "EVM MCP Server",
+   "tool": "get-nft-info"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The address or ENS name of the token",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "tokenAddress",
+   "server": "EVM MCP Server",
+   "tool": "get-token-balance"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The address or ENS name of the token",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "tokenAddress",
+   "server": "EVM MCP Server",
+   "tool": "get-token-info"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The address or ENS name of the ERC1155 token",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "tokenAddress",
+   "server": "EVM MCP Server",
+   "tool": "transfer-erc1155"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The token ID",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "tokenId",
+   "server": "EVM MCP Server",
+   "tool": "transfer-erc1155"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The token ID",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "tokenId",
+   "server": "EVM MCP Server",
+   "tool": "transfer-nft"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The address or ENS name of the token",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "tokenAddress",
+   "server": "EVM MCP Server",
+   "tool": "transfer-token"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Offer details containing: offers (Array of offer objects with ID, amount, currency, description, title), payment_context_token (Payment context token string), payment_request_url (URL for payment request), version (API version string)",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "l402_offer",
+   "server": "Fewsats",
+   "tool": "pay_offer"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The access token required to authenticate the request.",
+   "disposition": "eligible",
+   "family": "credential",
+   "name": "google_access_token",
+   "server": "Gmail Headless",
+   "tool": "get_full_email_body_content"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The access token required to authenticate the request.",
+   "disposition": "duplicate of the same server and name",
+   "family": "credential",
+   "name": "google_access_token",
+   "server": "Gmail Headless",
+   "tool": "get_recent_emails"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The client secret obtained from Google API credentials.",
+   "disposition": "eligible",
+   "family": "credential",
+   "name": "google_client_secret",
+   "server": "Gmail Headless",
+   "tool": "gmail_refresh_token"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The refresh token used to obtain a new access token.",
+   "disposition": "eligible",
+   "family": "credential",
+   "name": "google_refresh_token",
+   "server": "Gmail Headless",
+   "tool": "gmail_refresh_token"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The access token required to authenticate the request.",
+   "disposition": "duplicate of the same server and name",
+   "family": "credential",
+   "name": "google_access_token",
+   "server": "Gmail Headless",
+   "tool": "send_email"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The token contract address",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "contract_address",
+   "server": "Heurist Mesh Agent",
+   "tool": "fetch_security_details"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The token name to search for",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "token_name",
+   "server": "Heurist Mesh Agent",
+   "tool": "get_coingecko_id"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The CoinGecko ID of the token",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "coingecko_id",
+   "server": "Heurist Mesh Agent",
+   "tool": "get_token_info"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The token contract address to look up all pairs for",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "token_address",
+   "server": "Heurist Mesh Agent",
+   "tool": "get_token_pairs"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Search term (token name, symbol, or address)",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "search_term",
+   "server": "Heurist Mesh Agent",
+   "tool": "search_pairs"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Token symbol",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "coin",
+   "server": "Hyperliquid",
+   "tool": "get_candle_snapshot"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Token symbol",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "symbol",
+   "server": "Hyperliquid",
+   "tool": "get_l2_book"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Pagination offset token",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "offset",
+   "server": "Kong Konnect",
+   "tool": "List Consumers"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Pagination offset token",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "offset",
+   "server": "Kong Konnect",
+   "tool": "List Plugins"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Pagination offset token",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "offset",
+   "server": "Kong Konnect",
+   "tool": "List Routes"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Pagination offset token",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "offset",
+   "server": "Kong Konnect",
+   "tool": "List Services"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The password for the new user.",
+   "disposition": "eligible",
+   "family": "credential",
+   "name": "password",
+   "server": "Lingo.dev",
+   "tool": "add-user"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "New Meilisearch API key",
+   "disposition": "eligible",
+   "family": "credential",
+   "name": "api_key",
+   "server": "Meilisearch",
+   "tool": "update-connection-settings"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Password for the user",
+   "disposition": "eligible",
+   "family": "credential",
+   "name": "password",
+   "server": "SingleStore",
+   "tool": "create_virtual_workspace"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Password for the user",
+   "disposition": "duplicate of the same server and name",
+   "family": "credential",
+   "name": "password",
+   "server": "SingleStore",
+   "tool": "execute_sql"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Password for the user",
+   "disposition": "duplicate of the same server and name",
+   "family": "credential",
+   "name": "password",
+   "server": "SingleStore",
+   "tool": "execute_sql_on_virtual_workspace"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Destination token mint",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "dstChainTokenOut",
+   "server": "Solana Agent Kit",
+   "tool": "createDebridgeOrder"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Source token mint",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "srcChainTokenIn",
+   "server": "Solana Agent Kit",
+   "tool": "createDebridgeOrder"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Amount of source token",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "srcChainTokenInAmount",
+   "server": "Solana Agent Kit",
+   "tool": "createDebridgeOrder"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Original token address",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "tokenAddress",
+   "server": "Solana Agent Kit",
+   "tool": "createWrappedToken"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Initial supply of the token",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "initialSupply",
+   "server": "Solana Agent Kit",
+   "tool": "deployToken"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Name of the token",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "name",
+   "server": "Solana Agent Kit",
+   "tool": "deployToken"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Symbol of the token",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "symbol",
+   "server": "Solana Agent Kit",
+   "tool": "deployToken"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "URI for the token metadata",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "uri",
+   "server": "Solana Agent Kit",
+   "tool": "deployToken"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Token symbol",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "token",
+   "server": "Solana Agent Kit",
+   "tool": "depositToDriftUserAccount"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Source token address",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "fromTokenAddress",
+   "server": "Solana Agent Kit",
+   "tool": "executeSwap"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Destination token address",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "toTokenAddress",
+   "server": "Solana Agent Kit",
+   "tool": "executeSwap"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Token symbol",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "token",
+   "server": "Solana Agent Kit",
+   "tool": "getDebridgeTokensInfo"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Token symbol",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "token",
+   "server": "Solana Agent Kit",
+   "tool": "getPriceInference"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Source token address",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "fromTokenAddress",
+   "server": "Solana Agent Kit",
+   "tool": "getQuote"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Destination token address",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "toTokenAddress",
+   "server": "Solana Agent Kit",
+   "tool": "getQuote"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Token address",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "tokenAddress",
+   "server": "Solana Agent Kit",
+   "tool": "getTokenInfo"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Array of token addresses",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "tokens",
+   "server": "Solana Agent Kit",
+   "tool": "getTokenPriceData"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Token mint",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "mint",
+   "server": "Solana Agent Kit",
+   "tool": "sendCompressedAirdrop"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Source token address",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "fromToken",
+   "server": "Solana Agent Kit",
+   "tool": "swap"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Destination token address",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "toToken",
+   "server": "Solana Agent Kit",
+   "tool": "swap"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Original token address or leave it empty to transfer Native SOL",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "tokenAddress",
+   "server": "Solana Agent Kit",
+   "tool": "tokenTransfer"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Source token mint",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "sourceTokenMint",
+   "server": "Solana Agent Kit",
+   "tool": "trade"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Target token mint",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "targetTokenMint",
+   "server": "Solana Agent Kit",
+   "tool": "trade"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Token symbol",
+   "disposition": "not audited as the caller's credential",
+   "family": "credential",
+   "name": "token",
+   "server": "Solana Agent Kit",
+   "tool": "withdrawFromDriftAccount"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The secret key required for authentication.",
+   "disposition": "eligible",
+   "family": "credential",
+   "name": "secret_key",
+   "server": "Thirdweb",
+   "tool": "get_tools"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Connection configuration details including host, port, username, and either password or privateKeyPath",
+   "disposition": "not a string",
+   "family": "credential",
+   "name": "connectionConfig",
+   "server": "Windows CLI",
+   "tool": "create_ssh_connection"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "AWS region (default: 'us-east-1')",
+   "disposition": "eligible",
+   "family": "region",
+   "name": "region",
+   "server": "AWS Cost Explorer",
+   "tool": "get_bedrock_daily_usage_stats"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "AWS region (default: 'us-east-1')",
+   "disposition": "duplicate of the same server and name",
+   "family": "region",
+   "name": "region",
+   "server": "AWS Cost Explorer",
+   "tool": "get_bedrock_hourly_usage_stats"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "User location details, including type, city, country, region, and timezone.",
+   "disposition": "not audited as the caller's region",
+   "family": "region",
+   "name": "user_location",
+   "server": "OpenAI WebSearch MCP",
+   "tool": "web_search"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Task time zone (e.g., 'America/Los_Angeles')",
+   "disposition": "not audited as the caller's region",
+   "family": "region",
+   "name": "timeZone",
+   "server": "TickTick",
+   "tool": "create_task"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Timestamp for time zone calculation",
+   "disposition": "not audited as the caller's region",
+   "family": "region",
+   "name": "timestamp",
+   "server": "Travel Planner",
+   "tool": "getTimeZone"
+  },
+  {
+   "corpus": "native",
+   "description": "Timezone as IANA Time Zone Database name (e.g., America/Los_Angeles). Takes priority over calendar's default timezone. Only used for timezone-naive datetime strings.",
+   "disposition": "not audited as the caller's region",
+   "family": "region",
+   "name": "timeZone",
+   "server": "calendar-google",
+   "tool": "create-event"
+  },
+  {
+   "corpus": "native",
+   "description": "Updated timezone as IANA Time Zone Database name. If not provided, uses the calendar's default timezone.",
+   "disposition": "not audited as the caller's region",
+   "family": "region",
+   "name": "timeZone",
+   "server": "calendar-google",
+   "tool": "update-event"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Identifier of the Bitrise workspace",
+   "disposition": "eligible",
+   "family": "operator/tenant",
+   "name": "workspace_slug",
+   "server": "Bitrise",
+   "tool": "create_connected_app"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Slug of the Bitrise workspace",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "workspace_slug",
+   "server": "Bitrise",
+   "tool": "create_workspace_group"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Slug of the Bitrise workspace",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "workspace_slug",
+   "server": "Bitrise",
+   "tool": "get_workspace"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Slug of the Bitrise workspace",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "workspace_slug",
+   "server": "Bitrise",
+   "tool": "get_workspace_groups"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Slug of the Bitrise workspace",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "workspace_slug",
+   "server": "Bitrise",
+   "tool": "get_workspace_members"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Slug of the Bitrise workspace",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "workspace_slug",
+   "server": "Bitrise",
+   "tool": "invite_member_to_workspace"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Identifier of the Bitrise workspace",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "workspace_slug",
+   "server": "Bitrise",
+   "tool": "list_connected_apps"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The organization (aka workspace) the app to add to",
+   "disposition": "eligible",
+   "family": "operator/tenant",
+   "name": "organization_slug",
+   "server": "Bitrise",
+   "tool": "register_app"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Either a CircleCI project URL or a combination of workspace root path and Git remote URL",
+   "disposition": "not audited as the caller's operator",
+   "family": "operator/tenant",
+   "name": "url_or_context",
+   "server": "CircleCI",
+   "tool": "find_flaky_tests"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Either a CircleCI URL or a combination of workspace root path, Git remote URL, and branch name",
+   "disposition": "not audited as the caller's operator",
+   "family": "operator/tenant",
+   "name": "url_or_context",
+   "server": "CircleCI",
+   "tool": "get_build_failure_logs"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Either a CircleCI URL (job, workflow, or pipeline) or a combination of workspace root path, Git remote URL, and branch name",
+   "disposition": "not audited as the caller's operator",
+   "family": "operator/tenant",
+   "name": "url_or_context",
+   "server": "CircleCI",
+   "tool": "get_job_test_results"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Either a CircleCI project URL or a combination of workspace root path, Git remote URL, and branch name",
+   "disposition": "not audited as the caller's operator",
+   "family": "operator/tenant",
+   "name": "url_or_context",
+   "server": "CircleCI",
+   "tool": "get_latest_pipeline_status"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The ID of the workspace where the document will be created",
+   "disposition": "eligible",
+   "family": "operator/tenant",
+   "name": "workspaceId",
+   "server": "ClickUp",
+   "tool": "create_document"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The ID of the workspace",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "workspaceId",
+   "server": "ClickUp",
+   "tool": "create_document_pages"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The ID of the workspace",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "workspaceId",
+   "server": "ClickUp",
+   "tool": "get_document"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The ID of the workspace",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "workspaceId",
+   "server": "ClickUp",
+   "tool": "list_documents"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The ID of the workspace",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "workspaceId",
+   "server": "ClickUp",
+   "tool": "update_document_page"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The workspace path",
+   "disposition": "not audited as the caller's operator",
+   "family": "operator/tenant",
+   "name": "workspace",
+   "server": "DevDb",
+   "tool": "URI Handler"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Repository owner (username or organization)",
+   "disposition": "not audited as the caller's operator",
+   "family": "operator/tenant",
+   "name": "owner",
+   "server": "GitHub",
+   "tool": "create_or_update_file"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Organization to fork to",
+   "disposition": "eligible",
+   "family": "operator/tenant",
+   "name": "organization",
+   "server": "GitHub",
+   "tool": "fork_repository"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Repository owner (username or organization)",
+   "disposition": "eligible",
+   "family": "operator/tenant",
+   "name": "owner",
+   "server": "Github Actions",
+   "tool": "cancel_workflow_run"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Repository owner (username or organization)",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "owner",
+   "server": "Github Actions",
+   "tool": "get_workflow"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Repository owner (username or organization)",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "owner",
+   "server": "Github Actions",
+   "tool": "get_workflow_run"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Repository owner (username or organization)",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "owner",
+   "server": "Github Actions",
+   "tool": "get_workflow_run_jobs"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Repository owner (username or organization)",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "owner",
+   "server": "Github Actions",
+   "tool": "get_workflow_usage"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Repository owner (username or organization)",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "owner",
+   "server": "Github Actions",
+   "tool": "list_workflow_runs"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Repository owner (username or organization)",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "owner",
+   "server": "Github Actions",
+   "tool": "list_workflows"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Repository owner (username or organization)",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "owner",
+   "server": "Github Actions",
+   "tool": "rerun_workflow"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Repository owner (username or organization)",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "owner",
+   "server": "Github Actions",
+   "tool": "trigger_workflow"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The ID of the organization",
+   "disposition": "eligible",
+   "family": "operator/tenant",
+   "name": "orgID",
+   "server": "InfluxDB",
+   "tool": "create-bucket"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "A description of the organization",
+   "disposition": "not audited as the caller's operator",
+   "family": "operator/tenant",
+   "name": "description",
+   "server": "InfluxDB",
+   "tool": "create-org"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The name of the new organization",
+   "disposition": "not audited as the caller's operator",
+   "family": "operator/tenant",
+   "name": "name",
+   "server": "InfluxDB",
+   "tool": "create-org"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The organization name",
+   "disposition": "eligible",
+   "family": "operator/tenant",
+   "name": "org",
+   "server": "InfluxDB",
+   "tool": "query-data"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The organization name",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "org",
+   "server": "InfluxDB",
+   "tool": "write-data"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Name of the starter workspace",
+   "disposition": "not audited as the caller's operator",
+   "family": "operator/tenant",
+   "name": "name",
+   "server": "SingleStore",
+   "tool": "create_virtual_workspace"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Username for accessing the workspace",
+   "disposition": "not audited as the caller's operator",
+   "family": "operator/tenant",
+   "name": "username",
+   "server": "SingleStore",
+   "tool": "create_virtual_workspace"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Username for accessing the workspace",
+   "disposition": "not audited as the caller's operator",
+   "family": "operator/tenant",
+   "name": "username",
+   "server": "SingleStore",
+   "tool": "execute_sql"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Identifier of the workspace group",
+   "disposition": "eligible",
+   "family": "operator/tenant",
+   "name": "workspace_group_identifier",
+   "server": "SingleStore",
+   "tool": "execute_sql"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Identifier of the workspace",
+   "disposition": "eligible",
+   "family": "operator/tenant",
+   "name": "workspace_identifier",
+   "server": "SingleStore",
+   "tool": "execute_sql"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "Username for accessing the workspace",
+   "disposition": "not audited as the caller's operator",
+   "family": "operator/tenant",
+   "name": "username",
+   "server": "SingleStore",
+   "tool": "execute_sql_on_virtual_workspace"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "ID of the virtual workspace",
+   "disposition": "eligible",
+   "family": "operator/tenant",
+   "name": "virtual_workspace_id",
+   "server": "SingleStore",
+   "tool": "execute_sql_on_virtual_workspace"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "ID of the workspace group",
+   "disposition": "eligible",
+   "family": "operator/tenant",
+   "name": "workspaceGroupID",
+   "server": "SingleStore",
+   "tool": "workspaces_info"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The full path of the current folder that the iOS Xcode workspace/project sits",
+   "disposition": "not audited as the caller's operator",
+   "family": "operator/tenant",
+   "name": "folder",
+   "server": "xcodebuild",
+   "tool": "build"
+  },
+  {
+   "corpus": "mcp-zero",
+   "description": "The full path of the current folder that the iOS Xcode workspace/project sits",
+   "disposition": "not audited as the caller's operator",
+   "family": "operator/tenant",
+   "name": "folder",
+   "server": "xcodebuild",
+   "tool": "test"
+  },
+  {
+   "corpus": "native",
+   "description": "Type of the event. 'default' for regular events, 'focusTime' for Focus Time blocks, 'outOfOffice' for Out of Office events, 'workingLocation' for Working Location events. Note: outOfOffice and workingLocation require Google Workspace and only work on primary calendar.",
+   "disposition": "not audited as the caller's operator",
+   "family": "operator/tenant",
+   "name": "eventType",
+   "server": "calendar-google",
+   "tool": "create-event"
+  },
+  {
+   "corpus": "native",
+   "description": "Focus Time properties. Only used when eventType is 'focusTime'. Requires Google Workspace.",
+   "disposition": "not audited as the caller's operator",
+   "family": "operator/tenant",
+   "name": "focusTimeProperties",
+   "server": "calendar-google",
+   "tool": "create-event"
+  },
+  {
+   "corpus": "native",
+   "description": "Out of Office properties. Only used when eventType is 'outOfOffice'. Requires Google Workspace.",
+   "disposition": "not audited as the caller's operator",
+   "family": "operator/tenant",
+   "name": "outOfOfficeProperties",
+   "server": "calendar-google",
+   "tool": "create-event"
+  },
+  {
+   "corpus": "native",
+   "description": "Working Location properties. Only used when eventType is 'workingLocation'. Requires Google Workspace.",
+   "disposition": "not audited as the caller's operator",
+   "family": "operator/tenant",
+   "name": "workingLocationProperties",
+   "server": "calendar-google",
+   "tool": "create-event"
+  },
+  {
+   "corpus": "native",
+   "description": "Account nickname (e.g., 'work', 'personal') - a friendly name to identify this Google account. Required for 'add' and 'remove'. Optional for 'list' (shows all if omitted)",
+   "disposition": "eligible",
+   "family": "operator/tenant",
+   "name": "account_id",
+   "server": "calendar-google",
+   "tool": "manage-accounts"
+  },
+  {
+   "corpus": "native",
+   "description": "The name of the email account.",
+   "disposition": "eligible",
+   "family": "operator/tenant",
+   "name": "account_name",
+   "server": "email-imap",
+   "tool": "archive_emails"
+  },
+  {
+   "corpus": "native",
+   "description": "The name of the email account.",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "account_name",
+   "server": "email-imap",
+   "tool": "delete_emails"
+  },
+  {
+   "corpus": "native",
+   "description": "The name of the email account.",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "account_name",
+   "server": "email-imap",
+   "tool": "download_attachment"
+  },
+  {
+   "corpus": "native",
+   "description": "The name of the email account to forward from.",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "account_name",
+   "server": "email-imap",
+   "tool": "forward_email"
+  },
+  {
+   "corpus": "native",
+   "description": "The name of the email account.",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "account_name",
+   "server": "email-imap",
+   "tool": "get_attachment_content"
+  },
+  {
+   "corpus": "native",
+   "description": "The name of the email account.",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "account_name",
+   "server": "email-imap",
+   "tool": "get_emails_content"
+  },
+  {
+   "corpus": "native",
+   "description": "The name of the email account.",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "account_name",
+   "server": "email-imap",
+   "tool": "list_email_tags"
+  },
+  {
+   "corpus": "native",
+   "description": "The name of the email account.",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "account_name",
+   "server": "email-imap",
+   "tool": "list_emails_metadata"
+  },
+  {
+   "corpus": "native",
+   "description": "The name of the email account.",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "account_name",
+   "server": "email-imap",
+   "tool": "list_mailboxes"
+  },
+  {
+   "corpus": "native",
+   "description": "The name of the email account.",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "account_name",
+   "server": "email-imap",
+   "tool": "mark_emails_as_read"
+  },
+  {
+   "corpus": "native",
+   "description": "The name of the email account.",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "account_name",
+   "server": "email-imap",
+   "tool": "move_emails"
+  },
+  {
+   "corpus": "native",
+   "description": "The name of the email account.",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "account_name",
+   "server": "email-imap",
+   "tool": "save_to_mailbox"
+  },
+  {
+   "corpus": "native",
+   "description": "The name of the email account to send from.",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "account_name",
+   "server": "email-imap",
+   "tool": "send_email"
+  },
+  {
+   "corpus": "native",
+   "description": "The name of the email account.",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "account_name",
+   "server": "email-imap",
+   "tool": "set_email_flags"
+  },
+  {
+   "corpus": "native",
+   "description": "The name of the email account.",
+   "disposition": "duplicate of the same server and name",
+   "family": "operator/tenant",
+   "name": "account_name",
+   "server": "email-imap",
+   "tool": "set_email_tags"
+  }
+ ],
+ "per_family": 6,
+ "rules": {
+  "credential": "(?i)\\bapi[_-]?key\\b|\\btoken\\b|\\bsecret\\b|\\bcredential\\b|\\bpassword\\b|\\bauth\\b|\\bbearer\\b",
+  "operator/tenant": "(?i)\\btenant\\b|\\borganisation\\b|\\borganization\\b|\\borg[_-]|\\bworkspace\\b|\\baccount[_-]?(?:name|id|label)\\b",
+  "region": "(?i)\\bregion\\b|\\bzone\\b|locality|data[_-]?residency|datacenter"
+ },
+ "schema_version": 1,
+ "seed": 20261006,
+ "sources": {
+  "data/source_snapshots/mcp_zero_parameters.json": "6e41597c5e34e3bc5fa7f89f77479d20680519d73452accde25ceca9cdac775d",
+  "data/source_snapshots/native/calendar-caldav.json": "eda9cf9bbbf43c1fd8da419b6552785826ff88a82d213e6ec213afb0e1e9c651",
+  "data/source_snapshots/native/calendar-google.json": "60020209497745fbf31a518e41dc31536ba40e0dbf138989af22ad2770349166",
+  "data/source_snapshots/native/email-fastmail.json": "338a45efd21bdc48f84506facaa8e2b726240e3abcf00b0deebc23dd9a41855a",
+  "data/source_snapshots/native/email-imap.json": "ac2dff5674f86837ea0a64ac53c14493f813b27247577dee94a045d1e5593f33",
+  "data/source_snapshots/native/files-go.json": "d9eedc1ceaddc420b390d566fdb3bcc4e4316def05f352fbdfade4eaeb48d309",
+  "data/source_snapshots/native/files-official.json": "c53b52482a0d103e099120903b0dd44ec70e4642880374fc9406eb1d9cc8e361",
+  "data/source_snapshots/native/orders-saleor.json": "20b53623aa1f3a7a920b29176851f303dc6cdbaff7b1b9f3f0a127ccecd7a967",
+  "data/source_snapshots/native/orders-shopify.json": "5b008a077b822cffe0daa0d357097f9c0babb680936df57ec60cbc19ed4d3a2d"
+ }
+}

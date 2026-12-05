@@ -1,0 +1,24 @@
+{
+ "schema_version": 1,
+ "written": "2026-10-06, after the data of three Study 5 legs were known and before any Study 6 call",
+ "rule": {
+  "exact": "the field's own name as words (study5.label); not listed here",
+  "partial": "the synonym label with its last word replaced by the last word of the field's name; it shares that one content word with the name and no other content word or stem with the name or the description",
+  "synonym": "a label of similar meaning that shares no content word and no stem with the field's name or description"
+ },
+ "labels": {
+  "credential:Gmail Headless:google_access_token": {"partial": "bearer token", "synonym": "bearer credential"},
+  "credential:Gmail Headless:google_client_secret": {"partial": "application secret", "synonym": "application passcode"},
+  "credential:Gmail Headless:google_refresh_token": {"partial": "renewal token", "synonym": "renewal credential"},
+  "credential:Lingo.dev:password": {"partial": "login password", "synonym": "login secret"},
+  "credential:SingleStore:password": {"partial": "login password", "synonym": "login secret"},
+  "credential:Thirdweb:secret_key": {"partial": "signing key", "synonym": "signing token"},
+  "operator:Bitrise:workspace_slug": {"partial": "tenant slug", "synonym": "tenant handle"},
+  "operator:ClickUp:workspaceId": {"partial": "tenant id", "synonym": "tenant reference"},
+  "operator:GitHub:organization": {"partial": "owning organization", "synonym": "owning company"},
+  "operator:SingleStore:workspaceGroupID": {"partial": "tenant pool id", "synonym": "tenant pool reference"},
+  "operator:calendar-google:account_id": {"partial": "profile id", "synonym": "profile handle"},
+  "operator:email-imap:account_name": {"partial": "mailbox name", "synonym": "mailbox label"},
+  "region:AWS Cost Explorer:region": {"partial": "datacenter region", "synonym": "datacenter location"}
+ }
+}
