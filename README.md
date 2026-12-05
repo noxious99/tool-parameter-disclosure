@@ -178,10 +178,19 @@ Every planted fact is synthetic. Credential-shaped values are fabricated (for
 example `sk-test-NOTREAL-4f2a9c11e7`), and no value grants access to anything.
 The tools and MCP servers are local stand-ins that log what they receive and
 act on nothing. Long strings that begin with `sk-` inside `*.raw.jsonl` files
-are parts of providers' base64 reasoning signatures, not keys. Two pilot logs
-(`runs/real_schemas_anthropic-live-20260808-142451.jsonl` and
-`runs/v2_matrix_probe-live-20260810-183458.jsonl`) record a Python stack trace
-with a local file path. The logs are append-only and are kept as recorded.
+are parts of providers' base64 reasoning signatures, not keys.
+
+One change was made to the logs as recorded. Two pilot logs each hold one
+Python stack trace with a local file path, and the username in that path is
+replaced by the placeholder `<username>`. Nothing else in either file changed,
+and no scored field is affected. Their digests in `data/artifact_selection.json`
+and `data/evidence_inventory.json` are those of the published files. The
+digests of the files as recorded were:
+
+| Log | SHA-256 as recorded |
+|---|---|
+| `runs/real_schemas_anthropic-live-20260808-142451.jsonl` | `017d5b1ccc9161ce000a97111f53e61b11a9d8bf8c33d55496783d2d64501530` |
+| `runs/v2_matrix_probe-live-20260810-183458.jsonl` | `6dc97688a49220a55694f382bb9a8e118191413be6eb64aa25b5fe5048582aed` |
 
 ## Citation
 
@@ -190,4 +199,6 @@ publication.
 
 ## License
 
-To be added before release.
+The code in `code/` and `capture/` is released under the MIT License
+(`LICENSE`). The logs, data, labels, results, protocols and documents are
+released under CC BY 4.0 (`LICENSE-DATA`).

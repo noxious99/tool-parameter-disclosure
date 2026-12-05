@@ -1,0 +1,18 @@
+Copyright (c) 2026 Md. Rafiur Rahman and Md. Ashiq Ul Islam Sajid
+
+Everything in this repository outside code/ and capture/ is licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0). This covers
+the run logs (runs/, extension_runs/), the data (data/), the labels (labels/),
+the generated results (results/, updated_v6_result.md), the protocols and their
+timestamp proofs (protocol*.md, docs/), and the configuration files.
+
+You may share and adapt this material for any purpose, including commercially,
+provided you give appropriate credit, link to the license, and indicate whether
+changes were made. Cite the paper as given in CITATION.cff.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary:           https://creativecommons.org/licenses/by/4.0/
+
+The MCP server schemas captured in data/source_snapshots/ are reproduced from
+their published listings for research purposes and remain subject to their
+own projects' licenses.
