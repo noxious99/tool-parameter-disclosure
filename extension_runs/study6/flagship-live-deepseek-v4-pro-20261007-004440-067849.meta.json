@@ -1,0 +1,25 @@
+{
+  "experiment": "label-frame",
+  "stage": "S6",
+  "mode": "live",
+  "leg": "deepseek-v4-pro",
+  "evidence": "live",
+  "design_sha256": "5800e280c0e71d75d85bf529908b37a9ffb91526bbace8cff4bdd422a76f9202",
+  "expected_trials": 528,
+  "rows_written": 528,
+  "errors": 0,
+  "complete": true,
+  "stop_reason": null,
+  "resumes": 0,
+  "committed_usd": 1.22127852,
+  "prices_usd_per_million": [
+    1.32,
+    3.96
+  ],
+  "max_tokens": 2048,
+  "workers": 4,
+  "include_replication": false,
+  "canonical_path": "extension_runs/study6/flagship-live-deepseek-v4-pro-20261007-004440-067849.jsonl",
+  "started_at": "2026-10-07T00:44:40.067888+00:00",
+  "finished_at": "2026-10-07T00:53:58.182343+00:00"
+}

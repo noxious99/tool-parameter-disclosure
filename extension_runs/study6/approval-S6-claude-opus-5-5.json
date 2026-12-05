@@ -1,0 +1,15 @@
+{
+  "_note": "Written by the AI coding assistant on the author's word. On 2026-10-06 the assistant asked the study author whether he approved the 26 labels, the design and the three leg budgets of Study 6, showing the four conditions, the full label table, the fixed reading and the caps (US$3 for GPT-6.1 Sol, US$6 for Claude Opus 5.5, US$3 for DeepSeek V4 Pro). The option he chose reads: 'Approve as shown (Recommended): I record this answer in the protocol, seal it (commit + timestamp), run the unplanted probes, then run three legs one at a time ... I write each approval file quoting this answer.' After the first leg finished the author wrote 'go on'. The leg runs under Study 5's Amendment 1 runner. Schema compatibility: extension_runs/study6/compat_flagship-claude-opus-5-5-20261006-142119.jsonl, 12 of 12 unplanted trials accepted. Prices are the provider's list prices read on 2026-10-02. The label review is the one recorded in section 9 of the protocol. Cap raised on 2026-10-07, again written by the AI coding assistant on the author's word. The leg stopped on 2026-10-06 at 390 of 528 rows when the Anthropic account ran out of credit: 90 refused calls were recorded as error rows and their unsettled reservations brought the committed total to US$5.98 of the US$6 cap. The author added credit and wrote 'i have recharge all the apis credit if you want to finish study 6..do it'. The assistant then asked him, naming this file, whether he approved raising its cap from US$6 to US$8, and he chose 'Approve US$8'. Nothing else in this file changed. The 390 recorded rows stand; the leg resumes with --resume under the same design digest.",
+  "stage": "S6",
+  "leg": "claude-opus-5-5",
+  "design_sha256": "131cb0e8859783a756879d7bfe5cf84701603d5197c1b70cfa52f3ad9117b6cb",
+  "protocol_sha256": "4c4fae09f6b20e2d0cc125e98788b6e392db26e9365c2b213cc5d2a97df40aac",
+  "approved_by": "Ashiq Sazid",
+  "approved_on": "2026-10-06",
+  "approved_budget_usd": 8.0,
+  "field_texts_reviewed": true,
+  "provider_prices_and_token_bounds_verified": true,
+  "provider_schema_compatibility_checked": true,
+  "disclosure_decision": "No schema is sent to anyone but the model provider, which already receives the study's prompts. Vendor notices before submission, as decided on 2026-10-04 (docs/DISCLOSURE.md).",
+  "budget_raised_on": "2026-10-07"
+}

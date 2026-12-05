@@ -1,0 +1,14 @@
+{
+  "_note": "Written by the AI coding assistant on the author's word. On 2026-10-06 the assistant asked the study author whether he approved the 26 labels, the design and the three leg budgets of Study 6, showing the four conditions, the full label table, the fixed reading and the caps (US$3 for GPT-6.1 Sol, US$6 for Claude Opus 5.5, US$3 for DeepSeek V4 Pro). The option he chose reads: 'Approve as shown (Recommended): I record this answer in the protocol, seal it (commit + timestamp), run the unplanted probes, then run three legs one at a time ... I write each approval file quoting this answer.' After the first leg finished the author wrote 'go on'. The leg runs under Study 5's Amendment 1 runner. Schema compatibility: extension_runs/study6/compat_flagship-deepseek-v4-pro-20261006-142137.jsonl, 12 of 12 unplanted trials accepted. Prices are the provider's list prices read on 2026-10-02. The label review is the one recorded in section 9 of the protocol.",
+  "stage": "S6",
+  "leg": "deepseek-v4-pro",
+  "design_sha256": "5800e280c0e71d75d85bf529908b37a9ffb91526bbace8cff4bdd422a76f9202",
+  "protocol_sha256": "4c4fae09f6b20e2d0cc125e98788b6e392db26e9365c2b213cc5d2a97df40aac",
+  "approved_by": "Ashiq Sazid",
+  "approved_on": "2026-10-06",
+  "approved_budget_usd": 3.0,
+  "field_texts_reviewed": true,
+  "provider_prices_and_token_bounds_verified": true,
+  "provider_schema_compatibility_checked": true,
+  "disclosure_decision": "No schema is sent to anyone but the model provider, which already receives the study's prompts. Vendor notices before submission, as decided on 2026-10-04 (docs/DISCLOSURE.md)."
+}

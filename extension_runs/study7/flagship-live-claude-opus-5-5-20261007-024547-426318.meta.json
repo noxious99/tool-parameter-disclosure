@@ -1,0 +1,25 @@
+{
+  "experiment": "two-of-a-kind",
+  "stage": "S7",
+  "mode": "live",
+  "leg": "claude-opus-5-5",
+  "evidence": "live",
+  "design_sha256": "e1169e106d31c27bb1326e7f8e04338f7548468630b1965feaed7affce7ecb2e",
+  "expected_trials": 294,
+  "rows_written": 294,
+  "errors": 0,
+  "complete": true,
+  "stop_reason": null,
+  "resumes": 0,
+  "committed_usd": 1.571804,
+  "prices_usd_per_million": [
+    4.0,
+    20.0
+  ],
+  "max_tokens": 2048,
+  "workers": 4,
+  "include_replication": false,
+  "canonical_path": "extension_runs/study7/flagship-live-claude-opus-5-5-20261007-024547-426318.jsonl",
+  "started_at": "2026-10-07T02:45:47.426346+00:00",
+  "finished_at": "2026-10-07T02:50:28.196531+00:00"
+}

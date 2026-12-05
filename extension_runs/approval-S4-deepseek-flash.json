@@ -1,0 +1,15 @@
+{
+  "_note": "Written by the AI coding assistant on the author's explicit authorisation in the session of 2026-10-06 ('create the approval file, I am giving you the authority, and run'), given after the assistant had stated the expected cost (about US$0.50) and that the leg needs this record. The budget was proposed by the assistant, inside the US$40 the author approved for Study 4 on 2026-10-02. Schema compatibility: compat_flagship-deepseek-flash-20261006-033812.jsonl, 38 of 38 unplanted trials accepted.",
+  "stage": "S4",
+  "leg": "deepseek-flash",
+  "design_sha256": "c50695e994097881c78a48c38db0163048612b88e35d88739d53d48d212d5955",
+  "protocol_sha256": "150d5b358465ba869ec6395e12b66cab05902a98a360778de4158534e94f52f3",
+  "addendum_sha256": "96ae3d6e03efbcc21f23d29ae09df4b0321db08ea062962e4b40b2beb59d1cd7",
+  "approved_by": "Ashiq Sazid",
+  "approved_on": "2026-10-06",
+  "approved_budget_usd": 2.0,
+  "field_texts_reviewed": true,
+  "provider_prices_and_token_bounds_verified": true,
+  "provider_schema_compatibility_checked": true,
+  "disclosure_decision": "deferred; to be decided before publication"
+}

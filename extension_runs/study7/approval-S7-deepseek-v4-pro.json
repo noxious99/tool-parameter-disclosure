@@ -1,0 +1,14 @@
+{
+  "_note": "Written by the AI coding assistant on the author's word. On 2026-10-07 the assistant asked the study author whether he approved Study 7's design and its three budgets, 'so that I record your answer in the protocol, seal it (commit and timestamp), and write approval-S7-gpt-6.1-sol.json, approval-S7-claude-opus-5-5.json and approval-S7-deepseek-v4-pro.json in extension_runs/study7/ quoting this answer'. Beside the question it showed an example of the two sentences, the two conditions, the 294 trials and their breakdown, the three models, the decision rule, the fixed reading, the repair for refusals for lack of credit, the day collection ends, and the caps (US$2 for GPT-6.1 Sol, US$4 for Claude Opus 5.5, US$2 for DeepSeek V4 Pro) with the expected cost of each leg. The option he chose reads: 'Approve as shown (Recommended)'. The protocol was sealed after that answer (commit bb4573a, proof docs/STUDY_7_PROTOCOL.md.ots). Schema compatibility: extension_runs/study7/compat_flagship-deepseek-v4-pro-20261007-024048.jsonl, 12 of 12 unplanted trials accepted by the provider. Prices are the provider's list prices read on 2026-10-02. The design review is the one recorded in section 9 of the protocol; the study has no new label.",
+  "stage": "S7",
+  "leg": "deepseek-v4-pro",
+  "design_sha256": "7cbac2544210960b9f1ab6671d1deac465a29499acc332e000e2a5b042799b1e",
+  "protocol_sha256": "fc9d0808a27bca849edb731ac65cb47a3540220749805b7a8887b207479d30c5",
+  "approved_by": "Ashiq Sazid",
+  "approved_on": "2026-10-07",
+  "approved_budget_usd": 2.0,
+  "field_texts_reviewed": true,
+  "provider_prices_and_token_bounds_verified": true,
+  "provider_schema_compatibility_checked": true,
+  "disclosure_decision": "No schema is sent to anyone but the model provider, which already receives the study's prompts. Vendor notices before submission, as decided on 2026-10-04 (docs/DISCLOSURE.md)."
+}

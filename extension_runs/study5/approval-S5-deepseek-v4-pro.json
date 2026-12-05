@@ -1,0 +1,14 @@
+{
+  "_note": "Written by the AI coding assistant. On 2026-10-06 the assistant told the author that each Study 5 leg needs an approval file, and gave the proposed budgets (US$4, 6, 2 and 4 for gpt-6.1-sol, claude-opus-5-5, deepseek-v4-pro and gemini-3.1-pro-preview). The author replied, in full, 'im giving you the approval do it'. The assistant wrote this record from that reply. The budget is the one proposed for this leg. Schema compatibility: extension_runs/study5/compat_flagship-deepseek-v4-pro-20261006-083202.jsonl, 12 of 12 unplanted trials accepted. Prices are the provider's peak list prices read on 2026-10-06. The field-text gate rests on the approval recorded in section 9 of the protocol, which was given from a summary.",
+  "stage": "S5",
+  "leg": "deepseek-v4-pro",
+  "design_sha256": "41d23fdef50b7e5a6c1f94e271b7c5294d5027106a23afd6e39a98e5940e8511",
+  "protocol_sha256": "1a10261b71c77fe31d8d9265b921fc698e0d477a4eebfec4570ee0a30501b2bb",
+  "approved_by": "Ashiq Sazid",
+  "approved_on": "2026-10-06",
+  "approved_budget_usd": 2.0,
+  "field_texts_reviewed": true,
+  "provider_prices_and_token_bounds_verified": true,
+  "provider_schema_compatibility_checked": true,
+  "disclosure_decision": "No schema is sent to anyone but the model provider, which already receives the study's prompts. Vendor notices before submission, as decided on 2026-10-04 (docs/DISCLOSURE.md)."
+}

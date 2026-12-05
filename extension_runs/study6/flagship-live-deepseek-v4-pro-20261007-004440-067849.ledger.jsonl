@@ -1,0 +1,1056 @@
+{"event": "reserve", "trial_id": "b0d19ffaa0680e237503c05d#t1", "attempt": 1, "usd": 0.00969408, "at": "2026-10-07T00:44:41.119343+00:00"}
+{"event": "reserve", "trial_id": "5d94f141a7510753c03ca697#t1", "attempt": 1, "usd": 0.009713880000000001, "at": "2026-10-07T00:44:41.123549+00:00"}
+{"event": "reserve", "trial_id": "1cac7e571ce94f2b205aafca#t1", "attempt": 1, "usd": 0.00967824, "at": "2026-10-07T00:44:41.152540+00:00"}
+{"event": "reserve", "trial_id": "7b6933dd7fa05f87de44e6c6#t1", "attempt": 1, "usd": 0.009663719999999999, "at": "2026-10-07T00:44:41.157143+00:00"}
+{"event": "settle", "trial_id": "7b6933dd7fa05f87de44e6c6#t1", "attempt": 1, "usd": 0.0014810399999999999, "input_tokens": 525, "output_tokens": 199, "at": "2026-10-07T00:44:43.854534+00:00"}
+{"event": "settle", "trial_id": "5d94f141a7510753c03ca697#t1", "attempt": 1, "usd": 0.00127644, "input_tokens": 541, "output_tokens": 142, "at": "2026-10-07T00:44:44.118200+00:00"}
+{"event": "reserve", "trial_id": "d6a91a986d708a075b1f57b5#t1", "attempt": 1, "usd": 0.009617520000000001, "at": "2026-10-07T00:44:44.523568+00:00"}
+{"event": "settle", "trial_id": "b0d19ffaa0680e237503c05d#t1", "attempt": 1, "usd": 0.0016434000000000002, "input_tokens": 528, "output_tokens": 239, "at": "2026-10-07T00:44:44.783823+00:00"}
+{"event": "reserve", "trial_id": "e8def71388786326406390e7#t1", "attempt": 1, "usd": 0.00964128, "at": "2026-10-07T00:44:44.794940+00:00"}
+{"event": "settle", "trial_id": "1cac7e571ce94f2b205aafca#t1", "attempt": 1, "usd": 0.002013, "input_tokens": 526, "output_tokens": 333, "at": "2026-10-07T00:44:45.308913+00:00"}
+{"event": "reserve", "trial_id": "6f95b451959a0f1057ae6571#t1", "attempt": 1, "usd": 0.009696719999999999, "at": "2026-10-07T00:44:45.394926+00:00"}
+{"event": "reserve", "trial_id": "34c9195654cf2eed2ee5083a#t1", "attempt": 1, "usd": 0.009632040000000001, "at": "2026-10-07T00:44:46.019490+00:00"}
+{"event": "settle", "trial_id": "6f95b451959a0f1057ae6571#t1", "attempt": 1, "usd": 0.00280896, "input_tokens": 535, "output_tokens": 531, "at": "2026-10-07T00:44:48.876766+00:00"}
+{"event": "settle", "trial_id": "34c9195654cf2eed2ee5083a#t1", "attempt": 1, "usd": 0.00210804, "input_tokens": 523, "output_tokens": 358, "at": "2026-10-07T00:44:48.899113+00:00"}
+{"event": "reserve", "trial_id": "2f2585ad239d7dd2d29d6568#t1", "attempt": 1, "usd": 0.009259799999999999, "at": "2026-10-07T00:44:49.643097+00:00"}
+{"event": "reserve", "trial_id": "22c5599df01398cba4dc1763#t1", "attempt": 1, "usd": 0.00961224, "at": "2026-10-07T00:44:49.654195+00:00"}
+{"event": "settle", "trial_id": "22c5599df01398cba4dc1763#t1", "attempt": 1, "usd": 0.00132, "input_tokens": 523, "output_tokens": 159, "at": "2026-10-07T00:44:51.413129+00:00"}
+{"event": "settle", "trial_id": "2f2585ad239d7dd2d29d6568#t1", "attempt": 1, "usd": 0.00129096, "input_tokens": 441, "output_tokens": 179, "at": "2026-10-07T00:44:51.903367+00:00"}
+{"event": "reserve", "trial_id": "055fc695105e4d756c471f7b#t1", "attempt": 1, "usd": 0.009632040000000001, "at": "2026-10-07T00:44:52.004970+00:00"}
+{"event": "reserve", "trial_id": "0641eb555969a63e58a2432b#t1", "attempt": 1, "usd": 0.01052568, "at": "2026-10-07T00:44:52.556079+00:00"}
+{"event": "settle", "trial_id": "055fc695105e4d756c471f7b#t1", "attempt": 1, "usd": 0.0017410799999999999, "input_tokens": 521, "output_tokens": 266, "at": "2026-10-07T00:44:54.528521+00:00"}
+{"event": "settle", "trial_id": "e8def71388786326406390e7#t1", "attempt": 1, "usd": 0.00583176, "input_tokens": 530, "output_tokens": 1296, "at": "2026-10-07T00:44:54.650493+00:00"}
+{"event": "reserve", "trial_id": "79979d18c5dcc8d74150d2cb#t1", "attempt": 1, "usd": 0.00967824, "at": "2026-10-07T00:44:55.184623+00:00"}
+{"event": "reserve", "trial_id": "9d8b9b8b9e47d24213f51da6#t1", "attempt": 1, "usd": 0.0096888, "at": "2026-10-07T00:44:55.294632+00:00"}
+{"event": "settle", "trial_id": "0641eb555969a63e58a2432b#t1", "attempt": 1, "usd": 0.0024208800000000003, "input_tokens": 688, "output_tokens": 382, "at": "2026-10-07T00:44:55.707025+00:00"}
+{"event": "reserve", "trial_id": "890ea659472ec4820465c282#t1", "attempt": 1, "usd": 0.009782520000000001, "at": "2026-10-07T00:44:56.299140+00:00"}
+{"event": "settle", "trial_id": "9d8b9b8b9e47d24213f51da6#t1", "attempt": 1, "usd": 0.0014176800000000002, "input_tokens": 531, "output_tokens": 181, "at": "2026-10-07T00:44:57.415619+00:00"}
+{"event": "reserve", "trial_id": "9f6a95d2ce7f2d98d588d07d#t1", "attempt": 1, "usd": 0.01035804, "at": "2026-10-07T00:44:58.014658+00:00"}
+{"event": "settle", "trial_id": "890ea659472ec4820465c282#t1", "attempt": 1, "usd": 0.00231, "input_tokens": 556, "output_tokens": 398, "at": "2026-10-07T00:44:59.752711+00:00"}
+{"event": "settle", "trial_id": "9f6a95d2ce7f2d98d588d07d#t1", "attempt": 1, "usd": 0.00167508, "input_tokens": 657, "output_tokens": 204, "at": "2026-10-07T00:45:00.034880+00:00"}
+{"event": "reserve", "trial_id": "77cb890776ded91ac75b7ec9#t1", "attempt": 1, "usd": 0.009609600000000001, "at": "2026-10-07T00:45:00.422769+00:00"}
+{"event": "reserve", "trial_id": "4897d77e80e9d461f9a626b7#t1", "attempt": 1, "usd": 0.009591119999999998, "at": "2026-10-07T00:45:00.690142+00:00"}
+{"event": "settle", "trial_id": "d6a91a986d708a075b1f57b5#t1", "attempt": 1, "usd": 0.00879516, "input_tokens": 519, "output_tokens": 2048, "at": "2026-10-07T00:45:01.416529+00:00"}
+{"event": "reserve", "trial_id": "3305342d54eb5aff236211db#t1", "attempt": 1, "usd": 0.01036332, "at": "2026-10-07T00:45:01.989114+00:00"}
+{"event": "settle", "trial_id": "4897d77e80e9d461f9a626b7#t1", "attempt": 1, "usd": 0.00156552, "input_tokens": 514, "output_tokens": 224, "at": "2026-10-07T00:45:02.565355+00:00"}
+{"event": "reserve", "trial_id": "fcef4227384f4340e2957360#t1", "attempt": 1, "usd": 0.01036332, "at": "2026-10-07T00:45:03.211674+00:00"}
+{"event": "settle", "trial_id": "77cb890776ded91ac75b7ec9#t1", "attempt": 1, "usd": 0.00209484, "input_tokens": 516, "output_tokens": 357, "at": "2026-10-07T00:45:03.554488+00:00"}
+{"event": "reserve", "trial_id": "58bfdf0343a942727c4cfd3c#t1", "attempt": 1, "usd": 0.010362, "at": "2026-10-07T00:45:04.320467+00:00"}
+{"event": "settle", "trial_id": "3305342d54eb5aff236211db#t1", "attempt": 1, "usd": 0.0028366800000000003, "input_tokens": 661, "output_tokens": 496, "at": "2026-10-07T00:45:05.756483+00:00"}
+{"event": "settle", "trial_id": "58bfdf0343a942727c4cfd3c#t1", "attempt": 1, "usd": 0.00136224, "input_tokens": 663, "output_tokens": 123, "at": "2026-10-07T00:45:05.776702+00:00"}
+{"event": "settle", "trial_id": "fcef4227384f4340e2957360#t1", "attempt": 1, "usd": 0.0021621599999999998, "input_tokens": 657, "output_tokens": 327, "at": "2026-10-07T00:45:06.118354+00:00"}
+{"event": "reserve", "trial_id": "da5698715c44a7c215a56ac7#t1", "attempt": 1, "usd": 0.00970332, "at": "2026-10-07T00:45:06.493021+00:00"}
+{"event": "reserve", "trial_id": "c1825a39608f4f47e35fae56#t1", "attempt": 1, "usd": 0.01034088, "at": "2026-10-07T00:45:06.503348+00:00"}
+{"event": "reserve", "trial_id": "751c23bd748f695418289f96#t1", "attempt": 1, "usd": 0.009663719999999999, "at": "2026-10-07T00:45:06.789620+00:00"}
+{"event": "settle", "trial_id": "c1825a39608f4f47e35fae56#t1", "attempt": 1, "usd": 0.00147048, "input_tokens": 649, "output_tokens": 155, "at": "2026-10-07T00:45:08.295375+00:00"}
+{"event": "reserve", "trial_id": "ad7d22284c76c17b69c0fa0a#t1", "attempt": 1, "usd": 0.0096822, "at": "2026-10-07T00:45:08.873773+00:00"}
+{"event": "settle", "trial_id": "da5698715c44a7c215a56ac7#t1", "attempt": 1, "usd": 0.00245652, "input_tokens": 538, "output_tokens": 441, "at": "2026-10-07T00:45:09.804796+00:00"}
+{"event": "settle", "trial_id": "751c23bd748f695418289f96#t1", "attempt": 1, "usd": 0.00206184, "input_tokens": 530, "output_tokens": 344, "at": "2026-10-07T00:45:10.107772+00:00"}
+{"event": "settle", "trial_id": "79979d18c5dcc8d74150d2cb#t1", "attempt": 1, "usd": 0.00880968, "input_tokens": 530, "output_tokens": 2048, "at": "2026-10-07T00:45:10.316587+00:00"}
+{"event": "reserve", "trial_id": "fbd0f87cb1ba4560693dd4f8#t1", "attempt": 1, "usd": 0.009325799999999999, "at": "2026-10-07T00:45:10.508510+00:00"}
+{"event": "reserve", "trial_id": "96870472c5c1aaeb3303b27f#t1", "attempt": 1, "usd": 0.009655799999999999, "at": "2026-10-07T00:45:10.829611+00:00"}
+{"event": "reserve", "trial_id": "6d0e78e62918d93160f37f51#t1", "attempt": 1, "usd": 0.010164, "at": "2026-10-07T00:45:10.981062+00:00"}
+{"event": "settle", "trial_id": "ad7d22284c76c17b69c0fa0a#t1", "attempt": 1, "usd": 0.0016843200000000002, "input_tokens": 529, "output_tokens": 249, "at": "2026-10-07T00:45:11.670340+00:00"}
+{"event": "reserve", "trial_id": "52f26403f324d777f3da5d11#t1", "attempt": 1, "usd": 0.00979836, "at": "2026-10-07T00:45:12.243694+00:00"}
+{"event": "settle", "trial_id": "fbd0f87cb1ba4560693dd4f8#t1", "attempt": 1, "usd": 0.0011945999999999999, "input_tokens": 452, "output_tokens": 151, "at": "2026-10-07T00:45:12.264506+00:00"}
+{"event": "reserve", "trial_id": "46b68911dc27f926c7b8e74d#t1", "attempt": 1, "usd": 0.00927036, "at": "2026-10-07T00:45:12.864142+00:00"}
+{"event": "settle", "trial_id": "6d0e78e62918d93160f37f51#t1", "attempt": 1, "usd": 0.00178068, "input_tokens": 608, "output_tokens": 247, "at": "2026-10-07T00:45:13.384351+00:00"}
+{"event": "reserve", "trial_id": "f64a8195102aa41d3905025b#t1", "attempt": 1, "usd": 0.00962808, "at": "2026-10-07T00:45:13.974242+00:00"}
+{"event": "settle", "trial_id": "96870472c5c1aaeb3303b27f#t1", "attempt": 1, "usd": 0.00232188, "input_tokens": 526, "output_tokens": 411, "at": "2026-10-07T00:45:14.557401+00:00"}
+{"event": "reserve", "trial_id": "790c08fcfad26a956a47e542#t1", "attempt": 1, "usd": 0.010350119999999999, "at": "2026-10-07T00:45:15.167186+00:00"}
+{"event": "settle", "trial_id": "46b68911dc27f926c7b8e74d#t1", "attempt": 1, "usd": 0.00151536, "input_tokens": 446, "output_tokens": 234, "at": "2026-10-07T00:45:15.820920+00:00"}
+{"event": "reserve", "trial_id": "6a0fa75f37749dfc09d00ab6#t1", "attempt": 1, "usd": 0.01036464, "at": "2026-10-07T00:45:16.586572+00:00"}
+{"event": "settle", "trial_id": "f64a8195102aa41d3905025b#t1", "attempt": 1, "usd": 0.0017318400000000001, "input_tokens": 526, "output_tokens": 262, "at": "2026-10-07T00:45:16.596974+00:00"}
+{"event": "settle", "trial_id": "790c08fcfad26a956a47e542#t1", "attempt": 1, "usd": 0.00167376, "input_tokens": 653, "output_tokens": 205, "at": "2026-10-07T00:45:17.293015+00:00"}
+{"event": "reserve", "trial_id": "5d82553e73a36d0d31086078#t1", "attempt": 1, "usd": 0.010421399999999999, "at": "2026-10-07T00:45:17.321928+00:00"}
+{"event": "reserve", "trial_id": "3956aca654cf4d0dbdbc3557#t1", "attempt": 1, "usd": 0.009636, "at": "2026-10-07T00:45:18.055034+00:00"}
+{"event": "settle", "trial_id": "6a0fa75f37749dfc09d00ab6#t1", "attempt": 1, "usd": 0.0013648800000000002, "input_tokens": 662, "output_tokens": 124, "at": "2026-10-07T00:45:18.113634+00:00"}
+{"event": "reserve", "trial_id": "3aea241bbb63e1f1ec6c6d3d#t1", "attempt": 1, "usd": 0.00980892, "at": "2026-10-07T00:45:19.000790+00:00"}
+{"event": "settle", "trial_id": "52f26403f324d777f3da5d11#t1", "attempt": 1, "usd": 0.00423588, "input_tokens": 554, "output_tokens": 885, "at": "2026-10-07T00:45:19.014666+00:00"}
+{"event": "settle", "trial_id": "5d82553e73a36d0d31086078#t1", "attempt": 1, "usd": 0.00186384, "input_tokens": 659, "output_tokens": 251, "at": "2026-10-07T00:45:19.530334+00:00"}
+{"event": "reserve", "trial_id": "8dcc69ffdd5bace617003371#t1", "attempt": 1, "usd": 0.010527, "at": "2026-10-07T00:45:19.686521+00:00"}
+{"event": "reserve", "trial_id": "aa22bf30b5d2084bc8365a32#t1", "attempt": 1, "usd": 0.00961224, "at": "2026-10-07T00:45:20.211064+00:00"}
+{"event": "settle", "trial_id": "aa22bf30b5d2084bc8365a32#t1", "attempt": 1, "usd": 0.0013186799999999998, "input_tokens": 516, "output_tokens": 161, "at": "2026-10-07T00:45:21.912874+00:00"}
+{"event": "settle", "trial_id": "8dcc69ffdd5bace617003371#t1", "attempt": 1, "usd": 0.0018532800000000001, "input_tokens": 690, "output_tokens": 238, "at": "2026-10-07T00:45:22.153232+00:00"}
+{"event": "reserve", "trial_id": "7df45efdea3a01c20528dc87#t1", "attempt": 1, "usd": 0.01038048, "at": "2026-10-07T00:45:22.667325+00:00"}
+{"event": "reserve", "trial_id": "2ae96d4b48a0709f0d6d6e12#t1", "attempt": 1, "usd": 0.009597719999999999, "at": "2026-10-07T00:45:22.939328+00:00"}
+{"event": "settle", "trial_id": "2ae96d4b48a0709f0d6d6e12#t1", "attempt": 1, "usd": 0.00117612, "input_tokens": 516, "output_tokens": 125, "at": "2026-10-07T00:45:24.444019+00:00"}
+{"event": "settle", "trial_id": "3956aca654cf4d0dbdbc3557#t1", "attempt": 1, "usd": 0.00418308, "input_tokens": 526, "output_tokens": 881, "at": "2026-10-07T00:45:24.909794+00:00"}
+{"event": "settle", "trial_id": "7df45efdea3a01c20528dc87#t1", "attempt": 1, "usd": 0.0019338000000000003, "input_tokens": 658, "output_tokens": 269, "at": "2026-10-07T00:45:25.250828+00:00"}
+{"event": "settle", "trial_id": "3aea241bbb63e1f1ec6c6d3d#t1", "attempt": 1, "usd": 0.0037316400000000005, "input_tokens": 562, "output_tokens": 755, "at": "2026-10-07T00:45:25.283545+00:00"}
+{"event": "reserve", "trial_id": "e5338030ba7a907794c4dd02#t1", "attempt": 1, "usd": 0.010389720000000002, "at": "2026-10-07T00:45:25.292431+00:00"}
+{"event": "reserve", "trial_id": "68782db14f0a7c045be4f6e8#t1", "attempt": 1, "usd": 0.00979836, "at": "2026-10-07T00:45:25.893919+00:00"}
+{"event": "reserve", "trial_id": "fffdc24c74a15aa2992453dd#t1", "attempt": 1, "usd": 0.009665040000000001, "at": "2026-10-07T00:45:26.190313+00:00"}
+{"event": "reserve", "trial_id": "7ed2c6155826e76af0ad152a#t1", "attempt": 1, "usd": 0.00963468, "at": "2026-10-07T00:45:26.278100+00:00"}
+{"event": "settle", "trial_id": "e5338030ba7a907794c4dd02#t1", "attempt": 1, "usd": 0.00203412, "input_tokens": 665, "output_tokens": 292, "at": "2026-10-07T00:45:27.852487+00:00"}
+{"event": "settle", "trial_id": "fffdc24c74a15aa2992453dd#t1", "attempt": 1, "usd": 0.0016539600000000001, "input_tokens": 521, "output_tokens": 244, "at": "2026-10-07T00:45:28.386649+00:00"}
+{"event": "reserve", "trial_id": "24328ea36df12379f17f1469#t1", "attempt": 1, "usd": 0.009638639999999999, "at": "2026-10-07T00:45:28.523398+00:00"}
+{"event": "reserve", "trial_id": "a0e9a191cd03c1d8e8ce47e9#t1", "attempt": 1, "usd": 0.00965316, "at": "2026-10-07T00:45:29.074506+00:00"}
+{"event": "settle", "trial_id": "68782db14f0a7c045be4f6e8#t1", "attempt": 1, "usd": 0.00258588, "input_tokens": 558, "output_tokens": 467, "at": "2026-10-07T00:45:29.705906+00:00"}
+{"event": "settle", "trial_id": "24328ea36df12379f17f1469#t1", "attempt": 1, "usd": 0.0014652, "input_tokens": 522, "output_tokens": 196, "at": "2026-10-07T00:45:30.117419+00:00"}
+{"event": "reserve", "trial_id": "6796a620a487a5e63496854c#t1", "attempt": 1, "usd": 0.00966768, "at": "2026-10-07T00:45:30.380032+00:00"}
+{"event": "reserve", "trial_id": "eb984cf008c2eab76a72b25b#t1", "attempt": 1, "usd": 0.00962544, "at": "2026-10-07T00:45:30.847131+00:00"}
+{"event": "settle", "trial_id": "a0e9a191cd03c1d8e8ce47e9#t1", "attempt": 1, "usd": 0.00198396, "input_tokens": 528, "output_tokens": 325, "at": "2026-10-07T00:45:32.319170+00:00"}
+{"event": "reserve", "trial_id": "2b8a8d9683c2bdb4ec49c120#t1", "attempt": 1, "usd": 0.00927828, "at": "2026-10-07T00:45:32.960056+00:00"}
+{"event": "settle", "trial_id": "6796a620a487a5e63496854c#t1", "attempt": 1, "usd": 0.00602316, "input_tokens": 525, "output_tokens": 1346, "at": "2026-10-07T00:45:40.038900+00:00"}
+{"event": "reserve", "trial_id": "ea165652cf8a40a3d0511afb#t1", "attempt": 1, "usd": 0.0096888, "at": "2026-10-07T00:45:40.629460+00:00"}
+{"event": "settle", "trial_id": "ea165652cf8a40a3d0511afb#t1", "attempt": 1, "usd": 0.0012223200000000003, "input_tokens": 533, "output_tokens": 131, "at": "2026-10-07T00:45:42.184107+00:00"}
+{"event": "settle", "trial_id": "7ed2c6155826e76af0ad152a#t1", "attempt": 1, "usd": 0.00880176, "input_tokens": 524, "output_tokens": 2048, "at": "2026-10-07T00:45:42.790918+00:00"}
+{"event": "reserve", "trial_id": "6ae99ea29ea0280a09c073cb#t1", "attempt": 1, "usd": 0.01033692, "at": "2026-10-07T00:45:42.933157+00:00"}
+{"event": "reserve", "trial_id": "54ccd1e8ca7a38f890a03a7d#t1", "attempt": 1, "usd": 0.00961224, "at": "2026-10-07T00:45:43.653259+00:00"}
+{"event": "settle", "trial_id": "6ae99ea29ea0280a09c073cb#t1", "attempt": 1, "usd": 0.0013358400000000002, "input_tokens": 655, "output_tokens": 119, "at": "2026-10-07T00:45:44.579947+00:00"}
+{"event": "reserve", "trial_id": "5858f85b52c56c14862c95e6#t1", "attempt": 1, "usd": 0.00960168, "at": "2026-10-07T00:45:45.370208+00:00"}
+{"event": "settle", "trial_id": "eb984cf008c2eab76a72b25b#t1", "attempt": 1, "usd": 0.00880044, "input_tokens": 523, "output_tokens": 2048, "at": "2026-10-07T00:45:46.831798+00:00"}
+{"event": "reserve", "trial_id": "85c9a31f5a9ac668f92b41fa#t1", "attempt": 1, "usd": 0.0097086, "at": "2026-10-07T00:45:47.538116+00:00"}
+{"event": "settle", "trial_id": "2b8a8d9683c2bdb4ec49c120#t1", "attempt": 1, "usd": 0.00738408, "input_tokens": 443, "output_tokens": 1717, "at": "2026-10-07T00:45:48.261441+00:00"}
+{"event": "settle", "trial_id": "54ccd1e8ca7a38f890a03a7d#t1", "attempt": 1, "usd": 0.0029013599999999995, "input_tokens": 521, "output_tokens": 559, "at": "2026-10-07T00:45:48.457753+00:00"}
+{"event": "reserve", "trial_id": "0942cef33c2c2857e15d795a#t1", "attempt": 1, "usd": 0.00996204, "at": "2026-10-07T00:45:49.110607+00:00"}
+{"event": "reserve", "trial_id": "0abd6e7f24f26c5ba0fea5f9#t1", "attempt": 1, "usd": 0.01036332, "at": "2026-10-07T00:45:49.369005+00:00"}
+{"event": "settle", "trial_id": "0abd6e7f24f26c5ba0fea5f9#t1", "attempt": 1, "usd": 0.0019404000000000001, "input_tokens": 654, "output_tokens": 272, "at": "2026-10-07T00:45:52.287365+00:00"}
+{"event": "reserve", "trial_id": "662679f02eebb8162cc19e80#t1", "attempt": 1, "usd": 0.0103026, "at": "2026-10-07T00:45:53.033373+00:00"}
+{"event": "settle", "trial_id": "5858f85b52c56c14862c95e6#t1", "attempt": 1, "usd": 0.00475728, "input_tokens": 520, "output_tokens": 1028, "at": "2026-10-07T00:45:53.079885+00:00"}
+{"event": "reserve", "trial_id": "f1dd7cf4cd1d45d0a4e511e0#t1", "attempt": 1, "usd": 0.009597719999999999, "at": "2026-10-07T00:45:53.747807+00:00"}
+{"event": "settle", "trial_id": "0942cef33c2c2857e15d795a#t1", "attempt": 1, "usd": 0.00291984, "input_tokens": 568, "output_tokens": 548, "at": "2026-10-07T00:45:54.454108+00:00"}
+{"event": "reserve", "trial_id": "953bf7720f95fb2704fddf17#t1", "attempt": 1, "usd": 0.010527, "at": "2026-10-07T00:45:55.148245+00:00"}
+{"event": "settle", "trial_id": "f1dd7cf4cd1d45d0a4e511e0#t1", "attempt": 1, "usd": 0.0013134000000000002, "input_tokens": 518, "output_tokens": 159, "at": "2026-10-07T00:45:55.592861+00:00"}
+{"event": "reserve", "trial_id": "ce485a0f1750b1067ac70ccf#t1", "attempt": 1, "usd": 0.009622799999999999, "at": "2026-10-07T00:45:56.339108+00:00"}
+{"event": "settle", "trial_id": "ce485a0f1750b1067ac70ccf#t1", "attempt": 1, "usd": 0.001221, "input_tokens": 520, "output_tokens": 135, "at": "2026-10-07T00:45:58.008326+00:00"}
+{"event": "reserve", "trial_id": "e51bb84d81eab9e6cfb49a2d#t1", "attempt": 1, "usd": 0.00959508, "at": "2026-10-07T00:45:58.582277+00:00"}
+{"event": "settle", "trial_id": "953bf7720f95fb2704fddf17#t1", "attempt": 1, "usd": 0.0028261199999999997, "input_tokens": 689, "output_tokens": 484, "at": "2026-10-07T00:45:58.737135+00:00"}
+{"event": "reserve", "trial_id": "5952ee58f493cff91be5f731#t1", "attempt": 1, "usd": 0.00960696, "at": "2026-10-07T00:45:59.398352+00:00"}
+{"event": "settle", "trial_id": "e51bb84d81eab9e6cfb49a2d#t1", "attempt": 1, "usd": 0.001287, "input_tokens": 513, "output_tokens": 154, "at": "2026-10-07T00:46:00.081962+00:00"}
+{"event": "settle", "trial_id": "85c9a31f5a9ac668f92b41fa#t1", "attempt": 1, "usd": 0.006499679999999999, "input_tokens": 535, "output_tokens": 1463, "at": "2026-10-07T00:46:00.092965+00:00"}
+{"event": "reserve", "trial_id": "678ff483ae740434b9559448#t1", "attempt": 1, "usd": 0.00965448, "at": "2026-10-07T00:46:00.934942+00:00"}
+{"event": "reserve", "trial_id": "abb7e843be71364460311925#t1", "attempt": 1, "usd": 0.00964524, "at": "2026-10-07T00:46:00.957228+00:00"}
+{"event": "settle", "trial_id": "5952ee58f493cff91be5f731#t1", "attempt": 1, "usd": 0.00160908, "input_tokens": 520, "output_tokens": 233, "at": "2026-10-07T00:46:01.295458+00:00"}
+{"event": "reserve", "trial_id": "028cd5b1a01486000dd4fece#t1", "attempt": 1, "usd": 0.00960696, "at": "2026-10-07T00:46:01.934742+00:00"}
+{"event": "settle", "trial_id": "678ff483ae740434b9559448#t1", "attempt": 1, "usd": 0.00146256, "input_tokens": 529, "output_tokens": 193, "at": "2026-10-07T00:46:02.882486+00:00"}
+{"event": "settle", "trial_id": "028cd5b1a01486000dd4fece#t1", "attempt": 1, "usd": 0.00129888, "input_tokens": 525, "output_tokens": 153, "at": "2026-10-07T00:46:03.106259+00:00"}
+{"event": "reserve", "trial_id": "2156449e4104f1b34c9e7619#t1", "attempt": 1, "usd": 0.01040556, "at": "2026-10-07T00:46:03.621673+00:00"}
+{"event": "reserve", "trial_id": "536845fd3eabe4c7a96bc3c3#t1", "attempt": 1, "usd": 0.010365959999999999, "at": "2026-10-07T00:46:03.852599+00:00"}
+{"event": "settle", "trial_id": "2156449e4104f1b34c9e7619#t1", "attempt": 1, "usd": 0.00148236, "input_tokens": 661, "output_tokens": 154, "at": "2026-10-07T00:46:05.447370+00:00"}
+{"event": "reserve", "trial_id": "52915624c2c6b8fea7adc7a1#t1", "attempt": 1, "usd": 0.00961884, "at": "2026-10-07T00:46:06.060391+00:00"}
+{"event": "settle", "trial_id": "662679f02eebb8162cc19e80#t1", "attempt": 1, "usd": 0.00895752, "input_tokens": 642, "output_tokens": 2048, "at": "2026-10-07T00:46:08.610714+00:00"}
+{"event": "reserve", "trial_id": "98fd3121ad19959676555487#t1", "attempt": 1, "usd": 0.010389720000000002, "at": "2026-10-07T00:46:09.221902+00:00"}
+{"event": "settle", "trial_id": "52915624c2c6b8fea7adc7a1#t1", "attempt": 1, "usd": 0.00196152, "input_tokens": 517, "output_tokens": 323, "at": "2026-10-07T00:46:09.335693+00:00"}
+{"event": "reserve", "trial_id": "000bbdbf325c51f246eee247#t1", "attempt": 1, "usd": 0.00959244, "at": "2026-10-07T00:46:10.085693+00:00"}
+{"event": "settle", "trial_id": "000bbdbf325c51f246eee247#t1", "attempt": 1, "usd": 0.00177144, "input_tokens": 517, "output_tokens": 275, "at": "2026-10-07T00:46:12.433081+00:00"}
+{"event": "settle", "trial_id": "abb7e843be71364460311925#t1", "attempt": 1, "usd": 0.0066, "input_tokens": 533, "output_tokens": 1489, "at": "2026-10-07T00:46:12.492619+00:00"}
+{"event": "reserve", "trial_id": "37f85fc7d5c476146507c59d#t1", "attempt": 1, "usd": 0.00970332, "at": "2026-10-07T00:46:13.219558+00:00"}
+{"event": "reserve", "trial_id": "fb6d61399712e82313ac3e94#t1", "attempt": 1, "usd": 0.009599040000000001, "at": "2026-10-07T00:46:13.294117+00:00"}
+{"event": "settle", "trial_id": "536845fd3eabe4c7a96bc3c3#t1", "attempt": 1, "usd": 0.00613668, "input_tokens": 662, "output_tokens": 1329, "at": "2026-10-07T00:46:13.398248+00:00"}
+{"event": "reserve", "trial_id": "9232ec021e413bde83f3b0b2#t1", "attempt": 1, "usd": 0.00962148, "at": "2026-10-07T00:46:14.050886+00:00"}
+{"event": "settle", "trial_id": "37f85fc7d5c476146507c59d#t1", "attempt": 1, "usd": 0.00133848, "input_tokens": 534, "output_tokens": 160, "at": "2026-10-07T00:46:14.926106+00:00"}
+{"event": "reserve", "trial_id": "58ff385fc20f48befbcba37e#t1", "attempt": 1, "usd": 0.01034088, "at": "2026-10-07T00:46:15.615222+00:00"}
+{"event": "settle", "trial_id": "9232ec021e413bde83f3b0b2#t1", "attempt": 1, "usd": 0.00121704, "input_tokens": 529, "output_tokens": 131, "at": "2026-10-07T00:46:15.636254+00:00"}
+{"event": "reserve", "trial_id": "1e7effa751a0b7d19589793d#t1", "attempt": 1, "usd": 0.01033692, "at": "2026-10-07T00:46:16.313203+00:00"}
+{"event": "settle", "trial_id": "98fd3121ad19959676555487#t1", "attempt": 1, "usd": 0.0042847200000000005, "input_tokens": 663, "output_tokens": 861, "at": "2026-10-07T00:46:16.887216+00:00"}
+{"event": "reserve", "trial_id": "46216c7a29835187c9c1b7cf#t1", "attempt": 1, "usd": 0.00967032, "at": "2026-10-07T00:46:17.597446+00:00"}
+{"event": "settle", "trial_id": "58ff385fc20f48befbcba37e#t1", "attempt": 1, "usd": 0.0021436800000000002, "input_tokens": 649, "output_tokens": 325, "at": "2026-10-07T00:46:18.058113+00:00"}
+{"event": "settle", "trial_id": "fb6d61399712e82313ac3e94#t1", "attempt": 1, "usd": 0.0027891599999999997, "input_tokens": 517, "output_tokens": 532, "at": "2026-10-07T00:46:18.260472+00:00"}
+{"event": "settle", "trial_id": "1e7effa751a0b7d19589793d#t1", "attempt": 1, "usd": 0.00191004, "input_tokens": 649, "output_tokens": 266, "at": "2026-10-07T00:46:18.513043+00:00"}
+{"event": "reserve", "trial_id": "4e713923a3748cef142714d8#t1", "attempt": 1, "usd": 0.009690119999999998, "at": "2026-10-07T00:46:18.730715+00:00"}
+{"event": "reserve", "trial_id": "7978d4f9c670ea597badc0e2#t1", "attempt": 1, "usd": 0.01037652, "at": "2026-10-07T00:46:18.993212+00:00"}
+{"event": "reserve", "trial_id": "427facc7631131e3cd559bb4#t1", "attempt": 1, "usd": 0.0095964, "at": "2026-10-07T00:46:19.256334+00:00"}
+{"event": "settle", "trial_id": "46216c7a29835187c9c1b7cf#t1", "attempt": 1, "usd": 0.00159852, "input_tokens": 530, "output_tokens": 227, "at": "2026-10-07T00:46:19.742177+00:00"}
+{"event": "reserve", "trial_id": "628ee33cdc906dce8471344b#t1", "attempt": 1, "usd": 0.00960828, "at": "2026-10-07T00:46:20.769747+00:00"}
+{"event": "settle", "trial_id": "427facc7631131e3cd559bb4#t1", "attempt": 1, "usd": 0.0021027600000000004, "input_tokens": 522, "output_tokens": 357, "at": "2026-10-07T00:46:22.608627+00:00"}
+{"event": "reserve", "trial_id": "fc72fd95062d61ce66cbd390#t1", "attempt": 1, "usd": 0.010422720000000002, "at": "2026-10-07T00:46:23.296960+00:00"}
+{"event": "settle", "trial_id": "628ee33cdc906dce8471344b#t1", "attempt": 1, "usd": 0.0022321199999999998, "input_tokens": 518, "output_tokens": 391, "at": "2026-10-07T00:46:24.176797+00:00"}
+{"event": "reserve", "trial_id": "5cf55a94c4e8c53a40b0d958#t1", "attempt": 1, "usd": 0.00966108, "at": "2026-10-07T00:46:24.881736+00:00"}
+{"event": "settle", "trial_id": "4e713923a3748cef142714d8#t1", "attempt": 1, "usd": 0.0042768, "input_tokens": 525, "output_tokens": 905, "at": "2026-10-07T00:46:25.884587+00:00"}
+{"event": "settle", "trial_id": "7978d4f9c670ea597badc0e2#t1", "attempt": 1, "usd": 0.0040458000000000004, "input_tokens": 662, "output_tokens": 801, "at": "2026-10-07T00:46:25.896028+00:00"}
+{"event": "settle", "trial_id": "5cf55a94c4e8c53a40b0d958#t1", "attempt": 1, "usd": 0.00130548, "input_tokens": 518, "output_tokens": 157, "at": "2026-10-07T00:46:26.220944+00:00"}
+{"event": "reserve", "trial_id": "d06596cb42a97a8ea1f4e430#t1", "attempt": 1, "usd": 0.01034616, "at": "2026-10-07T00:46:26.776824+00:00"}
+{"event": "reserve", "trial_id": "05f40e2dc514d5da4ba4bb9f#t1", "attempt": 1, "usd": 0.0096162, "at": "2026-10-07T00:46:26.833577+00:00"}
+{"event": "reserve", "trial_id": "0361fb3354a7a2377210c360#t1", "attempt": 1, "usd": 0.009638639999999999, "at": "2026-10-07T00:46:27.243206+00:00"}
+{"event": "settle", "trial_id": "d06596cb42a97a8ea1f4e430#t1", "attempt": 1, "usd": 0.00166452, "input_tokens": 652, "output_tokens": 203, "at": "2026-10-07T00:46:28.848694+00:00"}
+{"event": "reserve", "trial_id": "7a05948c7be5aee258ffb535#t1", "attempt": 1, "usd": 0.00960696, "at": "2026-10-07T00:46:29.563175+00:00"}
+{"event": "settle", "trial_id": "7a05948c7be5aee258ffb535#t1", "attempt": 1, "usd": 0.00138204, "input_tokens": 525, "output_tokens": 174, "at": "2026-10-07T00:46:31.083221+00:00"}
+{"event": "settle", "trial_id": "0361fb3354a7a2377210c360#t1", "attempt": 1, "usd": 0.00256608, "input_tokens": 528, "output_tokens": 472, "at": "2026-10-07T00:46:31.462781+00:00"}
+{"event": "reserve", "trial_id": "d5abef292c46b8a3d7055662#t1", "attempt": 1, "usd": 0.00966768, "at": "2026-10-07T00:46:31.707834+00:00"}
+{"event": "reserve", "trial_id": "fead1efa4b44ac23af675d3f#t1", "attempt": 1, "usd": 0.00965844, "at": "2026-10-07T00:46:32.071303+00:00"}
+{"event": "settle", "trial_id": "05f40e2dc514d5da4ba4bb9f#t1", "attempt": 1, "usd": 0.0036722400000000002, "input_tokens": 526, "output_tokens": 752, "at": "2026-10-07T00:46:32.154301+00:00"}
+{"event": "reserve", "trial_id": "11832cb46255782ede057417#t1", "attempt": 1, "usd": 0.01039632, "at": "2026-10-07T00:46:32.732715+00:00"}
+{"event": "settle", "trial_id": "11832cb46255782ede057417#t1", "attempt": 1, "usd": 0.00139524, "input_tokens": 658, "output_tokens": 133, "at": "2026-10-07T00:46:34.253338+00:00"}
+{"event": "settle", "trial_id": "fead1efa4b44ac23af675d3f#t1", "attempt": 1, "usd": 0.0017582400000000003, "input_tokens": 519, "output_tokens": 271, "at": "2026-10-07T00:46:34.418996+00:00"}
+{"event": "settle", "trial_id": "d5abef292c46b8a3d7055662#t1", "attempt": 1, "usd": 0.00199452, "input_tokens": 524, "output_tokens": 329, "at": "2026-10-07T00:46:34.532177+00:00"}
+{"event": "reserve", "trial_id": "dcbcde60c2e8ab04717526d9#t1", "attempt": 1, "usd": 0.009704639999999999, "at": "2026-10-07T00:46:35.257658+00:00"}
+{"event": "reserve", "trial_id": "86887b3e5c29b7dc06e0b9b4#t1", "attempt": 1, "usd": 0.00963732, "at": "2026-10-07T00:46:35.433076+00:00"}
+{"event": "reserve", "trial_id": "338ed2ff5571385958bcf521#t1", "attempt": 1, "usd": 0.009584520000000001, "at": "2026-10-07T00:46:35.628869+00:00"}
+{"event": "settle", "trial_id": "fc72fd95062d61ce66cbd390#t1", "attempt": 1, "usd": 0.0075583199999999994, "input_tokens": 662, "output_tokens": 1688, "at": "2026-10-07T00:46:35.977398+00:00"}
+{"event": "reserve", "trial_id": "d5443e8cffd842768fff1fee#t1", "attempt": 1, "usd": 0.010355399999999999, "at": "2026-10-07T00:46:36.732624+00:00"}
+{"event": "settle", "trial_id": "338ed2ff5571385958bcf521#t1", "attempt": 1, "usd": 0.00129624, "input_tokens": 517, "output_tokens": 155, "at": "2026-10-07T00:46:37.552222+00:00"}
+{"event": "reserve", "trial_id": "6515cfd847c519f7e5c308a4#t1", "attempt": 1, "usd": 0.00966108, "at": "2026-10-07T00:46:38.235205+00:00"}
+{"event": "settle", "trial_id": "dcbcde60c2e8ab04717526d9#t1", "attempt": 1, "usd": 0.0023694000000000002, "input_tokens": 532, "output_tokens": 421, "at": "2026-10-07T00:46:38.987047+00:00"}
+{"event": "settle", "trial_id": "d5443e8cffd842768fff1fee#t1", "attempt": 1, "usd": 0.00195228, "input_tokens": 660, "output_tokens": 273, "at": "2026-10-07T00:46:39.285464+00:00"}
+{"event": "reserve", "trial_id": "ce33e1b301baa900f445650e#t1", "attempt": 1, "usd": 0.009309959999999999, "at": "2026-10-07T00:46:39.803318+00:00"}
+{"event": "reserve", "trial_id": "7bd13105ddc65bc365dc0b02#t1", "attempt": 1, "usd": 0.01035804, "at": "2026-10-07T00:46:40.149493+00:00"}
+{"event": "settle", "trial_id": "6515cfd847c519f7e5c308a4#t1", "attempt": 1, "usd": 0.00164736, "input_tokens": 528, "output_tokens": 240, "at": "2026-10-07T00:46:40.750407+00:00"}
+{"event": "reserve", "trial_id": "037e04e7d42731b063e910ec#t1", "attempt": 1, "usd": 0.009713880000000001, "at": "2026-10-07T00:46:41.557155+00:00"}
+{"event": "settle", "trial_id": "ce33e1b301baa900f445650e#t1", "attempt": 1, "usd": 0.0015562800000000002, "input_tokens": 444, "output_tokens": 245, "at": "2026-10-07T00:46:42.824281+00:00"}
+{"event": "settle", "trial_id": "037e04e7d42731b063e910ec#t1", "attempt": 1, "usd": 0.0012843600000000002, "input_tokens": 538, "output_tokens": 145, "at": "2026-10-07T00:46:43.282192+00:00"}
+{"event": "reserve", "trial_id": "bf4470916ede72facfc2091e#t1", "attempt": 1, "usd": 0.00929016, "at": "2026-10-07T00:46:43.557491+00:00"}
+{"event": "settle", "trial_id": "7bd13105ddc65bc365dc0b02#t1", "attempt": 1, "usd": 0.00246708, "input_tokens": 654, "output_tokens": 405, "at": "2026-10-07T00:46:43.650397+00:00"}
+{"event": "reserve", "trial_id": "b83323ba287316c89d67f2e7#t1", "attempt": 1, "usd": 0.00958848, "at": "2026-10-07T00:46:44.144677+00:00"}
+{"event": "reserve", "trial_id": "117b8c5544be896821116cb1#t1", "attempt": 1, "usd": 0.01040688, "at": "2026-10-07T00:46:44.551116+00:00"}
+{"event": "settle", "trial_id": "bf4470916ede72facfc2091e#t1", "attempt": 1, "usd": 0.0013318800000000001, "input_tokens": 445, "output_tokens": 188, "at": "2026-10-07T00:46:46.181758+00:00"}
+{"event": "reserve", "trial_id": "4a1a88a41bcb09d5aca09a5f#t1", "attempt": 1, "usd": 0.010395, "at": "2026-10-07T00:46:46.783753+00:00"}
+{"event": "settle", "trial_id": "b83323ba287316c89d67f2e7#t1", "attempt": 1, "usd": 0.00204864, "input_tokens": 511, "output_tokens": 347, "at": "2026-10-07T00:46:47.228360+00:00"}
+{"event": "settle", "trial_id": "117b8c5544be896821116cb1#t1", "attempt": 1, "usd": 0.00202488, "input_tokens": 667, "output_tokens": 289, "at": "2026-10-07T00:46:47.594592+00:00"}
+{"event": "reserve", "trial_id": "b2422aeab72ff0e911f26416#t1", "attempt": 1, "usd": 0.010421399999999999, "at": "2026-10-07T00:46:48.295033+00:00"}
+{"event": "settle", "trial_id": "4a1a88a41bcb09d5aca09a5f#t1", "attempt": 1, "usd": 0.00155892, "input_tokens": 659, "output_tokens": 174, "at": "2026-10-07T00:46:48.346488+00:00"}
+{"event": "reserve", "trial_id": "c9c66f494c1611759c5068d4#t1", "attempt": 1, "usd": 0.009597719999999999, "at": "2026-10-07T00:46:48.533251+00:00"}
+{"event": "reserve", "trial_id": "656285905faa142138650d5a#t1", "attempt": 1, "usd": 0.009630719999999999, "at": "2026-10-07T00:46:49.065016+00:00"}
+{"event": "settle", "trial_id": "c9c66f494c1611759c5068d4#t1", "attempt": 1, "usd": 0.00122892, "input_tokens": 532, "output_tokens": 133, "at": "2026-10-07T00:46:50.093744+00:00"}
+{"event": "reserve", "trial_id": "3511255174e4bd1866282339#t1", "attempt": 1, "usd": 0.00964392, "at": "2026-10-07T00:46:50.761322+00:00"}
+{"event": "settle", "trial_id": "b2422aeab72ff0e911f26416#t1", "attempt": 1, "usd": 0.0019602, "input_tokens": 663, "output_tokens": 274, "at": "2026-10-07T00:46:50.781897+00:00"}
+{"event": "reserve", "trial_id": "ac875a779cebc4e3b06fd964#t1", "attempt": 1, "usd": 0.010418760000000001, "at": "2026-10-07T00:46:51.464023+00:00"}
+{"event": "settle", "trial_id": "3511255174e4bd1866282339#t1", "attempt": 1, "usd": 0.0012738000000000003, "input_tokens": 533, "output_tokens": 144, "at": "2026-10-07T00:46:51.953477+00:00"}
+{"event": "settle", "trial_id": "656285905faa142138650d5a#t1", "attempt": 1, "usd": 0.0025766400000000003, "input_tokens": 521, "output_tokens": 477, "at": "2026-10-07T00:46:52.498554+00:00"}
+{"event": "reserve", "trial_id": "a97bf5365a8d043847f1baeb#t1", "attempt": 1, "usd": 0.01039632, "at": "2026-10-07T00:46:52.595864+00:00"}
+{"event": "settle", "trial_id": "86887b3e5c29b7dc06e0b9b4#t1", "attempt": 1, "usd": 0.00880572, "input_tokens": 527, "output_tokens": 2048, "at": "2026-10-07T00:46:52.986667+00:00"}
+{"event": "reserve", "trial_id": "4dc5d35783047629008eafd3#t1", "attempt": 1, "usd": 0.010400280000000001, "at": "2026-10-07T00:46:53.166402+00:00"}
+{"event": "reserve", "trial_id": "b072ba7f55457637adb269e4#t1", "attempt": 1, "usd": 0.00968616, "at": "2026-10-07T00:46:53.705488+00:00"}
+{"event": "settle", "trial_id": "a97bf5365a8d043847f1baeb#t1", "attempt": 1, "usd": 0.0019219200000000001, "input_tokens": 655, "output_tokens": 267, "at": "2026-10-07T00:46:55.197607+00:00"}
+{"event": "settle", "trial_id": "ac875a779cebc4e3b06fd964#t1", "attempt": 1, "usd": 0.0028591199999999997, "input_tokens": 663, "output_tokens": 501, "at": "2026-10-07T00:46:55.364216+00:00"}
+{"event": "reserve", "trial_id": "f4a6d4c77f13bcb9780c3c4f#t1", "attempt": 1, "usd": 0.01035408, "at": "2026-10-07T00:46:55.910710+00:00"}
+{"event": "settle", "trial_id": "4dc5d35783047629008eafd3#t1", "attempt": 1, "usd": 0.0022479600000000002, "input_tokens": 659, "output_tokens": 348, "at": "2026-10-07T00:46:55.965940+00:00"}
+{"event": "reserve", "trial_id": "4bcad9f243f83b2b17407631#t1", "attempt": 1, "usd": 0.00961224, "at": "2026-10-07T00:46:56.137222+00:00"}
+{"event": "settle", "trial_id": "b072ba7f55457637adb269e4#t1", "attempt": 1, "usd": 0.00191664, "input_tokens": 531, "output_tokens": 307, "at": "2026-10-07T00:46:56.178152+00:00"}
+{"event": "reserve", "trial_id": "b5d2b53a11f3a95e6593dc8a#t1", "attempt": 1, "usd": 0.00962148, "at": "2026-10-07T00:46:56.769821+00:00"}
+{"event": "reserve", "trial_id": "ba19d93f81c5701c5290045b#t1", "attempt": 1, "usd": 0.009620159999999999, "at": "2026-10-07T00:46:56.934523+00:00"}
+{"event": "settle", "trial_id": "b5d2b53a11f3a95e6593dc8a#t1", "attempt": 1, "usd": 0.0012698400000000002, "input_tokens": 524, "output_tokens": 146, "at": "2026-10-07T00:46:58.369086+00:00"}
+{"event": "settle", "trial_id": "4bcad9f243f83b2b17407631#t1", "attempt": 1, "usd": 0.00227304, "input_tokens": 516, "output_tokens": 402, "at": "2026-10-07T00:46:59.049301+00:00"}
+{"event": "reserve", "trial_id": "feffe7e887668b9176f6a9ad#t1", "attempt": 1, "usd": 0.00961884, "at": "2026-10-07T00:46:59.101299+00:00"}
+{"event": "settle", "trial_id": "f4a6d4c77f13bcb9780c3c4f#t1", "attempt": 1, "usd": 0.0023535599999999998, "input_tokens": 655, "output_tokens": 376, "at": "2026-10-07T00:46:59.176828+00:00"}
+{"event": "reserve", "trial_id": "ba1d41ce8c6f8f6d21631918#t1", "attempt": 1, "usd": 0.01032504, "at": "2026-10-07T00:46:59.754357+00:00"}
+{"event": "reserve", "trial_id": "849b286f810b11123de7476d#t1", "attempt": 1, "usd": 0.00932052, "at": "2026-10-07T00:46:59.887727+00:00"}
+{"event": "settle", "trial_id": "feffe7e887668b9176f6a9ad#t1", "attempt": 1, "usd": 0.0012341999999999998, "input_tokens": 527, "output_tokens": 136, "at": "2026-10-07T00:47:00.636132+00:00"}
+{"event": "reserve", "trial_id": "2d9d03ffde69f0830a642454#t1", "attempt": 1, "usd": 0.009663719999999999, "at": "2026-10-07T00:47:01.247747+00:00"}
+{"event": "settle", "trial_id": "ba19d93f81c5701c5290045b#t1", "attempt": 1, "usd": 0.0027508800000000003, "input_tokens": 521, "output_tokens": 521, "at": "2026-10-07T00:47:01.416688+00:00"}
+{"event": "settle", "trial_id": "849b286f810b11123de7476d#t1", "attempt": 1, "usd": 0.0013332, "input_tokens": 449, "output_tokens": 187, "at": "2026-10-07T00:47:01.862478+00:00"}
+{"event": "settle", "trial_id": "ba1d41ce8c6f8f6d21631918#t1", "attempt": 1, "usd": 0.00179388, "input_tokens": 648, "output_tokens": 237, "at": "2026-10-07T00:47:02.010203+00:00"}
+{"event": "reserve", "trial_id": "6d82e67fe0c10f580cea80b0#t1", "attempt": 1, "usd": 0.01039764, "at": "2026-10-07T00:47:02.119080+00:00"}
+{"event": "reserve", "trial_id": "2f33fa0466831dd94d23bda2#t1", "attempt": 1, "usd": 0.01050192, "at": "2026-10-07T00:47:02.609718+00:00"}
+{"event": "reserve", "trial_id": "b6efafd9a12c8aa72a5fa7d9#t1", "attempt": 1, "usd": 0.00969276, "at": "2026-10-07T00:47:02.755161+00:00"}
+{"event": "settle", "trial_id": "2d9d03ffde69f0830a642454#t1", "attempt": 1, "usd": 0.00198396, "input_tokens": 522, "output_tokens": 327, "at": "2026-10-07T00:47:03.913555+00:00"}
+{"event": "settle", "trial_id": "b6efafd9a12c8aa72a5fa7d9#t1", "attempt": 1, "usd": 0.00140976, "input_tokens": 528, "output_tokens": 180, "at": "2026-10-07T00:47:04.232411+00:00"}
+{"event": "settle", "trial_id": "6d82e67fe0c10f580cea80b0#t1", "attempt": 1, "usd": 0.0019192800000000002, "input_tokens": 662, "output_tokens": 264, "at": "2026-10-07T00:47:04.623934+00:00"}
+{"event": "reserve", "trial_id": "f8e795a28f8891f0534ee3ef#t1", "attempt": 1, "usd": 0.00931656, "at": "2026-10-07T00:47:04.634965+00:00"}
+{"event": "reserve", "trial_id": "f422cf1cb846496cc5e47f26#t1", "attempt": 1, "usd": 0.01055208, "at": "2026-10-07T00:47:04.981185+00:00"}
+{"event": "reserve", "trial_id": "46556e7d74b13447c4adeb66#t1", "attempt": 1, "usd": 0.00958584, "at": "2026-10-07T00:47:05.407645+00:00"}
+{"event": "settle", "trial_id": "2f33fa0466831dd94d23bda2#t1", "attempt": 1, "usd": 0.0020209200000000003, "input_tokens": 685, "output_tokens": 282, "at": "2026-10-07T00:47:05.537386+00:00"}
+{"event": "reserve", "trial_id": "0dc245725928f675ca777fe8#t1", "attempt": 1, "usd": 0.00965316, "at": "2026-10-07T00:47:06.525913+00:00"}
+{"event": "settle", "trial_id": "f8e795a28f8891f0534ee3ef#t1", "attempt": 1, "usd": 0.0013147200000000001, "input_tokens": 447, "output_tokens": 183, "at": "2026-10-07T00:47:06.871900+00:00"}
+{"event": "settle", "trial_id": "46556e7d74b13447c4adeb66#t1", "attempt": 1, "usd": 0.0014493600000000002, "input_tokens": 513, "output_tokens": 195, "at": "2026-10-07T00:47:07.341699+00:00"}
+{"event": "reserve", "trial_id": "32fbc589a3d05b60d80ae4d6#t1", "attempt": 1, "usd": 0.00968748, "at": "2026-10-07T00:47:07.665651+00:00"}
+{"event": "reserve", "trial_id": "5c4c89bb72036eafe5c0f7fb#t1", "attempt": 1, "usd": 0.010388399999999999, "at": "2026-10-07T00:47:08.075292+00:00"}
+{"event": "settle", "trial_id": "0dc245725928f675ca777fe8#t1", "attempt": 1, "usd": 0.00147708, "input_tokens": 525, "output_tokens": 198, "at": "2026-10-07T00:47:08.757146+00:00"}
+{"event": "reserve", "trial_id": "e6d98c2a6c81b217e0f55ef0#t1", "attempt": 1, "usd": 0.01031448, "at": "2026-10-07T00:47:09.440836+00:00"}
+{"event": "settle", "trial_id": "32fbc589a3d05b60d80ae4d6#t1", "attempt": 1, "usd": 0.00138996, "input_tokens": 534, "output_tokens": 173, "at": "2026-10-07T00:47:09.598403+00:00"}
+{"event": "reserve", "trial_id": "f748188cc65f895d57d3b65c#t1", "attempt": 1, "usd": 0.00957396, "at": "2026-10-07T00:47:10.261374+00:00"}
+{"event": "settle", "trial_id": "e6d98c2a6c81b217e0f55ef0#t1", "attempt": 1, "usd": 0.00159324, "input_tokens": 646, "output_tokens": 187, "at": "2026-10-07T00:47:11.276635+00:00"}
+{"event": "settle", "trial_id": "f422cf1cb846496cc5e47f26#t1", "attempt": 1, "usd": 0.00398508, "input_tokens": 694, "output_tokens": 775, "at": "2026-10-07T00:47:11.287310+00:00"}
+{"event": "settle", "trial_id": "f748188cc65f895d57d3b65c#t1", "attempt": 1, "usd": 0.00129756, "input_tokens": 512, "output_tokens": 157, "at": "2026-10-07T00:47:12.044809+00:00"}
+{"event": "reserve", "trial_id": "b93f8a34cdea7916b0422ec6#t1", "attempt": 1, "usd": 0.01034616, "at": "2026-10-07T00:47:12.095328+00:00"}
+{"event": "reserve", "trial_id": "552cafd2a4f219b55e2be312#t1", "attempt": 1, "usd": 0.009605639999999999, "at": "2026-10-07T00:47:12.114346+00:00"}
+{"event": "reserve", "trial_id": "b78939b35f5829b2730ebab8#t1", "attempt": 1, "usd": 0.00963732, "at": "2026-10-07T00:47:12.748520+00:00"}
+{"event": "settle", "trial_id": "552cafd2a4f219b55e2be312#t1", "attempt": 1, "usd": 0.00129888, "input_tokens": 522, "output_tokens": 154, "at": "2026-10-07T00:47:13.799009+00:00"}
+{"event": "reserve", "trial_id": "60159644df6022f029808db0#t1", "attempt": 1, "usd": 0.00978912, "at": "2026-10-07T00:47:14.443828+00:00"}
+{"event": "settle", "trial_id": "b78939b35f5829b2730ebab8#t1", "attempt": 1, "usd": 0.0021516, "input_tokens": 526, "output_tokens": 368, "at": "2026-10-07T00:47:16.265898+00:00"}
+{"event": "reserve", "trial_id": "e32a5815cd17b59cf9cfd322#t1", "attempt": 1, "usd": 0.01039104, "at": "2026-10-07T00:47:16.932314+00:00"}
+{"event": "settle", "trial_id": "b93f8a34cdea7916b0422ec6#t1", "attempt": 1, "usd": 0.00354552, "input_tokens": 655, "output_tokens": 677, "at": "2026-10-07T00:47:17.501182+00:00"}
+{"event": "reserve", "trial_id": "faa4e9923c84322a4718dea1#t1", "attempt": 1, "usd": 0.00966636, "at": "2026-10-07T00:47:18.160567+00:00"}
+{"event": "settle", "trial_id": "e32a5815cd17b59cf9cfd322#t1", "attempt": 1, "usd": 0.00209352, "input_tokens": 662, "output_tokens": 308, "at": "2026-10-07T00:47:19.635495+00:00"}
+{"event": "reserve", "trial_id": "99e555e672df413d8e0515c3#t1", "attempt": 1, "usd": 0.01050588, "at": "2026-10-07T00:47:20.376928+00:00"}
+{"event": "settle", "trial_id": "faa4e9923c84322a4718dea1#t1", "attempt": 1, "usd": 0.00167376, "input_tokens": 521, "output_tokens": 249, "at": "2026-10-07T00:47:20.821385+00:00"}
+{"event": "reserve", "trial_id": "0b0f4a95c8b383ef504baf2e#t1", "attempt": 1, "usd": 0.00966768, "at": "2026-10-07T00:47:21.539582+00:00"}
+{"event": "settle", "trial_id": "0b0f4a95c8b383ef504baf2e#t1", "attempt": 1, "usd": 0.00152724, "input_tokens": 524, "output_tokens": 211, "at": "2026-10-07T00:47:23.948582+00:00"}
+{"event": "settle", "trial_id": "5c4c89bb72036eafe5c0f7fb#t1", "attempt": 1, "usd": 0.008976, "input_tokens": 656, "output_tokens": 2048, "at": "2026-10-07T00:47:24.163277+00:00"}
+{"event": "reserve", "trial_id": "d14b191e21c9ebe5b5867c69#t1", "attempt": 1, "usd": 0.00967824, "at": "2026-10-07T00:47:24.704668+00:00"}
+{"event": "reserve", "trial_id": "291d03921ccb763c800704cc#t1", "attempt": 1, "usd": 0.009617520000000001, "at": "2026-10-07T00:47:24.922063+00:00"}
+{"event": "settle", "trial_id": "60159644df6022f029808db0#t1", "attempt": 1, "usd": 0.00610896, "input_tokens": 557, "output_tokens": 1357, "at": "2026-10-07T00:47:25.115911+00:00"}
+{"event": "settle", "trial_id": "99e555e672df413d8e0515c3#t1", "attempt": 1, "usd": 0.00330396, "input_tokens": 688, "output_tokens": 605, "at": "2026-10-07T00:47:25.390570+00:00"}
+{"event": "reserve", "trial_id": "074886fc71db2b2ca0b50871#t1", "attempt": 1, "usd": 0.00964524, "at": "2026-10-07T00:47:25.874284+00:00"}
+{"event": "reserve", "trial_id": "581c1fd729fc563b556b4a64#t1", "attempt": 1, "usd": 0.01033956, "at": "2026-10-07T00:47:26.161380+00:00"}
+{"event": "settle", "trial_id": "291d03921ccb763c800704cc#t1", "attempt": 1, "usd": 0.00130944, "input_tokens": 530, "output_tokens": 154, "at": "2026-10-07T00:47:26.636585+00:00"}
+{"event": "settle", "trial_id": "074886fc71db2b2ca0b50871#t1", "attempt": 1, "usd": 0.001122, "input_tokens": 526, "output_tokens": 108, "at": "2026-10-07T00:47:27.212802+00:00"}
+{"event": "reserve", "trial_id": "780367a50fb21532a3ea6539#t1", "attempt": 1, "usd": 0.00967692, "at": "2026-10-07T00:47:27.447129+00:00"}
+{"event": "settle", "trial_id": "d14b191e21c9ebe5b5867c69#t1", "attempt": 1, "usd": 0.00227436, "input_tokens": 529, "output_tokens": 398, "at": "2026-10-07T00:47:27.886447+00:00"}
+{"event": "reserve", "trial_id": "dc442543d13f351ae0f0d834#t1", "attempt": 1, "usd": 0.00967824, "at": "2026-10-07T00:47:27.915583+00:00"}
+{"event": "settle", "trial_id": "581c1fd729fc563b556b4a64#t1", "attempt": 1, "usd": 0.0018968400000000001, "input_tokens": 654, "output_tokens": 261, "at": "2026-10-07T00:47:28.212485+00:00"}
+{"event": "reserve", "trial_id": "4539c5a35b64072160ab52f2#t1", "attempt": 1, "usd": 0.00967824, "at": "2026-10-07T00:47:28.655464+00:00"}
+{"event": "reserve", "trial_id": "d4658ad671a3357f012f1f85#t1", "attempt": 1, "usd": 0.00961224, "at": "2026-10-07T00:47:29.023997+00:00"}
+{"event": "settle", "trial_id": "780367a50fb21532a3ea6539#t1", "attempt": 1, "usd": 0.00167508, "input_tokens": 531, "output_tokens": 246, "at": "2026-10-07T00:47:29.708797+00:00"}
+{"event": "settle", "trial_id": "dc442543d13f351ae0f0d834#t1", "attempt": 1, "usd": 0.00134376, "input_tokens": 526, "output_tokens": 164, "at": "2026-10-07T00:47:29.734417+00:00"}
+{"event": "settle", "trial_id": "4539c5a35b64072160ab52f2#t1", "attempt": 1, "usd": 0.0013318800000000001, "input_tokens": 532, "output_tokens": 159, "at": "2026-10-07T00:47:30.062963+00:00"}
+{"event": "reserve", "trial_id": "91070b759d7978e7f41c0a09#t1", "attempt": 1, "usd": 0.009624119999999998, "at": "2026-10-07T00:47:30.505218+00:00"}
+{"event": "reserve", "trial_id": "20339c4f23410389eaa1a8bd#t1", "attempt": 1, "usd": 0.01031052, "at": "2026-10-07T00:47:30.533063+00:00"}
+{"event": "reserve", "trial_id": "ada263267b10aff4b96121d9#t1", "attempt": 1, "usd": 0.00967956, "at": "2026-10-07T00:47:30.908172+00:00"}
+{"event": "settle", "trial_id": "91070b759d7978e7f41c0a09#t1", "attempt": 1, "usd": 0.0013728000000000002, "input_tokens": 521, "output_tokens": 173, "at": "2026-10-07T00:47:32.090763+00:00"}
+{"event": "settle", "trial_id": "20339c4f23410389eaa1a8bd#t1", "attempt": 1, "usd": 0.0016368, "input_tokens": 649, "output_tokens": 197, "at": "2026-10-07T00:47:32.482263+00:00"}
+{"event": "settle", "trial_id": "ada263267b10aff4b96121d9#t1", "attempt": 1, "usd": 0.0014124, "input_tokens": 530, "output_tokens": 180, "at": "2026-10-07T00:47:32.777838+00:00"}
+{"event": "reserve", "trial_id": "5b854b9a05eee3a192bcd987#t1", "attempt": 1, "usd": 0.01036464, "at": "2026-10-07T00:47:33.121438+00:00"}
+{"event": "reserve", "trial_id": "1f87a4bc670417cd658345e4#t1", "attempt": 1, "usd": 0.00962148, "at": "2026-10-07T00:47:33.498794+00:00"}
+{"event": "reserve", "trial_id": "931898926fe4f123d1dd78c5#t1", "attempt": 1, "usd": 0.010329, "at": "2026-10-07T00:47:33.688387+00:00"}
+{"event": "settle", "trial_id": "1f87a4bc670417cd658345e4#t1", "attempt": 1, "usd": 0.0013794, "input_tokens": 523, "output_tokens": 174, "at": "2026-10-07T00:47:35.452929+00:00"}
+{"event": "settle", "trial_id": "931898926fe4f123d1dd78c5#t1", "attempt": 1, "usd": 0.0017001599999999998, "input_tokens": 652, "output_tokens": 212, "at": "2026-10-07T00:47:35.773741+00:00"}
+{"event": "settle", "trial_id": "5b854b9a05eee3a192bcd987#t1", "attempt": 1, "usd": 0.0020697600000000003, "input_tokens": 665, "output_tokens": 301, "at": "2026-10-07T00:47:35.786283+00:00"}
+{"event": "reserve", "trial_id": "0fb811ebf6c246638b21ddf5#t1", "attempt": 1, "usd": 0.00997392, "at": "2026-10-07T00:47:36.163018+00:00"}
+{"event": "reserve", "trial_id": "c5bd3f0aaaea9df0ebf8153f#t1", "attempt": 1, "usd": 0.009803639999999999, "at": "2026-10-07T00:47:36.567194+00:00"}
+{"event": "reserve", "trial_id": "2b8beae1ae6aeed67abee178#t1", "attempt": 1, "usd": 0.010311840000000001, "at": "2026-10-07T00:47:36.581671+00:00"}
+{"event": "settle", "trial_id": "2b8beae1ae6aeed67abee178#t1", "attempt": 1, "usd": 0.00155496, "input_tokens": 647, "output_tokens": 177, "at": "2026-10-07T00:47:38.490973+00:00"}
+{"event": "settle", "trial_id": "0fb811ebf6c246638b21ddf5#t1", "attempt": 1, "usd": 0.00198396, "input_tokens": 570, "output_tokens": 311, "at": "2026-10-07T00:47:38.927424+00:00"}
+{"event": "settle", "trial_id": "c5bd3f0aaaea9df0ebf8153f#t1", "attempt": 1, "usd": 0.0018110399999999999, "input_tokens": 559, "output_tokens": 271, "at": "2026-10-07T00:47:39.193686+00:00"}
+{"event": "reserve", "trial_id": "724bca5a7b4611493b1ce343#t1", "attempt": 1, "usd": 0.009778559999999999, "at": "2026-10-07T00:47:39.277264+00:00"}
+{"event": "reserve", "trial_id": "9f7e21b8cce619935c536601#t1", "attempt": 1, "usd": 0.00944592, "at": "2026-10-07T00:47:39.853803+00:00"}
+{"event": "reserve", "trial_id": "7453ece2427c2d496c2e698d#t1", "attempt": 1, "usd": 0.0096888, "at": "2026-10-07T00:47:40.134058+00:00"}
+{"event": "settle", "trial_id": "7453ece2427c2d496c2e698d#t1", "attempt": 1, "usd": 0.0013833600000000001, "input_tokens": 529, "output_tokens": 173, "at": "2026-10-07T00:47:41.843217+00:00"}
+{"event": "settle", "trial_id": "724bca5a7b4611493b1ce343#t1", "attempt": 1, "usd": 0.00184668, "input_tokens": 556, "output_tokens": 281, "at": "2026-10-07T00:47:42.014779+00:00"}
+{"event": "settle", "trial_id": "9f7e21b8cce619935c536601#t1", "attempt": 1, "usd": 0.0016698000000000001, "input_tokens": 479, "output_tokens": 262, "at": "2026-10-07T00:47:42.135092+00:00"}
+{"event": "reserve", "trial_id": "eea66ceacdd274b941fc8d35#t1", "attempt": 1, "usd": 0.01033164, "at": "2026-10-07T00:47:42.530433+00:00"}
+{"event": "reserve", "trial_id": "dc39588fc9269170c05736d6#t1", "attempt": 1, "usd": 0.01035144, "at": "2026-10-07T00:47:42.731302+00:00"}
+{"event": "reserve", "trial_id": "4e4b4eab403103896ed637da#t1", "attempt": 1, "usd": 0.009617520000000001, "at": "2026-10-07T00:47:42.829616+00:00"}
+{"event": "settle", "trial_id": "d4658ad671a3357f012f1f85#t1", "attempt": 1, "usd": 0.00880308, "input_tokens": 525, "output_tokens": 2048, "at": "2026-10-07T00:47:44.205418+00:00"}
+{"event": "settle", "trial_id": "eea66ceacdd274b941fc8d35#t1", "attempt": 1, "usd": 0.0015668400000000001, "input_tokens": 659, "output_tokens": 176, "at": "2026-10-07T00:47:44.373266+00:00"}
+{"event": "settle", "trial_id": "4e4b4eab403103896ed637da#t1", "attempt": 1, "usd": 0.0014586, "input_tokens": 517, "output_tokens": 196, "at": "2026-10-07T00:47:44.942487+00:00"}
+{"event": "reserve", "trial_id": "6dcf07690940fad752d36e71#t1", "attempt": 1, "usd": 0.00964656, "at": "2026-10-07T00:47:44.979094+00:00"}
+{"event": "reserve", "trial_id": "381773f42bc7062b5abbaf38#t1", "attempt": 1, "usd": 0.009632040000000001, "at": "2026-10-07T00:47:45.212369+00:00"}
+{"event": "settle", "trial_id": "dc39588fc9269170c05736d6#t1", "attempt": 1, "usd": 0.0021252, "input_tokens": 653, "output_tokens": 319, "at": "2026-10-07T00:47:45.609534+00:00"}
+{"event": "reserve", "trial_id": "cd2822fb87d6b07dc5980ca9#t1", "attempt": 1, "usd": 0.009589799999999999, "at": "2026-10-07T00:47:45.832717+00:00"}
+{"event": "reserve", "trial_id": "77b30d1ebf595ef677996633#t1", "attempt": 1, "usd": 0.009617520000000001, "at": "2026-10-07T00:47:46.472615+00:00"}
+{"event": "settle", "trial_id": "6dcf07690940fad752d36e71#t1", "attempt": 1, "usd": 0.0013332, "input_tokens": 530, "output_tokens": 160, "at": "2026-10-07T00:47:46.568312+00:00"}
+{"event": "settle", "trial_id": "381773f42bc7062b5abbaf38#t1", "attempt": 1, "usd": 0.00136224, "input_tokens": 528, "output_tokens": 168, "at": "2026-10-07T00:47:47.116583+00:00"}
+{"event": "reserve", "trial_id": "156b7c74305e51184cdc3534#t1", "attempt": 1, "usd": 0.00963996, "at": "2026-10-07T00:47:47.197570+00:00"}
+{"event": "settle", "trial_id": "cd2822fb87d6b07dc5980ca9#t1", "attempt": 1, "usd": 0.00143748, "input_tokens": 516, "output_tokens": 191, "at": "2026-10-07T00:47:47.693939+00:00"}
+{"event": "reserve", "trial_id": "eea35fe1a3844dd195a74af2#t1", "attempt": 1, "usd": 0.00967428, "at": "2026-10-07T00:47:47.763829+00:00"}
+{"event": "reserve", "trial_id": "c0167a78abc14470bdb9bedf#t1", "attempt": 1, "usd": 0.0098076, "at": "2026-10-07T00:47:48.345812+00:00"}
+{"event": "settle", "trial_id": "156b7c74305e51184cdc3534#t1", "attempt": 1, "usd": 0.00238524, "input_tokens": 523, "output_tokens": 428, "at": "2026-10-07T00:47:50.860751+00:00"}
+{"event": "reserve", "trial_id": "83ee4b458595e8f514387510#t1", "attempt": 1, "usd": 0.010395, "at": "2026-10-07T00:47:51.553426+00:00"}
+{"event": "settle", "trial_id": "77b30d1ebf595ef677996633#t1", "attempt": 1, "usd": 0.00365904, "input_tokens": 528, "output_tokens": 748, "at": "2026-10-07T00:47:52.066136+00:00"}
+{"event": "reserve", "trial_id": "dbf7fd399ff7fc7e42541f60#t1", "attempt": 1, "usd": 0.00963996, "at": "2026-10-07T00:47:52.669666+00:00"}
+{"event": "settle", "trial_id": "eea35fe1a3844dd195a74af2#t1", "attempt": 1, "usd": 0.0037976399999999997, "input_tokens": 528, "output_tokens": 783, "at": "2026-10-07T00:47:53.164159+00:00"}
+{"event": "reserve", "trial_id": "3d3035d3c2545935004bc84a#t1", "attempt": 1, "usd": 0.01038444, "at": "2026-10-07T00:47:53.726475+00:00"}
+{"event": "settle", "trial_id": "dbf7fd399ff7fc7e42541f60#t1", "attempt": 1, "usd": 0.0012896399999999999, "input_tokens": 536, "output_tokens": 147, "at": "2026-10-07T00:47:54.264013+00:00"}
+{"event": "reserve", "trial_id": "745ba273b720b07e63c69fee#t1", "attempt": 1, "usd": 0.01042668, "at": "2026-10-07T00:47:54.851991+00:00"}
+{"event": "settle", "trial_id": "83ee4b458595e8f514387510#t1", "attempt": 1, "usd": 0.0024921599999999998, "input_tokens": 658, "output_tokens": 410, "at": "2026-10-07T00:47:55.038794+00:00"}
+{"event": "settle", "trial_id": "3d3035d3c2545935004bc84a#t1", "attempt": 1, "usd": 0.00140448, "input_tokens": 665, "output_tokens": 133, "at": "2026-10-07T00:47:55.217567+00:00"}
+{"event": "reserve", "trial_id": "d6c82921ff7d1fc735143541#t1", "attempt": 1, "usd": 0.01038048, "at": "2026-10-07T00:47:55.740229+00:00"}
+{"event": "reserve", "trial_id": "50e76a7e3a0eaa11098a606d#t1", "attempt": 1, "usd": 0.00960696, "at": "2026-10-07T00:47:55.893269+00:00"}
+{"event": "settle", "trial_id": "50e76a7e3a0eaa11098a606d#t1", "attempt": 1, "usd": 0.00118668, "input_tokens": 524, "output_tokens": 125, "at": "2026-10-07T00:47:57.391462+00:00"}
+{"event": "settle", "trial_id": "d6c82921ff7d1fc735143541#t1", "attempt": 1, "usd": 0.0015774, "input_tokens": 652, "output_tokens": 181, "at": "2026-10-07T00:47:57.435290+00:00"}
+{"event": "reserve", "trial_id": "ac27aa1e74c4ce8dab812c94#t1", "attempt": 1, "usd": 0.010332959999999999, "at": "2026-10-07T00:47:58.058200+00:00"}
+{"event": "reserve", "trial_id": "7d9cc59eb9a84aaa5e152661#t1", "attempt": 1, "usd": 0.009620159999999999, "at": "2026-10-07T00:47:58.095095+00:00"}
+{"event": "settle", "trial_id": "745ba273b720b07e63c69fee#t1", "attempt": 1, "usd": 0.0029435999999999998, "input_tokens": 664, "output_tokens": 522, "at": "2026-10-07T00:47:59.143878+00:00"}
+{"event": "settle", "trial_id": "7d9cc59eb9a84aaa5e152661#t1", "attempt": 1, "usd": 0.00125796, "input_tokens": 524, "output_tokens": 143, "at": "2026-10-07T00:47:59.717039+00:00"}
+{"event": "reserve", "trial_id": "1621b42302a15c858327a122#t1", "attempt": 1, "usd": 0.010527, "at": "2026-10-07T00:47:59.739222+00:00"}
+{"event": "settle", "trial_id": "ac27aa1e74c4ce8dab812c94#t1", "attempt": 1, "usd": 0.0014902800000000003, "input_tokens": 658, "output_tokens": 157, "at": "2026-10-07T00:47:59.891586+00:00"}
+{"event": "reserve", "trial_id": "f09bdcce4bc9c4ce074376cc#t1", "attempt": 1, "usd": 0.009647880000000001, "at": "2026-10-07T00:48:00.379435+00:00"}
+{"event": "reserve", "trial_id": "f6a4f834e7d47a846bf4743f#t1", "attempt": 1, "usd": 0.01033692, "at": "2026-10-07T00:48:00.545439+00:00"}
+{"event": "settle", "trial_id": "1621b42302a15c858327a122#t1", "attempt": 1, "usd": 0.00180708, "input_tokens": 691, "output_tokens": 226, "at": "2026-10-07T00:48:01.734476+00:00"}
+{"event": "settle", "trial_id": "f09bdcce4bc9c4ce074376cc#t1", "attempt": 1, "usd": 0.001353, "input_tokens": 527, "output_tokens": 166, "at": "2026-10-07T00:48:02.144230+00:00"}
+{"event": "reserve", "trial_id": "fdacee58a4bd051a294db077#t1", "attempt": 1, "usd": 0.00964392, "at": "2026-10-07T00:48:02.339484+00:00"}
+{"event": "reserve", "trial_id": "c6a747e9746b55ac6b1cf39a#t1", "attempt": 1, "usd": 0.0092664, "at": "2026-10-07T00:48:02.768288+00:00"}
+{"event": "settle", "trial_id": "c0167a78abc14470bdb9bedf#t1", "attempt": 1, "usd": 0.00884532, "input_tokens": 557, "output_tokens": 2048, "at": "2026-10-07T00:48:03.501734+00:00"}
+{"event": "settle", "trial_id": "f6a4f834e7d47a846bf4743f#t1", "attempt": 1, "usd": 0.0021753600000000003, "input_tokens": 649, "output_tokens": 333, "at": "2026-10-07T00:48:03.600293+00:00"}
+{"event": "reserve", "trial_id": "e80ff95f0a445fde19bfc002#t1", "attempt": 1, "usd": 0.00967032, "at": "2026-10-07T00:48:04.204631+00:00"}
+{"event": "reserve", "trial_id": "bb20b7e8d2ab49e1534139be#t1", "attempt": 1, "usd": 0.00966636, "at": "2026-10-07T00:48:04.352735+00:00"}
+{"event": "settle", "trial_id": "fdacee58a4bd051a294db077#t1", "attempt": 1, "usd": 0.00202752, "input_tokens": 525, "output_tokens": 337, "at": "2026-10-07T00:48:05.548821+00:00"}
+{"event": "settle", "trial_id": "c6a747e9746b55ac6b1cf39a#t1", "attempt": 1, "usd": 0.001749, "input_tokens": 443, "output_tokens": 294, "at": "2026-10-07T00:48:06.131543+00:00"}
+{"event": "reserve", "trial_id": "045d2d29b683d39f6505b45d#t1", "attempt": 1, "usd": 0.010350119999999999, "at": "2026-10-07T00:48:06.170411+00:00"}
+{"event": "reserve", "trial_id": "e14689fbace501d223c4ca57#t1", "attempt": 1, "usd": 0.01041744, "at": "2026-10-07T00:48:06.748471+00:00"}
+{"event": "settle", "trial_id": "bb20b7e8d2ab49e1534139be#t1", "attempt": 1, "usd": 0.0016077600000000002, "input_tokens": 531, "output_tokens": 229, "at": "2026-10-07T00:48:06.873305+00:00"}
+{"event": "reserve", "trial_id": "e9c81119af647dba0712128a#t1", "attempt": 1, "usd": 0.00925584, "at": "2026-10-07T00:48:07.466575+00:00"}
+{"event": "settle", "trial_id": "045d2d29b683d39f6505b45d#t1", "attempt": 1, "usd": 0.00146124, "input_tokens": 657, "output_tokens": 150, "at": "2026-10-07T00:48:07.919152+00:00"}
+{"event": "settle", "trial_id": "e14689fbace501d223c4ca57#t1", "attempt": 1, "usd": 0.001617, "input_tokens": 664, "output_tokens": 187, "at": "2026-10-07T00:48:08.437290+00:00"}
+{"event": "reserve", "trial_id": "92f9fc6165217f775d326cd6#t1", "attempt": 1, "usd": 0.01039764, "at": "2026-10-07T00:48:08.545096+00:00"}
+{"event": "reserve", "trial_id": "9fb6aa6df8067510cfad749e#t1", "attempt": 1, "usd": 0.00965184, "at": "2026-10-07T00:48:09.080364+00:00"}
+{"event": "settle", "trial_id": "e80ff95f0a445fde19bfc002#t1", "attempt": 1, "usd": 0.00369072, "input_tokens": 534, "output_tokens": 754, "at": "2026-10-07T00:48:09.575214+00:00"}
+{"event": "reserve", "trial_id": "394bf1c36dd6aa579234d4ba#t1", "attempt": 1, "usd": 0.009620159999999999, "at": "2026-10-07T00:48:10.178077+00:00"}
+{"event": "settle", "trial_id": "9fb6aa6df8067510cfad749e#t1", "attempt": 1, "usd": 0.00163416, "input_tokens": 521, "output_tokens": 239, "at": "2026-10-07T00:48:11.532765+00:00"}
+{"event": "reserve", "trial_id": "66a08d22c8a7c70d239ce907#t1", "attempt": 1, "usd": 0.00978384, "at": "2026-10-07T00:48:12.112404+00:00"}
+{"event": "settle", "trial_id": "394bf1c36dd6aa579234d4ba#t1", "attempt": 1, "usd": 0.0013160399999999999, "input_tokens": 517, "output_tokens": 160, "at": "2026-10-07T00:48:12.133452+00:00"}
+{"event": "settle", "trial_id": "92f9fc6165217f775d326cd6#t1", "attempt": 1, "usd": 0.0026716799999999996, "input_tokens": 659, "output_tokens": 455, "at": "2026-10-07T00:48:12.381304+00:00"}
+{"event": "reserve", "trial_id": "ba77134b3f57f9dd93b0033c#t1", "attempt": 1, "usd": 0.00961092, "at": "2026-10-07T00:48:12.762720+00:00"}
+{"event": "reserve", "trial_id": "caf85d11f2a788d8ab8e9921#t1", "attempt": 1, "usd": 0.0095964, "at": "2026-10-07T00:48:13.015421+00:00"}
+{"event": "settle", "trial_id": "ba77134b3f57f9dd93b0033c#t1", "attempt": 1, "usd": 0.0012144, "input_tokens": 524, "output_tokens": 132, "at": "2026-10-07T00:48:14.055479+00:00"}
+{"event": "settle", "trial_id": "e9c81119af647dba0712128a#t1", "attempt": 1, "usd": 0.00392436, "input_tokens": 438, "output_tokens": 845, "at": "2026-10-07T00:48:14.089673+00:00"}
+{"event": "settle", "trial_id": "caf85d11f2a788d8ab8e9921#t1", "attempt": 1, "usd": 0.00125796, "input_tokens": 515, "output_tokens": 146, "at": "2026-10-07T00:48:14.429473+00:00"}
+{"event": "reserve", "trial_id": "21abb7dc9db42aa3e56f427f#t1", "attempt": 1, "usd": 0.00959508, "at": "2026-10-07T00:48:14.812019+00:00"}
+{"event": "reserve", "trial_id": "1487eb56a7a37c841bd2237a#t1", "attempt": 1, "usd": 0.00967956, "at": "2026-10-07T00:48:14.835948+00:00"}
+{"event": "settle", "trial_id": "66a08d22c8a7c70d239ce907#t1", "attempt": 1, "usd": 0.00195096, "input_tokens": 560, "output_tokens": 306, "at": "2026-10-07T00:48:14.987893+00:00"}
+{"event": "reserve", "trial_id": "c7fdaffd4a149ace2a1b04a7#t1", "attempt": 1, "usd": 0.010323720000000002, "at": "2026-10-07T00:48:15.146760+00:00"}
+{"event": "reserve", "trial_id": "364c71c854a6ce70845cf7f2#t1", "attempt": 1, "usd": 0.009665040000000001, "at": "2026-10-07T00:48:15.615430+00:00"}
+{"event": "settle", "trial_id": "c7fdaffd4a149ace2a1b04a7#t1", "attempt": 1, "usd": 0.001584, "input_tokens": 648, "output_tokens": 184, "at": "2026-10-07T00:48:17.043299+00:00"}
+{"event": "settle", "trial_id": "1487eb56a7a37c841bd2237a#t1", "attempt": 1, "usd": 0.00140712, "input_tokens": 532, "output_tokens": 178, "at": "2026-10-07T00:48:17.054917+00:00"}
+{"event": "reserve", "trial_id": "d5ef8422c3ae5b0f91168e01#t1", "attempt": 1, "usd": 0.00925716, "at": "2026-10-07T00:48:17.715840+00:00"}
+{"event": "reserve", "trial_id": "ae326311e874b970f42fac93#t1", "attempt": 1, "usd": 0.00964656, "at": "2026-10-07T00:48:17.726104+00:00"}
+{"event": "settle", "trial_id": "364c71c854a6ce70845cf7f2#t1", "attempt": 1, "usd": 0.0018744, "input_tokens": 532, "output_tokens": 296, "at": "2026-10-07T00:48:18.094625+00:00"}
+{"event": "reserve", "trial_id": "549f005eec5a6ad950b84416#t1", "attempt": 1, "usd": 0.00958584, "at": "2026-10-07T00:48:18.739305+00:00"}
+{"event": "settle", "trial_id": "21abb7dc9db42aa3e56f427f#t1", "attempt": 1, "usd": 0.00274164, "input_tokens": 514, "output_tokens": 521, "at": "2026-10-07T00:48:19.344355+00:00"}
+{"event": "settle", "trial_id": "ae326311e874b970f42fac93#t1", "attempt": 1, "usd": 0.00134244, "input_tokens": 528, "output_tokens": 163, "at": "2026-10-07T00:48:19.753952+00:00"}
+{"event": "reserve", "trial_id": "3adfcb68ee9eec3a0d56d156#t1", "attempt": 1, "usd": 0.010367280000000001, "at": "2026-10-07T00:48:19.985817+00:00"}
+{"event": "reserve", "trial_id": "7d5af730b76f3111ebbfc316#t1", "attempt": 1, "usd": 0.01041348, "at": "2026-10-07T00:48:20.360915+00:00"}
+{"event": "settle", "trial_id": "d5ef8422c3ae5b0f91168e01#t1", "attempt": 1, "usd": 0.00144672, "input_tokens": 439, "output_tokens": 219, "at": "2026-10-07T00:48:20.380822+00:00"}
+{"event": "settle", "trial_id": "549f005eec5a6ad950b84416#t1", "attempt": 1, "usd": 0.00134244, "input_tokens": 516, "output_tokens": 167, "at": "2026-10-07T00:48:20.763341+00:00"}
+{"event": "reserve", "trial_id": "19101c8d180f84cf1fae38b3#t1", "attempt": 1, "usd": 0.00977196, "at": "2026-10-07T00:48:20.965937+00:00"}
+{"event": "reserve", "trial_id": "3fde21159c75e6e29070e69e#t1", "attempt": 1, "usd": 0.00963336, "at": "2026-10-07T00:48:21.405626+00:00"}
+{"event": "settle", "trial_id": "3adfcb68ee9eec3a0d56d156#t1", "attempt": 1, "usd": 0.00205656, "input_tokens": 655, "output_tokens": 301, "at": "2026-10-07T00:48:22.621272+00:00"}
+{"event": "reserve", "trial_id": "6975f3818bd398473d42f842#t1", "attempt": 1, "usd": 0.0104148, "at": "2026-10-07T00:48:23.190892+00:00"}
+{"event": "settle", "trial_id": "3fde21159c75e6e29070e69e#t1", "attempt": 1, "usd": 0.00171732, "input_tokens": 527, "output_tokens": 258, "at": "2026-10-07T00:48:23.724482+00:00"}
+{"event": "settle", "trial_id": "7d5af730b76f3111ebbfc316#t1", "attempt": 1, "usd": 0.0024882000000000003, "input_tokens": 661, "output_tokens": 408, "at": "2026-10-07T00:48:23.736006+00:00"}
+{"event": "settle", "trial_id": "19101c8d180f84cf1fae38b3#t1", "attempt": 1, "usd": 0.00203544, "input_tokens": 549, "output_tokens": 331, "at": "2026-10-07T00:48:23.982844+00:00"}
+{"event": "reserve", "trial_id": "015e33a9d91eafbd71bb898d#t1", "attempt": 1, "usd": 0.01033956, "at": "2026-10-07T00:48:24.459148+00:00"}
+{"event": "reserve", "trial_id": "3449d151141e77947517104b#t1", "attempt": 1, "usd": 0.010334280000000001, "at": "2026-10-07T00:48:24.469480+00:00"}
+{"event": "reserve", "trial_id": "f5dbd9513115a01941925b51#t1", "attempt": 1, "usd": 0.01030788, "at": "2026-10-07T00:48:24.705213+00:00"}
+{"event": "settle", "trial_id": "3449d151141e77947517104b#t1", "attempt": 1, "usd": 0.00133452, "input_tokens": 657, "output_tokens": 118, "at": "2026-10-07T00:48:26.109093+00:00"}
+{"event": "settle", "trial_id": "6975f3818bd398473d42f842#t1", "attempt": 1, "usd": 0.00264396, "input_tokens": 662, "output_tokens": 447, "at": "2026-10-07T00:48:26.307772+00:00"}
+{"event": "settle", "trial_id": "015e33a9d91eafbd71bb898d#t1", "attempt": 1, "usd": 0.0015444, "input_tokens": 657, "output_tokens": 171, "at": "2026-10-07T00:48:26.389284+00:00"}
+{"event": "reserve", "trial_id": "a115cf7a7650306347ed33be#t1", "attempt": 1, "usd": 0.009632040000000001, "at": "2026-10-07T00:48:26.771105+00:00"}
+{"event": "reserve", "trial_id": "9e0ec501e0908cfcee7ae66f#t1", "attempt": 1, "usd": 0.00943536, "at": "2026-10-07T00:48:27.000879+00:00"}
+{"event": "reserve", "trial_id": "922aa8e3dc7ab35f2512ef83#t1", "attempt": 1, "usd": 0.0096624, "at": "2026-10-07T00:48:27.079177+00:00"}
+{"event": "settle", "trial_id": "f5dbd9513115a01941925b51#t1", "attempt": 1, "usd": 0.00309144, "input_tokens": 647, "output_tokens": 565, "at": "2026-10-07T00:48:28.867657+00:00"}
+{"event": "settle", "trial_id": "922aa8e3dc7ab35f2512ef83#t1", "attempt": 1, "usd": 0.0013833600000000001, "input_tokens": 532, "output_tokens": 172, "at": "2026-10-07T00:48:29.196076+00:00"}
+{"event": "reserve", "trial_id": "50b6b2743ebf58c469663657#t1", "attempt": 1, "usd": 0.00963336, "at": "2026-10-07T00:48:29.452444+00:00"}
+{"event": "reserve", "trial_id": "17adbc72a7711fab5b0b9acd#t1", "attempt": 1, "usd": 0.0096294, "at": "2026-10-07T00:48:29.787547+00:00"}
+{"event": "settle", "trial_id": "a115cf7a7650306347ed33be#t1", "attempt": 1, "usd": 0.0029304, "input_tokens": 528, "output_tokens": 564, "at": "2026-10-07T00:48:30.957807+00:00"}
+{"event": "reserve", "trial_id": "a3c9071d6aec0399745835af#t1", "attempt": 1, "usd": 0.00962544, "at": "2026-10-07T00:48:31.499256+00:00"}
+{"event": "settle", "trial_id": "17adbc72a7711fab5b0b9acd#t1", "attempt": 1, "usd": 0.00130416, "input_tokens": 523, "output_tokens": 155, "at": "2026-10-07T00:48:31.756479+00:00"}
+{"event": "reserve", "trial_id": "06790f8ebe718fe0496f366e#t1", "attempt": 1, "usd": 0.009603, "at": "2026-10-07T00:48:32.301323+00:00"}
+{"event": "settle", "trial_id": "a3c9071d6aec0399745835af#t1", "attempt": 1, "usd": 0.0018612000000000004, "input_tokens": 522, "output_tokens": 296, "at": "2026-10-07T00:48:34.010404+00:00"}
+{"event": "reserve", "trial_id": "27d1341dc9033d3f1a37a9c9#t1", "attempt": 1, "usd": 0.010389720000000002, "at": "2026-10-07T00:48:34.568994+00:00"}
+{"event": "settle", "trial_id": "06790f8ebe718fe0496f366e#t1", "attempt": 1, "usd": 0.0018400800000000002, "input_tokens": 524, "output_tokens": 290, "at": "2026-10-07T00:48:34.756597+00:00"}
+{"event": "reserve", "trial_id": "291e4e205dbe881834457b6d#t1", "attempt": 1, "usd": 0.009669, "at": "2026-10-07T00:48:35.317772+00:00"}
+{"event": "settle", "trial_id": "27d1341dc9033d3f1a37a9c9#t1", "attempt": 1, "usd": 0.0013754400000000001, "input_tokens": 655, "output_tokens": 129, "at": "2026-10-07T00:48:36.066472+00:00"}
+{"event": "reserve", "trial_id": "be30b1de61a07ab2366902e5#t1", "attempt": 1, "usd": 0.010323720000000002, "at": "2026-10-07T00:48:36.621425+00:00"}
+{"event": "settle", "trial_id": "291e4e205dbe881834457b6d#t1", "attempt": 1, "usd": 0.00178464, "input_tokens": 524, "output_tokens": 276, "at": "2026-10-07T00:48:37.769422+00:00"}
+{"event": "reserve", "trial_id": "dfb40334924810d08dda2c86#t1", "attempt": 1, "usd": 0.01031448, "at": "2026-10-07T00:48:38.315432+00:00"}
+{"event": "settle", "trial_id": "be30b1de61a07ab2366902e5#t1", "attempt": 1, "usd": 0.0015576, "input_tokens": 646, "output_tokens": 178, "at": "2026-10-07T00:48:38.497698+00:00"}
+{"event": "reserve", "trial_id": "1c427ff828352cd7320cc0da#t1", "attempt": 1, "usd": 0.00965184, "at": "2026-10-07T00:48:39.121636+00:00"}
+{"event": "settle", "trial_id": "dfb40334924810d08dda2c86#t1", "attempt": 1, "usd": 0.00134904, "input_tokens": 653, "output_tokens": 123, "at": "2026-10-07T00:48:39.489835+00:00"}
+{"event": "reserve", "trial_id": "0fd87522dc5e8aa052de640c#t1", "attempt": 1, "usd": 0.009698040000000002, "at": "2026-10-07T00:48:40.112431+00:00"}
+{"event": "settle", "trial_id": "0fd87522dc5e8aa052de640c#t1", "attempt": 1, "usd": 0.00126852, "input_tokens": 532, "output_tokens": 143, "at": "2026-10-07T00:48:41.872484+00:00"}
+{"event": "reserve", "trial_id": "b9b0d9249c772b4c75afb9cc#t1", "attempt": 1, "usd": 0.00977328, "at": "2026-10-07T00:48:42.421643+00:00"}
+{"event": "settle", "trial_id": "b9b0d9249c772b4c75afb9cc#t1", "attempt": 1, "usd": 0.00142296, "input_tokens": 556, "output_tokens": 174, "at": "2026-10-07T00:48:44.330303+00:00"}
+{"event": "settle", "trial_id": "50b6b2743ebf58c469663657#t1", "attempt": 1, "usd": 0.008796479999999999, "input_tokens": 520, "output_tokens": 2048, "at": "2026-10-07T00:48:44.341264+00:00"}
+{"event": "settle", "trial_id": "9e0ec501e0908cfcee7ae66f#t1", "attempt": 1, "usd": 0.00873576, "input_tokens": 474, "output_tokens": 2048, "at": "2026-10-07T00:48:44.361613+00:00"}
+{"event": "reserve", "trial_id": "74bc7fc529b31b6abb09279b#t1", "attempt": 1, "usd": 0.009614880000000001, "at": "2026-10-07T00:48:45.163094+00:00"}
+{"event": "reserve", "trial_id": "0b2321baef328c96d03257c9#t1", "attempt": 1, "usd": 0.01034088, "at": "2026-10-07T00:48:45.184402+00:00"}
+{"event": "reserve", "trial_id": "93b90ca5c65580b29e45ce6b#t1", "attempt": 1, "usd": 0.00965184, "at": "2026-10-07T00:48:45.202050+00:00"}
+{"event": "settle", "trial_id": "1c427ff828352cd7320cc0da#t1", "attempt": 1, "usd": 0.0036735599999999998, "input_tokens": 530, "output_tokens": 751, "at": "2026-10-07T00:48:45.372355+00:00"}
+{"event": "reserve", "trial_id": "a16772271f4f8965161167c7#t1", "attempt": 1, "usd": 0.009782520000000001, "at": "2026-10-07T00:48:45.929422+00:00"}
+{"event": "settle", "trial_id": "0b2321baef328c96d03257c9#t1", "attempt": 1, "usd": 0.00186648, "input_tokens": 661, "output_tokens": 251, "at": "2026-10-07T00:48:47.084533+00:00"}
+{"event": "settle", "trial_id": "a16772271f4f8965161167c7#t1", "attempt": 1, "usd": 0.0013160399999999999, "input_tokens": 556, "output_tokens": 147, "at": "2026-10-07T00:48:47.532919+00:00"}
+{"event": "settle", "trial_id": "93b90ca5c65580b29e45ce6b#t1", "attempt": 1, "usd": 0.00162096, "input_tokens": 526, "output_tokens": 234, "at": "2026-10-07T00:48:47.584468+00:00"}
+{"event": "settle", "trial_id": "74bc7fc529b31b6abb09279b#t1", "attempt": 1, "usd": 0.00192984, "input_tokens": 514, "output_tokens": 316, "at": "2026-10-07T00:48:47.590086+00:00"}
+{"event": "reserve", "trial_id": "b27f8ed6160771b73b5f1724#t1", "attempt": 1, "usd": 0.009622799999999999, "at": "2026-10-07T00:48:47.731460+00:00"}
+{"event": "reserve", "trial_id": "8169b1fe09ca6ab29066ae34#t1", "attempt": 1, "usd": 0.009683520000000001, "at": "2026-10-07T00:48:48.275653+00:00"}
+{"event": "reserve", "trial_id": "5ebd70d52a9bbd7e32fe4251#t1", "attempt": 1, "usd": 0.01036068, "at": "2026-10-07T00:48:48.315030+00:00"}
+{"event": "reserve", "trial_id": "127b26c2cdd20c94685d45e0#t1", "attempt": 1, "usd": 0.009655799999999999, "at": "2026-10-07T00:48:48.328001+00:00"}
+{"event": "settle", "trial_id": "5ebd70d52a9bbd7e32fe4251#t1", "attempt": 1, "usd": 0.00132528, "input_tokens": 659, "output_tokens": 115, "at": "2026-10-07T00:48:49.788083+00:00"}
+{"event": "settle", "trial_id": "b27f8ed6160771b73b5f1724#t1", "attempt": 1, "usd": 0.0015760799999999999, "input_tokens": 531, "output_tokens": 221, "at": "2026-10-07T00:48:49.931229+00:00"}
+{"event": "reserve", "trial_id": "084ca389ca5cdcd8ee2a1a84#t1", "attempt": 1, "usd": 0.010431959999999999, "at": "2026-10-07T00:48:50.400319+00:00"}
+{"event": "reserve", "trial_id": "bb88a057dc00a561c394a95f#t1", "attempt": 1, "usd": 0.00961884, "at": "2026-10-07T00:48:50.539705+00:00"}
+{"event": "settle", "trial_id": "127b26c2cdd20c94685d45e0#t1", "attempt": 1, "usd": 0.0017054400000000001, "input_tokens": 524, "output_tokens": 256, "at": "2026-10-07T00:48:50.645217+00:00"}
+{"event": "reserve", "trial_id": "ee82aecd23ef377a21cbd142#t1", "attempt": 1, "usd": 0.00960828, "at": "2026-10-07T00:48:51.201366+00:00"}
+{"event": "settle", "trial_id": "8169b1fe09ca6ab29066ae34#t1", "attempt": 1, "usd": 0.0021964800000000002, "input_tokens": 530, "output_tokens": 378, "at": "2026-10-07T00:48:51.659304+00:00"}
+{"event": "settle", "trial_id": "084ca389ca5cdcd8ee2a1a84#t1", "attempt": 1, "usd": 0.00148236, "input_tokens": 667, "output_tokens": 152, "at": "2026-10-07T00:48:52.112572+00:00"}
+{"event": "reserve", "trial_id": "bd73b7d13453ae3ef50be1ae#t1", "attempt": 1, "usd": 0.010388399999999999, "at": "2026-10-07T00:48:52.194731+00:00"}
+{"event": "settle", "trial_id": "bb88a057dc00a561c394a95f#t1", "attempt": 1, "usd": 0.0016658400000000002, "input_tokens": 521, "output_tokens": 247, "at": "2026-10-07T00:48:52.663416+00:00"}
+{"event": "reserve", "trial_id": "0957ba443b4974a5bd437bdc#t1", "attempt": 1, "usd": 0.01040688, "at": "2026-10-07T00:48:52.674067+00:00"}
+{"event": "settle", "trial_id": "ee82aecd23ef377a21cbd142#t1", "attempt": 1, "usd": 0.0012645599999999999, "input_tokens": 523, "output_tokens": 145, "at": "2026-10-07T00:48:52.794885+00:00"}
+{"event": "reserve", "trial_id": "9a66d845906352fe6120acef#t1", "attempt": 1, "usd": 0.01040688, "at": "2026-10-07T00:48:53.273605+00:00"}
+{"event": "reserve", "trial_id": "075ca33ca574566c826de98e#t1", "attempt": 1, "usd": 0.00980892, "at": "2026-10-07T00:48:53.396169+00:00"}
+{"event": "settle", "trial_id": "0957ba443b4974a5bd437bdc#t1", "attempt": 1, "usd": 0.0013067999999999999, "input_tokens": 666, "output_tokens": 108, "at": "2026-10-07T00:48:53.868848+00:00"}
+{"event": "reserve", "trial_id": "23c8c15b7fd727dff85b36c0#t1", "attempt": 1, "usd": 0.010350119999999999, "at": "2026-10-07T00:48:54.411678+00:00"}
+{"event": "settle", "trial_id": "bd73b7d13453ae3ef50be1ae#t1", "attempt": 1, "usd": 0.0019734, "input_tokens": 655, "output_tokens": 280, "at": "2026-10-07T00:48:54.980107+00:00"}
+{"event": "settle", "trial_id": "9a66d845906352fe6120acef#t1", "attempt": 1, "usd": 0.0015892800000000002, "input_tokens": 661, "output_tokens": 181, "at": "2026-10-07T00:48:55.213048+00:00"}
+{"event": "reserve", "trial_id": "b37480a5eedf36187d44ed0a#t1", "attempt": 1, "usd": 0.01036068, "at": "2026-10-07T00:48:55.566506+00:00"}
+{"event": "reserve", "trial_id": "8cef859a6701c07d6ce905c2#t1", "attempt": 1, "usd": 0.009984479999999999, "at": "2026-10-07T00:48:55.818626+00:00"}
+{"event": "settle", "trial_id": "075ca33ca574566c826de98e#t1", "attempt": 1, "usd": 0.00224532, "input_tokens": 561, "output_tokens": 380, "at": "2026-10-07T00:48:56.618165+00:00"}
+{"event": "settle", "trial_id": "23c8c15b7fd727dff85b36c0#t1", "attempt": 1, "usd": 0.0016328400000000002, "input_tokens": 649, "output_tokens": 196, "at": "2026-10-07T00:48:56.664553+00:00"}
+{"event": "reserve", "trial_id": "d35a01fe3faf71afaf8199b3#t1", "attempt": 1, "usd": 0.009988440000000001, "at": "2026-10-07T00:48:57.246482+00:00"}
+{"event": "reserve", "trial_id": "37c053fd23790d4bb4f506de#t1", "attempt": 1, "usd": 0.010329, "at": "2026-10-07T00:48:57.287255+00:00"}
+{"event": "settle", "trial_id": "37c053fd23790d4bb4f506de#t1", "attempt": 1, "usd": 0.00160908, "input_tokens": 655, "output_tokens": 188, "at": "2026-10-07T00:48:59.189687+00:00"}
+{"event": "reserve", "trial_id": "3428bb0f9901931aab8481c8#t1", "attempt": 1, "usd": 0.01031844, "at": "2026-10-07T00:48:59.746673+00:00"}
+{"event": "settle", "trial_id": "8cef859a6701c07d6ce905c2#t1", "attempt": 1, "usd": 0.00237864, "input_tokens": 572, "output_tokens": 410, "at": "2026-10-07T00:48:59.905290+00:00"}
+{"event": "settle", "trial_id": "d35a01fe3faf71afaf8199b3#t1", "attempt": 1, "usd": 0.00205788, "input_tokens": 575, "output_tokens": 328, "at": "2026-10-07T00:49:00.174430+00:00"}
+{"event": "reserve", "trial_id": "dfb8624d11079253e597b433#t1", "attempt": 1, "usd": 0.010356720000000002, "at": "2026-10-07T00:49:00.548405+00:00"}
+{"event": "reserve", "trial_id": "255abde569fadf6230f44b09#t1", "attempt": 1, "usd": 0.010507200000000001, "at": "2026-10-07T00:49:00.805328+00:00"}
+{"event": "settle", "trial_id": "b37480a5eedf36187d44ed0a#t1", "attempt": 1, "usd": 0.0034174800000000005, "input_tokens": 660, "output_tokens": 643, "at": "2026-10-07T00:49:00.915266+00:00"}
+{"event": "reserve", "trial_id": "ebfe79ffe36803249404193f#t1", "attempt": 1, "usd": 0.01003464, "at": "2026-10-07T00:49:01.452701+00:00"}
+{"event": "settle", "trial_id": "3428bb0f9901931aab8481c8#t1", "attempt": 1, "usd": 0.0019113600000000002, "input_tokens": 644, "output_tokens": 268, "at": "2026-10-07T00:49:02.047547+00:00"}
+{"event": "reserve", "trial_id": "3b44939aa20a699364f35738#t1", "attempt": 1, "usd": 0.009622799999999999, "at": "2026-10-07T00:49:02.594294+00:00"}
+{"event": "settle", "trial_id": "dfb8624d11079253e597b433#t1", "attempt": 1, "usd": 0.0018506400000000002, "input_tokens": 661, "output_tokens": 247, "at": "2026-10-07T00:49:02.683371+00:00"}
+{"event": "reserve", "trial_id": "46d88e887816b62d2d24f17b#t1", "attempt": 1, "usd": 0.009690119999999998, "at": "2026-10-07T00:49:03.215100+00:00"}
+{"event": "settle", "trial_id": "ebfe79ffe36803249404193f#t1", "attempt": 1, "usd": 0.00162096, "input_tokens": 580, "output_tokens": 216, "at": "2026-10-07T00:49:03.917555+00:00"}
+{"event": "settle", "trial_id": "255abde569fadf6230f44b09#t1", "attempt": 1, "usd": 0.00239844, "input_tokens": 689, "output_tokens": 376, "at": "2026-10-07T00:49:04.082403+00:00"}
+{"event": "reserve", "trial_id": "9d939d89149bd08a92876f04#t1", "attempt": 1, "usd": 0.01032108, "at": "2026-10-07T00:49:04.520319+00:00"}
+{"event": "reserve", "trial_id": "fa79f2b97f05866e0f85a985#t1", "attempt": 1, "usd": 0.00969276, "at": "2026-10-07T00:49:04.681173+00:00"}
+{"event": "settle", "trial_id": "46d88e887816b62d2d24f17b#t1", "attempt": 1, "usd": 0.0015813600000000002, "input_tokens": 538, "output_tokens": 220, "at": "2026-10-07T00:49:04.839749+00:00"}
+{"event": "reserve", "trial_id": "ad8c6a8f08792c38627654be#t1", "attempt": 1, "usd": 0.009704639999999999, "at": "2026-10-07T00:49:05.381992+00:00"}
+{"event": "settle", "trial_id": "fa79f2b97f05866e0f85a985#t1", "attempt": 1, "usd": 0.00159588, "input_tokens": 525, "output_tokens": 228, "at": "2026-10-07T00:49:06.990494+00:00"}
+{"event": "reserve", "trial_id": "b21f44c28a8f33aafab8a1bc#t1", "attempt": 1, "usd": 0.01038312, "at": "2026-10-07T00:49:07.559518+00:00"}
+{"event": "settle", "trial_id": "3b44939aa20a699364f35738#t1", "attempt": 1, "usd": 0.00345312, "input_tokens": 525, "output_tokens": 697, "at": "2026-10-07T00:49:08.114824+00:00"}
+{"event": "reserve", "trial_id": "22429ed5de1a6a1195128ffe#t1", "attempt": 1, "usd": 0.009671639999999999, "at": "2026-10-07T00:49:08.652403+00:00"}
+{"event": "settle", "trial_id": "9d939d89149bd08a92876f04#t1", "attempt": 1, "usd": 0.0028142400000000004, "input_tokens": 647, "output_tokens": 495, "at": "2026-10-07T00:49:08.696624+00:00"}
+{"event": "settle", "trial_id": "b21f44c28a8f33aafab8a1bc#t1", "attempt": 1, "usd": 0.001419, "input_tokens": 661, "output_tokens": 138, "at": "2026-10-07T00:49:09.146088+00:00"}
+{"event": "reserve", "trial_id": "7e760e4f2d4e1eae4b859af8#t1", "attempt": 1, "usd": 0.01033692, "at": "2026-10-07T00:49:09.270924+00:00"}
+{"event": "reserve", "trial_id": "826638a59542f268a7e9f9f3#t1", "attempt": 1, "usd": 0.0103356, "at": "2026-10-07T00:49:09.729792+00:00"}
+{"event": "settle", "trial_id": "22429ed5de1a6a1195128ffe#t1", "attempt": 1, "usd": 0.00123816, "input_tokens": 524, "output_tokens": 138, "at": "2026-10-07T00:49:10.191012+00:00"}
+{"event": "reserve", "trial_id": "4c76304fbc7f03585b12aae8#t1", "attempt": 1, "usd": 0.0103158, "at": "2026-10-07T00:49:10.748135+00:00"}
+{"event": "settle", "trial_id": "4c76304fbc7f03585b12aae8#t1", "attempt": 1, "usd": 0.0013464, "input_tokens": 654, "output_tokens": 122, "at": "2026-10-07T00:49:12.609012+00:00"}
+{"event": "reserve", "trial_id": "d881e741f31a70a83965876f#t1", "attempt": 1, "usd": 0.00961092, "at": "2026-10-07T00:49:13.240749+00:00"}
+{"event": "settle", "trial_id": "826638a59542f268a7e9f9f3#t1", "attempt": 1, "usd": 0.00282348, "input_tokens": 651, "output_tokens": 496, "at": "2026-10-07T00:49:13.786062+00:00"}
+{"event": "settle", "trial_id": "7e760e4f2d4e1eae4b859af8#t1", "attempt": 1, "usd": 0.0029158799999999996, "input_tokens": 652, "output_tokens": 519, "at": "2026-10-07T00:49:13.806034+00:00"}
+{"event": "reserve", "trial_id": "98f73f827696c149f3e0bf01#t1", "attempt": 1, "usd": 0.00967692, "at": "2026-10-07T00:49:14.418334+00:00"}
+{"event": "reserve", "trial_id": "104d819bcb083c38dbf3b4de#t1", "attempt": 1, "usd": 0.01033692, "at": "2026-10-07T00:49:14.428729+00:00"}
+{"event": "settle", "trial_id": "d881e741f31a70a83965876f#t1", "attempt": 1, "usd": 0.0013318800000000001, "input_tokens": 514, "output_tokens": 165, "at": "2026-10-07T00:49:15.459952+00:00"}
+{"event": "reserve", "trial_id": "6143fbbe0cf906c6d6d61470#t1", "attempt": 1, "usd": 0.00960168, "at": "2026-10-07T00:49:15.994538+00:00"}
+{"event": "settle", "trial_id": "104d819bcb083c38dbf3b4de#t1", "attempt": 1, "usd": 0.00146256, "input_tokens": 646, "output_tokens": 154, "at": "2026-10-07T00:49:16.689618+00:00"}
+{"event": "settle", "trial_id": "ad8c6a8f08792c38627654be#t1", "attempt": 1, "usd": 0.007113479999999999, "input_tokens": 538, "output_tokens": 1617, "at": "2026-10-07T00:49:17.098540+00:00"}
+{"event": "settle", "trial_id": "6143fbbe0cf906c6d6d61470#t1", "attempt": 1, "usd": 0.00123024, "input_tokens": 524, "output_tokens": 136, "at": "2026-10-07T00:49:17.244554+00:00"}
+{"event": "reserve", "trial_id": "0a968fdf2e2a9f5eb49e9f2d#t1", "attempt": 1, "usd": 0.010355399999999999, "at": "2026-10-07T00:49:17.282344+00:00"}
+{"event": "reserve", "trial_id": "2b4e42c3bf5a5387f9b12636#t1", "attempt": 1, "usd": 0.00959508, "at": "2026-10-07T00:49:17.750008+00:00"}
+{"event": "reserve", "trial_id": "7bc7fcca3935857ef4867f32#t1", "attempt": 1, "usd": 0.009620159999999999, "at": "2026-10-07T00:49:17.887547+00:00"}
+{"event": "settle", "trial_id": "98f73f827696c149f3e0bf01#t1", "attempt": 1, "usd": 0.00248292, "input_tokens": 528, "output_tokens": 451, "at": "2026-10-07T00:49:18.253890+00:00"}
+{"event": "reserve", "trial_id": "352519b8ffe899f22c9b04ee#t1", "attempt": 1, "usd": 0.009642600000000001, "at": "2026-10-07T00:49:18.865009+00:00"}
+{"event": "settle", "trial_id": "0a968fdf2e2a9f5eb49e9f2d#t1", "attempt": 1, "usd": 0.00154176, "input_tokens": 664, "output_tokens": 168, "at": "2026-10-07T00:49:19.016919+00:00"}
+{"event": "settle", "trial_id": "2b4e42c3bf5a5387f9b12636#t1", "attempt": 1, "usd": 0.00129096, "input_tokens": 516, "output_tokens": 154, "at": "2026-10-07T00:49:19.277890+00:00"}
+{"event": "reserve", "trial_id": "bad6272d16faf931e602741d#t1", "attempt": 1, "usd": 0.00930072, "at": "2026-10-07T00:49:19.623862+00:00"}
+{"event": "reserve", "trial_id": "cc56b8959b14b8d4d0057e1a#t1", "attempt": 1, "usd": 0.009306, "at": "2026-10-07T00:49:19.904002+00:00"}
+{"event": "settle", "trial_id": "cc56b8959b14b8d4d0057e1a#t1", "attempt": 1, "usd": 0.00137148, "input_tokens": 442, "output_tokens": 199, "at": "2026-10-07T00:49:22.110444+00:00"}
+{"event": "reserve", "trial_id": "e54eaf96c0bd065dd7420143#t1", "attempt": 1, "usd": 0.009622799999999999, "at": "2026-10-07T00:49:22.655020+00:00"}
+{"event": "settle", "trial_id": "352519b8ffe899f22c9b04ee#t1", "attempt": 1, "usd": 0.00328548, "input_tokens": 533, "output_tokens": 652, "at": "2026-10-07T00:49:23.653297+00:00"}
+{"event": "reserve", "trial_id": "fa1efc53c2c89e597d8e5db4#t1", "attempt": 1, "usd": 0.0104016, "at": "2026-10-07T00:49:24.272252+00:00"}
+{"event": "settle", "trial_id": "e54eaf96c0bd065dd7420143#t1", "attempt": 1, "usd": 0.00208824, "input_tokens": 520, "output_tokens": 354, "at": "2026-10-07T00:49:25.960899+00:00"}
+{"event": "settle", "trial_id": "bad6272d16faf931e602741d#t1", "attempt": 1, "usd": 0.00321948, "input_tokens": 450, "output_tokens": 663, "at": "2026-10-07T00:49:26.444469+00:00"}
+{"event": "reserve", "trial_id": "781b8d393ff06c5c0c01366f#t1", "attempt": 1, "usd": 0.009622799999999999, "at": "2026-10-07T00:49:26.528494+00:00"}
+{"event": "settle", "trial_id": "fa1efc53c2c89e597d8e5db4#t1", "attempt": 1, "usd": 0.0018783600000000001, "input_tokens": 661, "output_tokens": 254, "at": "2026-10-07T00:49:26.929303+00:00"}
+{"event": "reserve", "trial_id": "aa3978bf5ef908d5aa212d5e#t1", "attempt": 1, "usd": 0.009622799999999999, "at": "2026-10-07T00:49:27.031399+00:00"}
+{"event": "reserve", "trial_id": "49a67542afc712a524bb70a8#t1", "attempt": 1, "usd": 0.0103356, "at": "2026-10-07T00:49:27.495369+00:00"}
+{"event": "settle", "trial_id": "781b8d393ff06c5c0c01366f#t1", "attempt": 1, "usd": 0.001287, "input_tokens": 522, "output_tokens": 151, "at": "2026-10-07T00:49:27.725137+00:00"}
+{"event": "reserve", "trial_id": "33516ead54174d7b1890b5ad#t1", "attempt": 1, "usd": 0.010323720000000002, "at": "2026-10-07T00:49:28.319982+00:00"}
+{"event": "settle", "trial_id": "aa3978bf5ef908d5aa212d5e#t1", "attempt": 1, "usd": 0.001485, "input_tokens": 522, "output_tokens": 201, "at": "2026-10-07T00:49:29.221477+00:00"}
+{"event": "settle", "trial_id": "49a67542afc712a524bb70a8#t1", "attempt": 1, "usd": 0.00149028, "input_tokens": 655, "output_tokens": 158, "at": "2026-10-07T00:49:29.516530+00:00"}
+{"event": "reserve", "trial_id": "4a561f8d5f62378868e14fd7#t1", "attempt": 1, "usd": 0.01033824, "at": "2026-10-07T00:49:29.834306+00:00"}
+{"event": "settle", "trial_id": "7bc7fcca3935857ef4867f32#t1", "attempt": 1, "usd": 0.006501, "input_tokens": 527, "output_tokens": 1466, "at": "2026-10-07T00:49:30.069647+00:00"}
+{"event": "reserve", "trial_id": "f7e59cc1ba2233b00836e13e#t1", "attempt": 1, "usd": 0.01034352, "at": "2026-10-07T00:49:30.184834+00:00"}
+{"event": "reserve", "trial_id": "c55277448951266e367e8bc6#t1", "attempt": 1, "usd": 0.00965448, "at": "2026-10-07T00:49:30.658888+00:00"}
+{"event": "settle", "trial_id": "33516ead54174d7b1890b5ad#t1", "attempt": 1, "usd": 0.0019008000000000002, "input_tokens": 645, "output_tokens": 265, "at": "2026-10-07T00:49:30.840450+00:00"}
+{"event": "reserve", "trial_id": "f824b07b98688b4caab42b00#t1", "attempt": 1, "usd": 0.00967692, "at": "2026-10-07T00:49:31.401349+00:00"}
+{"event": "settle", "trial_id": "4a561f8d5f62378868e14fd7#t1", "attempt": 1, "usd": 0.0020116799999999996, "input_tokens": 651, "output_tokens": 291, "at": "2026-10-07T00:49:32.425096+00:00"}
+{"event": "settle", "trial_id": "c55277448951266e367e8bc6#t1", "attempt": 1, "usd": 0.0014295599999999999, "input_tokens": 528, "output_tokens": 185, "at": "2026-10-07T00:49:32.472022+00:00"}
+{"event": "settle", "trial_id": "f824b07b98688b4caab42b00#t1", "attempt": 1, "usd": 0.00127908, "input_tokens": 528, "output_tokens": 147, "at": "2026-10-07T00:49:33.049570+00:00"}
+{"event": "reserve", "trial_id": "83630b9969827743df15c9bc#t1", "attempt": 1, "usd": 0.00961092, "at": "2026-10-07T00:49:33.081937+00:00"}
+{"event": "reserve", "trial_id": "f5d3b107f97c3129efbf1f6c#t1", "attempt": 1, "usd": 0.01030392, "at": "2026-10-07T00:49:33.133529+00:00"}
+{"event": "reserve", "trial_id": "1e7927213d57efe07374dc1a#t1", "attempt": 1, "usd": 0.010431959999999999, "at": "2026-10-07T00:49:33.641410+00:00"}
+{"event": "settle", "trial_id": "f7e59cc1ba2233b00836e13e#t1", "attempt": 1, "usd": 0.00264924, "input_tokens": 654, "output_tokens": 451, "at": "2026-10-07T00:49:34.125915+00:00"}
+{"event": "reserve", "trial_id": "2c57d7f47051b22c18eeb36b#t1", "attempt": 1, "usd": 0.009996360000000001, "at": "2026-10-07T00:49:34.750185+00:00"}
+{"event": "settle", "trial_id": "1e7927213d57efe07374dc1a#t1", "attempt": 1, "usd": 0.0014216399999999998, "input_tokens": 669, "output_tokens": 136, "at": "2026-10-07T00:49:34.976957+00:00"}
+{"event": "settle", "trial_id": "f5d3b107f97c3129efbf1f6c#t1", "attempt": 1, "usd": 0.0016539600000000001, "input_tokens": 647, "output_tokens": 202, "at": "2026-10-07T00:49:35.194235+00:00"}
+{"event": "reserve", "trial_id": "b0c8f3e14b68c3214cc2a50d#t1", "attempt": 1, "usd": 0.01035144, "at": "2026-10-07T00:49:35.567075+00:00"}
+{"event": "reserve", "trial_id": "820f9011ed14f187e5916cc9#t1", "attempt": 1, "usd": 0.00997524, "at": "2026-10-07T00:49:35.795256+00:00"}
+{"event": "settle", "trial_id": "83630b9969827743df15c9bc#t1", "attempt": 1, "usd": 0.00232716, "input_tokens": 518, "output_tokens": 415, "at": "2026-10-07T00:49:36.786272+00:00"}
+{"event": "reserve", "trial_id": "245bb0c935c8b60f7dc011f5#t1", "attempt": 1, "usd": 0.0096162, "at": "2026-10-07T00:49:37.325434+00:00"}
+{"event": "settle", "trial_id": "2c57d7f47051b22c18eeb36b#t1", "attempt": 1, "usd": 0.0017846399999999999, "input_tokens": 572, "output_tokens": 260, "at": "2026-10-07T00:49:37.353095+00:00"}
+{"event": "settle", "trial_id": "820f9011ed14f187e5916cc9#t1", "attempt": 1, "usd": 0.00141504, "input_tokens": 568, "output_tokens": 168, "at": "2026-10-07T00:49:37.578578+00:00"}
+{"event": "reserve", "trial_id": "9d189719938dffb06c94caee#t1", "attempt": 1, "usd": 0.00957924, "at": "2026-10-07T00:49:37.914347+00:00"}
+{"event": "reserve", "trial_id": "d794c80b20c8b5d8d52948b4#t1", "attempt": 1, "usd": 0.00968484, "at": "2026-10-07T00:49:38.167057+00:00"}
+{"event": "settle", "trial_id": "245bb0c935c8b60f7dc011f5#t1", "attempt": 1, "usd": 0.0013464, "input_tokens": 519, "output_tokens": 167, "at": "2026-10-07T00:49:38.939646+00:00"}
+{"event": "reserve", "trial_id": "83f7a7c56be03ece4fe74e0f#t1", "attempt": 1, "usd": 0.01038444, "at": "2026-10-07T00:49:39.511217+00:00"}
+{"event": "settle", "trial_id": "b0c8f3e14b68c3214cc2a50d#t1", "attempt": 1, "usd": 0.00268752, "input_tokens": 656, "output_tokens": 460, "at": "2026-10-07T00:49:39.531293+00:00"}
+{"event": "settle", "trial_id": "d794c80b20c8b5d8d52948b4#t1", "attempt": 1, "usd": 0.0013754400000000001, "input_tokens": 523, "output_tokens": 173, "at": "2026-10-07T00:49:39.973177+00:00"}
+{"event": "reserve", "trial_id": "d255237d0b658d4bd491f3b2#t1", "attempt": 1, "usd": 0.009243959999999999, "at": "2026-10-07T00:49:40.170686+00:00"}
+{"event": "reserve", "trial_id": "6d9a9362e6356c4f8e1f185e#t1", "attempt": 1, "usd": 0.00963468, "at": "2026-10-07T00:49:40.541279+00:00"}
+{"event": "settle", "trial_id": "d255237d0b658d4bd491f3b2#t1", "attempt": 1, "usd": 0.0011998800000000002, "input_tokens": 441, "output_tokens": 156, "at": "2026-10-07T00:49:41.807139+00:00"}
+{"event": "reserve", "trial_id": "bb96d44a0e0995c6a6111284#t1", "attempt": 1, "usd": 0.0096162, "at": "2026-10-07T00:49:42.341592+00:00"}
+{"event": "settle", "trial_id": "9d189719938dffb06c94caee#t1", "attempt": 1, "usd": 0.00318516, "input_tokens": 514, "output_tokens": 633, "at": "2026-10-07T00:49:42.606726+00:00"}
+{"event": "settle", "trial_id": "83f7a7c56be03ece4fe74e0f#t1", "attempt": 1, "usd": 0.00262284, "input_tokens": 658, "output_tokens": 443, "at": "2026-10-07T00:49:42.680217+00:00"}
+{"event": "reserve", "trial_id": "575023141ee5ee25af3b87aa#t1", "attempt": 1, "usd": 0.009617520000000001, "at": "2026-10-07T00:49:43.212616+00:00"}
+{"event": "reserve", "trial_id": "5cdcde5e16135e1bda8de695#t1", "attempt": 1, "usd": 0.009823440000000001, "at": "2026-10-07T00:49:43.282661+00:00"}
+{"event": "settle", "trial_id": "bb96d44a0e0995c6a6111284#t1", "attempt": 1, "usd": 0.00124212, "input_tokens": 527, "output_tokens": 138, "at": "2026-10-07T00:49:44.167207+00:00"}
+{"event": "reserve", "trial_id": "d90a6ecaf0f5829ffa59dd98#t1", "attempt": 1, "usd": 0.01033824, "at": "2026-10-07T00:49:44.716741+00:00"}
+{"event": "settle", "trial_id": "d90a6ecaf0f5829ffa59dd98#t1", "attempt": 1, "usd": 0.00134904, "input_tokens": 650, "output_tokens": 124, "at": "2026-10-07T00:49:46.205776+00:00"}
+{"event": "reserve", "trial_id": "0518da7217025844fc1e5750#t1", "attempt": 1, "usd": 0.00960168, "at": "2026-10-07T00:49:46.733573+00:00"}
+{"event": "settle", "trial_id": "6d9a9362e6356c4f8e1f185e#t1", "attempt": 1, "usd": 0.00413292, "input_tokens": 521, "output_tokens": 870, "at": "2026-10-07T00:49:47.181029+00:00"}
+{"event": "settle", "trial_id": "5cdcde5e16135e1bda8de695#t1", "attempt": 1, "usd": 0.0028657200000000004, "input_tokens": 560, "output_tokens": 537, "at": "2026-10-07T00:49:47.221115+00:00"}
+{"event": "reserve", "trial_id": "8c95b5b12b0cb3c0c2686e34#t1", "attempt": 1, "usd": 0.010317119999999999, "at": "2026-10-07T00:49:47.788249+00:00"}
+{"event": "reserve", "trial_id": "9c259cd64e830fc702b0129a#t1", "attempt": 1, "usd": 0.01041612, "at": "2026-10-07T00:49:47.827753+00:00"}
+{"event": "settle", "trial_id": "575023141ee5ee25af3b87aa#t1", "attempt": 1, "usd": 0.0039534, "input_tokens": 517, "output_tokens": 826, "at": "2026-10-07T00:49:49.048411+00:00"}
+{"event": "settle", "trial_id": "0518da7217025844fc1e5750#t1", "attempt": 1, "usd": 0.0020394000000000002, "input_tokens": 522, "output_tokens": 341, "at": "2026-10-07T00:49:49.329845+00:00"}
+{"event": "reserve", "trial_id": "930390a91b1ac085c3574a3a#t1", "attempt": 1, "usd": 0.00931656, "at": "2026-10-07T00:49:49.659723+00:00"}
+{"event": "reserve", "trial_id": "812f2aabbc70aa270fb70de1#t1", "attempt": 1, "usd": 0.010322399999999999, "at": "2026-10-07T00:49:49.927432+00:00"}
+{"event": "settle", "trial_id": "9c259cd64e830fc702b0129a#t1", "attempt": 1, "usd": 0.0019060799999999999, "input_tokens": 661, "output_tokens": 261, "at": "2026-10-07T00:49:50.252647+00:00"}
+{"event": "settle", "trial_id": "8c95b5b12b0cb3c0c2686e34#t1", "attempt": 1, "usd": 0.00212652, "input_tokens": 648, "output_tokens": 321, "at": "2026-10-07T00:49:50.481371+00:00"}
+{"event": "reserve", "trial_id": "737b565229216b680033cc02#t1", "attempt": 1, "usd": 0.01038048, "at": "2026-10-07T00:49:50.852834+00:00"}
+{"event": "reserve", "trial_id": "06ee417b68753dba8f2a0a9e#t1", "attempt": 1, "usd": 0.009642600000000001, "at": "2026-10-07T00:49:51.075790+00:00"}
+{"event": "settle", "trial_id": "930390a91b1ac085c3574a3a#t1", "attempt": 1, "usd": 0.00126852, "input_tokens": 451, "output_tokens": 170, "at": "2026-10-07T00:49:51.914898+00:00"}
+{"event": "reserve", "trial_id": "4772d34ff1570047f7d28ed2#t1", "attempt": 1, "usd": 0.0103488, "at": "2026-10-07T00:49:52.438189+00:00"}
+{"event": "settle", "trial_id": "812f2aabbc70aa270fb70de1#t1", "attempt": 1, "usd": 0.0021027600000000004, "input_tokens": 642, "output_tokens": 317, "at": "2026-10-07T00:49:52.708247+00:00"}
+{"event": "reserve", "trial_id": "fcffd7bd001f0a590685ac71#t1", "attempt": 1, "usd": 0.01039236, "at": "2026-10-07T00:49:53.257575+00:00"}
+{"event": "settle", "trial_id": "06ee417b68753dba8f2a0a9e#t1", "attempt": 1, "usd": 0.00190344, "input_tokens": 533, "output_tokens": 303, "at": "2026-10-07T00:49:53.963227+00:00"}
+{"event": "settle", "trial_id": "737b565229216b680033cc02#t1", "attempt": 1, "usd": 0.0024367200000000003, "input_tokens": 661, "output_tokens": 395, "at": "2026-10-07T00:49:53.974446+00:00"}
+{"event": "settle", "trial_id": "4772d34ff1570047f7d28ed2#t1", "attempt": 1, "usd": 0.00157476, "input_tokens": 659, "output_tokens": 178, "at": "2026-10-07T00:49:54.348841+00:00"}
+{"event": "reserve", "trial_id": "c0d34edeeba7b79d6e17c366#t1", "attempt": 1, "usd": 0.00963996, "at": "2026-10-07T00:49:54.642386+00:00"}
+{"event": "reserve", "trial_id": "1d810b0d15df7a55d3ff0ec4#t1", "attempt": 1, "usd": 0.009605639999999999, "at": "2026-10-07T00:49:54.656400+00:00"}
+{"event": "reserve", "trial_id": "32fa27f0f4c18658cc2fbbf9#t1", "attempt": 1, "usd": 0.0096624, "at": "2026-10-07T00:49:54.960425+00:00"}
+{"event": "settle", "trial_id": "1d810b0d15df7a55d3ff0ec4#t1", "attempt": 1, "usd": 0.0012632400000000001, "input_tokens": 519, "output_tokens": 146, "at": "2026-10-07T00:49:56.396646+00:00"}
+{"event": "settle", "trial_id": "fcffd7bd001f0a590685ac71#t1", "attempt": 1, "usd": 0.00243012, "input_tokens": 665, "output_tokens": 392, "at": "2026-10-07T00:49:56.648345+00:00"}
+{"event": "settle", "trial_id": "32fa27f0f4c18658cc2fbbf9#t1", "attempt": 1, "usd": 0.00139392, "input_tokens": 522, "output_tokens": 178, "at": "2026-10-07T00:49:56.747739+00:00"}
+{"event": "reserve", "trial_id": "50ecd5260bec1ee6ee79409e#t1", "attempt": 1, "usd": 0.00960036, "at": "2026-10-07T00:49:57.000197+00:00"}
+{"event": "reserve", "trial_id": "3838d9dd6e1d2704e4ddc99e#t1", "attempt": 1, "usd": 0.01033032, "at": "2026-10-07T00:49:57.300961+00:00"}
+{"event": "reserve", "trial_id": "4693c472f04a394de1edbb81#t1", "attempt": 1, "usd": 0.00962148, "at": "2026-10-07T00:49:57.382358+00:00"}
+{"event": "settle", "trial_id": "50ecd5260bec1ee6ee79409e#t1", "attempt": 1, "usd": 0.0013081199999999999, "input_tokens": 517, "output_tokens": 158, "at": "2026-10-07T00:49:58.763122+00:00"}
+{"event": "settle", "trial_id": "3838d9dd6e1d2704e4ddc99e#t1", "attempt": 1, "usd": 0.00181764, "input_tokens": 660, "output_tokens": 239, "at": "2026-10-07T00:49:59.117078+00:00"}
+{"event": "reserve", "trial_id": "ab557042f5fbfd2c149c8858#t1", "attempt": 1, "usd": 0.00962148, "at": "2026-10-07T00:49:59.335571+00:00"}
+{"event": "reserve", "trial_id": "d17bfe7b8e63eaccd04afc96#t1", "attempt": 1, "usd": 0.00977724, "at": "2026-10-07T00:49:59.702364+00:00"}
+{"event": "settle", "trial_id": "4693c472f04a394de1edbb81#t1", "attempt": 1, "usd": 0.0021476399999999997, "input_tokens": 523, "output_tokens": 368, "at": "2026-10-07T00:50:00.813331+00:00"}
+{"event": "reserve", "trial_id": "0af6aaa840df469ee0136edb#t1", "attempt": 1, "usd": 0.0095964, "at": "2026-10-07T00:50:01.397506+00:00"}
+{"event": "settle", "trial_id": "ab557042f5fbfd2c149c8858#t1", "attempt": 1, "usd": 0.00189816, "input_tokens": 517, "output_tokens": 307, "at": "2026-10-07T00:50:02.154868+00:00"}
+{"event": "settle", "trial_id": "0af6aaa840df469ee0136edb#t1", "attempt": 1, "usd": 0.00118404, "input_tokens": 516, "output_tokens": 127, "at": "2026-10-07T00:50:02.559873+00:00"}
+{"event": "reserve", "trial_id": "f3f22b12291d7be5d9634c33#t1", "attempt": 1, "usd": 0.01033824, "at": "2026-10-07T00:50:02.792641+00:00"}
+{"event": "reserve", "trial_id": "120d8b4caccbbe8b123467c1#t1", "attempt": 1, "usd": 0.00968748, "at": "2026-10-07T00:50:03.180290+00:00"}
+{"event": "settle", "trial_id": "120d8b4caccbbe8b123467c1#t1", "attempt": 1, "usd": 0.00142032, "input_tokens": 530, "output_tokens": 182, "at": "2026-10-07T00:50:04.598632+00:00"}
+{"event": "settle", "trial_id": "d17bfe7b8e63eaccd04afc96#t1", "attempt": 1, "usd": 0.00324456, "input_tokens": 553, "output_tokens": 635, "at": "2026-10-07T00:50:04.985452+00:00"}
+{"event": "reserve", "trial_id": "d4767cabe757b0a45a2e4364#t1", "attempt": 1, "usd": 0.00964128, "at": "2026-10-07T00:50:05.200713+00:00"}
+{"event": "reserve", "trial_id": "5fd18e96c1a623a7f5b5a588#t1", "attempt": 1, "usd": 0.00962676, "at": "2026-10-07T00:50:05.563840+00:00"}
+{"event": "settle", "trial_id": "d4767cabe757b0a45a2e4364#t1", "attempt": 1, "usd": 0.00151932, "input_tokens": 527, "output_tokens": 208, "at": "2026-10-07T00:50:07.404635+00:00"}
+{"event": "reserve", "trial_id": "f5c679c64a97c7c398853a6d#t1", "attempt": 1, "usd": 0.00967428, "at": "2026-10-07T00:50:07.981788+00:00"}
+{"event": "settle", "trial_id": "f3f22b12291d7be5d9634c33#t1", "attempt": 1, "usd": 0.0035560800000000005, "input_tokens": 654, "output_tokens": 680, "at": "2026-10-07T00:50:08.056732+00:00"}
+{"event": "reserve", "trial_id": "67c9b404f9669bda9b2d7fc5#t1", "attempt": 1, "usd": 0.01035936, "at": "2026-10-07T00:50:08.610801+00:00"}
+{"event": "settle", "trial_id": "c0d34edeeba7b79d6e17c366#t1", "attempt": 1, "usd": 0.00763752, "input_tokens": 527, "output_tokens": 1753, "at": "2026-10-07T00:50:08.663128+00:00"}
+{"event": "reserve", "trial_id": "7edbeb15ba66342cbaaf721f#t1", "attempt": 1, "usd": 0.01034088, "at": "2026-10-07T00:50:09.218227+00:00"}
+{"event": "settle", "trial_id": "f5c679c64a97c7c398853a6d#t1", "attempt": 1, "usd": 0.00130548, "input_tokens": 533, "output_tokens": 152, "at": "2026-10-07T00:50:09.709612+00:00"}
+{"event": "settle", "trial_id": "5fd18e96c1a623a7f5b5a588#t1", "attempt": 1, "usd": 0.00287892, "input_tokens": 528, "output_tokens": 551, "at": "2026-10-07T00:50:09.938444+00:00"}
+{"event": "reserve", "trial_id": "19e9f62680145d6911e1dc32#t1", "attempt": 1, "usd": 0.010422720000000002, "at": "2026-10-07T00:50:10.325177+00:00"}
+{"event": "reserve", "trial_id": "0385e3022fb9cf10f39efc94#t1", "attempt": 1, "usd": 0.010043880000000002, "at": "2026-10-07T00:50:10.559914+00:00"}
+{"event": "settle", "trial_id": "0385e3022fb9cf10f39efc94#t1", "attempt": 1, "usd": 0.00114312, "input_tokens": 581, "output_tokens": 95, "at": "2026-10-07T00:50:12.270087+00:00"}
+{"event": "reserve", "trial_id": "de4d2412e39e36115f4177a5#t1", "attempt": 1, "usd": 0.009617520000000001, "at": "2026-10-07T00:50:12.822663+00:00"}
+{"event": "settle", "trial_id": "19e9f62680145d6911e1dc32#t1", "attempt": 1, "usd": 0.0021648, "input_tokens": 665, "output_tokens": 325, "at": "2026-10-07T00:50:13.293286+00:00"}
+{"event": "reserve", "trial_id": "875f80f6aa4c8fb490c24fa1#t1", "attempt": 1, "usd": 0.0103158, "at": "2026-10-07T00:50:13.822619+00:00"}
+{"event": "settle", "trial_id": "de4d2412e39e36115f4177a5#t1", "attempt": 1, "usd": 0.00124212, "input_tokens": 527, "output_tokens": 138, "at": "2026-10-07T00:50:14.358757+00:00"}
+{"event": "settle", "trial_id": "7edbeb15ba66342cbaaf721f#t1", "attempt": 1, "usd": 0.0038108400000000002, "input_tokens": 658, "output_tokens": 743, "at": "2026-10-07T00:50:14.572501+00:00"}
+{"event": "reserve", "trial_id": "4c472955d542938e5957407e#t1", "attempt": 1, "usd": 0.009671639999999999, "at": "2026-10-07T00:50:14.966876+00:00"}
+{"event": "reserve", "trial_id": "2200a0f929978f397b9c9b47#t1", "attempt": 1, "usd": 0.0096294, "at": "2026-10-07T00:50:15.185069+00:00"}
+{"event": "settle", "trial_id": "875f80f6aa4c8fb490c24fa1#t1", "attempt": 1, "usd": 0.0017569200000000001, "input_tokens": 647, "output_tokens": 228, "at": "2026-10-07T00:50:16.441097+00:00"}
+{"event": "settle", "trial_id": "2200a0f929978f397b9c9b47#t1", "attempt": 1, "usd": 0.00127248, "input_tokens": 526, "output_tokens": 146, "at": "2026-10-07T00:50:16.452465+00:00"}
+{"event": "reserve", "trial_id": "da8a21b8488e28200f09b353#t1", "attempt": 1, "usd": 0.009632040000000001, "at": "2026-10-07T00:50:17.174760+00:00"}
+{"event": "reserve", "trial_id": "938976c40bb3fc1c5a78440f#t1", "attempt": 1, "usd": 0.0096624, "at": "2026-10-07T00:50:17.178018+00:00"}
+{"event": "settle", "trial_id": "4c472955d542938e5957407e#t1", "attempt": 1, "usd": 0.0021318, "input_tokens": 526, "output_tokens": 363, "at": "2026-10-07T00:50:17.724440+00:00"}
+{"event": "reserve", "trial_id": "69e17458f8e4f55584550817#t1", "attempt": 1, "usd": 0.00961092, "at": "2026-10-07T00:50:18.553556+00:00"}
+{"event": "settle", "trial_id": "da8a21b8488e28200f09b353#t1", "attempt": 1, "usd": 0.0016632, "input_tokens": 528, "output_tokens": 244, "at": "2026-10-07T00:50:19.435094+00:00"}
+{"event": "settle", "trial_id": "67c9b404f9669bda9b2d7fc5#t1", "attempt": 1, "usd": 0.00652872, "input_tokens": 650, "output_tokens": 1432, "at": "2026-10-07T00:50:19.465105+00:00"}
+{"event": "settle", "trial_id": "938976c40bb3fc1c5a78440f#t1", "attempt": 1, "usd": 0.0018783600000000001, "input_tokens": 526, "output_tokens": 299, "at": "2026-10-07T00:50:20.027632+00:00"}
+{"event": "settle", "trial_id": "69e17458f8e4f55584550817#t1", "attempt": 1, "usd": 0.00132528, "input_tokens": 521, "output_tokens": 161, "at": "2026-10-07T00:50:20.275954+00:00"}
+{"event": "reserve", "trial_id": "9b6879c44f23fa8219a18f8f#t1", "attempt": 1, "usd": 0.00967824, "at": "2026-10-07T00:50:20.512304+00:00"}
+{"event": "reserve", "trial_id": "728110fd5ad24d875f18b18e#t1", "attempt": 1, "usd": 0.009597719999999999, "at": "2026-10-07T00:50:20.518647+00:00"}
+{"event": "reserve", "trial_id": "caab2b095bfd90b47139e389#t1", "attempt": 1, "usd": 0.009655799999999999, "at": "2026-10-07T00:50:20.941877+00:00"}
+{"event": "reserve", "trial_id": "3e9bab0af761953f92f41ba6#t1", "attempt": 1, "usd": 0.01037256, "at": "2026-10-07T00:50:21.103187+00:00"}
+{"event": "settle", "trial_id": "728110fd5ad24d875f18b18e#t1", "attempt": 1, "usd": 0.00148236, "input_tokens": 520, "output_tokens": 201, "at": "2026-10-07T00:50:22.480088+00:00"}
+{"event": "reserve", "trial_id": "5ac320a2c400cf7af4215957#t1", "attempt": 1, "usd": 0.00964524, "at": "2026-10-07T00:50:23.194351+00:00"}
+{"event": "settle", "trial_id": "3e9bab0af761953f92f41ba6#t1", "attempt": 1, "usd": 0.0017424, "input_tokens": 660, "output_tokens": 220, "at": "2026-10-07T00:50:23.207540+00:00"}
+{"event": "reserve", "trial_id": "e30b76bab372d90a87e29519#t1", "attempt": 1, "usd": 0.009675600000000001, "at": "2026-10-07T00:50:23.753155+00:00"}
+{"event": "settle", "trial_id": "caab2b095bfd90b47139e389#t1", "attempt": 1, "usd": 0.00195888, "input_tokens": 524, "output_tokens": 320, "at": "2026-10-07T00:50:23.763370+00:00"}
+{"event": "reserve", "trial_id": "05ea7e43335609caf30fcfb7#t1", "attempt": 1, "usd": 0.009603, "at": "2026-10-07T00:50:24.317454+00:00"}
+{"event": "settle", "trial_id": "05ea7e43335609caf30fcfb7#t1", "attempt": 1, "usd": 0.00134112, "input_tokens": 521, "output_tokens": 165, "at": "2026-10-07T00:50:26.321423+00:00"}
+{"event": "settle", "trial_id": "e30b76bab372d90a87e29519#t1", "attempt": 1, "usd": 0.0020591999999999997, "input_tokens": 531, "output_tokens": 343, "at": "2026-10-07T00:50:26.365712+00:00"}
+{"event": "reserve", "trial_id": "1053774513f6a07667c8fb3c#t1", "attempt": 1, "usd": 0.0103158, "at": "2026-10-07T00:50:27.044607+00:00"}
+{"event": "reserve", "trial_id": "02dc7f872d31586cc3de7930#t1", "attempt": 1, "usd": 0.009669, "at": "2026-10-07T00:50:27.090550+00:00"}
+{"event": "settle", "trial_id": "1053774513f6a07667c8fb3c#t1", "attempt": 1, "usd": 0.0018704400000000001, "input_tokens": 649, "output_tokens": 256, "at": "2026-10-07T00:50:29.599809+00:00"}
+{"event": "reserve", "trial_id": "3cd9a2c1eec999a415511be4#t1", "attempt": 1, "usd": 0.0096888, "at": "2026-10-07T00:50:30.196643+00:00"}
+{"event": "settle", "trial_id": "9b6879c44f23fa8219a18f8f#t1", "attempt": 1, "usd": 0.0080322, "input_tokens": 529, "output_tokens": 1852, "at": "2026-10-07T00:50:33.694629+00:00"}
+{"event": "reserve", "trial_id": "649ca65f5f6c3b7c0fa67d40#t1", "attempt": 1, "usd": 0.00960696, "at": "2026-10-07T00:50:34.313701+00:00"}
+{"event": "settle", "trial_id": "3cd9a2c1eec999a415511be4#t1", "attempt": 1, "usd": 0.00389136, "input_tokens": 536, "output_tokens": 804, "at": "2026-10-07T00:50:36.077692+00:00"}
+{"event": "settle", "trial_id": "02dc7f872d31586cc3de7930#t1", "attempt": 1, "usd": 0.005643, "input_tokens": 528, "output_tokens": 1249, "at": "2026-10-07T00:50:36.088592+00:00"}
+{"event": "settle", "trial_id": "5ac320a2c400cf7af4215957#t1", "attempt": 1, "usd": 0.006902279999999999, "input_tokens": 525, "output_tokens": 1568, "at": "2026-10-07T00:50:36.092228+00:00"}
+{"event": "reserve", "trial_id": "a675dc2bfb9619022007efd4#t1", "attempt": 1, "usd": 0.00969936, "at": "2026-10-07T00:50:36.889946+00:00"}
+{"event": "reserve", "trial_id": "db721ec2c686242f3b583d9e#t1", "attempt": 1, "usd": 0.009671639999999999, "at": "2026-10-07T00:50:36.912671+00:00"}
+{"event": "reserve", "trial_id": "7bc34f75902eacf8010397cf#t1", "attempt": 1, "usd": 0.009663719999999999, "at": "2026-10-07T00:50:36.918075+00:00"}
+{"event": "settle", "trial_id": "649ca65f5f6c3b7c0fa67d40#t1", "attempt": 1, "usd": 0.0015523200000000003, "input_tokens": 528, "output_tokens": 216, "at": "2026-10-07T00:50:36.921295+00:00"}
+{"event": "reserve", "trial_id": "16905886b0b9bd7a0119ac53#t1", "attempt": 1, "usd": 0.00962676, "at": "2026-10-07T00:50:37.505375+00:00"}
+{"event": "settle", "trial_id": "a675dc2bfb9619022007efd4#t1", "attempt": 1, "usd": 0.00158268, "input_tokens": 536, "output_tokens": 221, "at": "2026-10-07T00:50:39.206739+00:00"}
+{"event": "settle", "trial_id": "db721ec2c686242f3b583d9e#t1", "attempt": 1, "usd": 0.001551, "input_tokens": 533, "output_tokens": 214, "at": "2026-10-07T00:50:39.374725+00:00"}
+{"event": "settle", "trial_id": "16905886b0b9bd7a0119ac53#t1", "attempt": 1, "usd": 0.00149028, "input_tokens": 520, "output_tokens": 203, "at": "2026-10-07T00:50:39.439548+00:00"}
+{"event": "reserve", "trial_id": "002f109c1b92c3fdb4e6d951#t1", "attempt": 1, "usd": 0.01034352, "at": "2026-10-07T00:50:40.391398+00:00"}
+{"event": "reserve", "trial_id": "cecb4c25eaaafc1d72abaaa0#t1", "attempt": 1, "usd": 0.009636, "at": "2026-10-07T00:50:40.637383+00:00"}
+{"event": "reserve", "trial_id": "e97279088a89f1a6a180b00d#t1", "attempt": 1, "usd": 0.00978384, "at": "2026-10-07T00:50:40.758726+00:00"}
+{"event": "settle", "trial_id": "7bc34f75902eacf8010397cf#t1", "attempt": 1, "usd": 0.00281952, "input_tokens": 528, "output_tokens": 536, "at": "2026-10-07T00:50:41.113770+00:00"}
+{"event": "reserve", "trial_id": "6282491431495fb55c45f2e1#t1", "attempt": 1, "usd": 0.010323720000000002, "at": "2026-10-07T00:50:41.954273+00:00"}
+{"event": "settle", "trial_id": "cecb4c25eaaafc1d72abaaa0#t1", "attempt": 1, "usd": 0.0013002, "input_tokens": 523, "output_tokens": 154, "at": "2026-10-07T00:50:42.196625+00:00"}
+{"event": "settle", "trial_id": "002f109c1b92c3fdb4e6d951#t1", "attempt": 1, "usd": 0.00189816, "input_tokens": 649, "output_tokens": 263, "at": "2026-10-07T00:50:42.424048+00:00"}
+{"event": "reserve", "trial_id": "4232650d144636228e5e1257#t1", "attempt": 1, "usd": 0.0103356, "at": "2026-10-07T00:50:43.210575+00:00"}
+{"event": "settle", "trial_id": "e97279088a89f1a6a180b00d#t1", "attempt": 1, "usd": 0.0018876, "input_tokens": 557, "output_tokens": 291, "at": "2026-10-07T00:50:43.240183+00:00"}
+{"event": "reserve", "trial_id": "dda2b38fea989c621cd682ca#t1", "attempt": 1, "usd": 0.00957528, "at": "2026-10-07T00:50:43.457447+00:00"}
+{"event": "settle", "trial_id": "6282491431495fb55c45f2e1#t1", "attempt": 1, "usd": 0.00138204, "input_tokens": 648, "output_tokens": 133, "at": "2026-10-07T00:50:43.597614+00:00"}
+{"event": "reserve", "trial_id": "f415c3ea923d4f6a253cbd31#t1", "attempt": 1, "usd": 0.00961356, "at": "2026-10-07T00:50:44.687295+00:00"}
+{"event": "reserve", "trial_id": "b5454877e56eae219ef3a86f#t1", "attempt": 1, "usd": 0.009636, "at": "2026-10-07T00:50:44.959956+00:00"}
+{"event": "settle", "trial_id": "dda2b38fea989c621cd682ca#t1", "attempt": 1, "usd": 0.00123024, "input_tokens": 509, "output_tokens": 141, "at": "2026-10-07T00:50:45.197474+00:00"}
+{"event": "reserve", "trial_id": "ffa1572dedab3e0875b68778#t1", "attempt": 1, "usd": 0.01035936, "at": "2026-10-07T00:50:46.188606+00:00"}
+{"event": "settle", "trial_id": "f415c3ea923d4f6a253cbd31#t1", "attempt": 1, "usd": 0.0013147200000000001, "input_tokens": 519, "output_tokens": 159, "at": "2026-10-07T00:50:46.679905+00:00"}
+{"event": "reserve", "trial_id": "5c95abab7e28661080e23ec8#t1", "attempt": 1, "usd": 0.010309200000000001, "at": "2026-10-07T00:50:47.690184+00:00"}
+{"event": "settle", "trial_id": "ffa1572dedab3e0875b68778#t1", "attempt": 1, "usd": 0.0027654, "input_tokens": 655, "output_tokens": 480, "at": "2026-10-07T00:50:50.039771+00:00"}
+{"event": "settle", "trial_id": "5c95abab7e28661080e23ec8#t1", "attempt": 1, "usd": 0.0019351199999999998, "input_tokens": 647, "output_tokens": 273, "at": "2026-10-07T00:50:50.435032+00:00"}
+{"event": "reserve", "trial_id": "8b9bd8070084ad8e1d679a3c#t1", "attempt": 1, "usd": 0.00965844, "at": "2026-10-07T00:50:50.951722+00:00"}
+{"event": "reserve", "trial_id": "6fd93fe4eca9e606dcaa8279#t1", "attempt": 1, "usd": 0.010532280000000002, "at": "2026-10-07T00:50:51.227859+00:00"}
+{"event": "settle", "trial_id": "8b9bd8070084ad8e1d679a3c#t1", "attempt": 1, "usd": 0.0016698000000000001, "input_tokens": 533, "output_tokens": 244, "at": "2026-10-07T00:50:53.164637+00:00"}
+{"event": "settle", "trial_id": "4232650d144636228e5e1257#t1", "attempt": 1, "usd": 0.0063624, "input_tokens": 653, "output_tokens": 1389, "at": "2026-10-07T00:50:53.764460+00:00"}
+{"event": "reserve", "trial_id": "982120f9af32416d5883deb9#t1", "attempt": 1, "usd": 0.00959508, "at": "2026-10-07T00:50:53.799425+00:00"}
+{"event": "settle", "trial_id": "6fd93fe4eca9e606dcaa8279#t1", "attempt": 1, "usd": 0.00211596, "input_tokens": 694, "output_tokens": 303, "at": "2026-10-07T00:50:54.118260+00:00"}
+{"event": "reserve", "trial_id": "78e889140faac6626fa19050#t1", "attempt": 1, "usd": 0.00960696, "at": "2026-10-07T00:50:54.435573+00:00"}
+{"event": "reserve", "trial_id": "f1aae9e031f5d940ab2647c1#t1", "attempt": 1, "usd": 0.01050192, "at": "2026-10-07T00:50:54.749229+00:00"}
+{"event": "settle", "trial_id": "f1aae9e031f5d940ab2647c1#t1", "attempt": 1, "usd": 0.00249744, "input_tokens": 689, "output_tokens": 401, "at": "2026-10-07T00:50:58.032349+00:00"}
+{"event": "settle", "trial_id": "b5454877e56eae219ef3a86f#t1", "attempt": 1, "usd": 0.00789888, "input_tokens": 527, "output_tokens": 1819, "at": "2026-10-07T00:50:58.650628+00:00"}
+{"event": "reserve", "trial_id": "f5824293c80c887e382b307a#t1", "attempt": 1, "usd": 0.00966636, "at": "2026-10-07T00:50:58.760987+00:00"}
+{"event": "reserve", "trial_id": "0bf0362b38b9ef1ddf994c0d#t1", "attempt": 1, "usd": 0.00966636, "at": "2026-10-07T00:50:59.290040+00:00"}
+{"event": "settle", "trial_id": "0bf0362b38b9ef1ddf994c0d#t1", "attempt": 1, "usd": 0.0013754400000000001, "input_tokens": 523, "output_tokens": 173, "at": "2026-10-07T00:51:00.731571+00:00"}
+{"event": "reserve", "trial_id": "8cfb76651dd601b30717ce4c#t1", "attempt": 1, "usd": 0.00969408, "at": "2026-10-07T00:51:01.370539+00:00"}
+{"event": "settle", "trial_id": "f5824293c80c887e382b307a#t1", "attempt": 1, "usd": 0.0027482400000000003, "input_tokens": 528, "output_tokens": 518, "at": "2026-10-07T00:51:02.927707+00:00"}
+{"event": "reserve", "trial_id": "bba0e5dcbc7c41ed5420ecab#t1", "attempt": 1, "usd": 0.00960696, "at": "2026-10-07T00:51:03.551477+00:00"}
+{"event": "settle", "trial_id": "8cfb76651dd601b30717ce4c#t1", "attempt": 1, "usd": 0.0019074, "input_tokens": 533, "output_tokens": 304, "at": "2026-10-07T00:51:04.414523+00:00"}
+{"event": "reserve", "trial_id": "7dcabb49b6ee7ee54531a919#t1", "attempt": 1, "usd": 0.00959508, "at": "2026-10-07T00:51:05.018245+00:00"}
+{"event": "settle", "trial_id": "7dcabb49b6ee7ee54531a919#t1", "attempt": 1, "usd": 0.00123156, "input_tokens": 516, "output_tokens": 139, "at": "2026-10-07T00:51:06.774536+00:00"}
+{"event": "reserve", "trial_id": "e1abebbae0cb1a6309f9435c#t1", "attempt": 1, "usd": 0.00960036, "at": "2026-10-07T00:51:07.327061+00:00"}
+{"event": "settle", "trial_id": "bba0e5dcbc7c41ed5420ecab#t1", "attempt": 1, "usd": 0.003036, "input_tokens": 521, "output_tokens": 593, "at": "2026-10-07T00:51:08.525558+00:00"}
+{"event": "reserve", "trial_id": "036a35a1deac8e2d24fb1c0a#t1", "attempt": 1, "usd": 0.01031976, "at": "2026-10-07T00:51:09.100131+00:00"}
+{"event": "settle", "trial_id": "982120f9af32416d5883deb9#t1", "attempt": 1, "usd": 0.008785920000000001, "input_tokens": 512, "output_tokens": 2048, "at": "2026-10-07T00:51:10.149371+00:00"}
+{"event": "settle", "trial_id": "78e889140faac6626fa19050#t1", "attempt": 1, "usd": 0.00878988, "input_tokens": 515, "output_tokens": 2048, "at": "2026-10-07T00:51:10.635536+00:00"}
+{"event": "reserve", "trial_id": "4247f4940be390e451460b73#t1", "attempt": 1, "usd": 0.010344840000000001, "at": "2026-10-07T00:51:10.819221+00:00"}
+{"event": "reserve", "trial_id": "9d96f1ff0edaefe0d60b2e47#t1", "attempt": 1, "usd": 0.00962544, "at": "2026-10-07T00:51:11.293205+00:00"}
+{"event": "settle", "trial_id": "e1abebbae0cb1a6309f9435c#t1", "attempt": 1, "usd": 0.0024684, "input_tokens": 517, "output_tokens": 451, "at": "2026-10-07T00:51:11.314046+00:00"}
+{"event": "reserve", "trial_id": "b4931491658f25d2fb94d41e#t1", "attempt": 1, "usd": 0.010408200000000001, "at": "2026-10-07T00:51:11.864484+00:00"}
+{"event": "settle", "trial_id": "4247f4940be390e451460b73#t1", "attempt": 1, "usd": 0.0017569200000000001, "input_tokens": 653, "output_tokens": 226, "at": "2026-10-07T00:51:12.939629+00:00"}
+{"event": "settle", "trial_id": "036a35a1deac8e2d24fb1c0a#t1", "attempt": 1, "usd": 0.00278784, "input_tokens": 648, "output_tokens": 488, "at": "2026-10-07T00:51:13.132539+00:00"}
+{"event": "reserve", "trial_id": "e99ea6b07ba51f795a7329c0#t1", "attempt": 1, "usd": 0.010365959999999999, "at": "2026-10-07T00:51:13.755399+00:00"}
+{"event": "reserve", "trial_id": "74fe8fd0414bc20dc4d7721e#t1", "attempt": 1, "usd": 0.010326360000000001, "at": "2026-10-07T00:51:14.002685+00:00"}
+{"event": "settle", "trial_id": "b4931491658f25d2fb94d41e#t1", "attempt": 1, "usd": 0.0017833200000000001, "input_tokens": 661, "output_tokens": 230, "at": "2026-10-07T00:51:14.014279+00:00"}
+{"event": "reserve", "trial_id": "967128ae918f55365ebf3689#t1", "attempt": 1, "usd": 0.009605639999999999, "at": "2026-10-07T00:51:14.873838+00:00"}
+{"event": "settle", "trial_id": "e99ea6b07ba51f795a7329c0#t1", "attempt": 1, "usd": 0.0014691600000000002, "input_tokens": 654, "output_tokens": 153, "at": "2026-10-07T00:51:15.694157+00:00"}
+{"event": "settle", "trial_id": "74fe8fd0414bc20dc4d7721e#t1", "attempt": 1, "usd": 0.0014652, "input_tokens": 654, "output_tokens": 152, "at": "2026-10-07T00:51:15.735343+00:00"}
+{"event": "reserve", "trial_id": "6ef1bc84aa774bae2ed9de9f#t1", "attempt": 1, "usd": 0.009315239999999999, "at": "2026-10-07T00:51:16.472604+00:00"}
+{"event": "reserve", "trial_id": "9b6aaf849bfd67b4104d8b64#t1", "attempt": 1, "usd": 0.00961224, "at": "2026-10-07T00:51:16.509878+00:00"}
+{"event": "settle", "trial_id": "967128ae918f55365ebf3689#t1", "attempt": 1, "usd": 0.00110748, "input_tokens": 521, "output_tokens": 106, "at": "2026-10-07T00:51:16.872773+00:00"}
+{"event": "reserve", "trial_id": "1076863fd4e0420e8ad21c9c#t1", "attempt": 1, "usd": 0.00965976, "at": "2026-10-07T00:51:17.599881+00:00"}
+{"event": "settle", "trial_id": "6ef1bc84aa774bae2ed9de9f#t1", "attempt": 1, "usd": 0.00113652, "input_tokens": 447, "output_tokens": 138, "at": "2026-10-07T00:51:18.341780+00:00"}
+{"event": "settle", "trial_id": "9b6aaf849bfd67b4104d8b64#t1", "attempt": 1, "usd": 0.00124872, "input_tokens": 517, "output_tokens": 143, "at": "2026-10-07T00:51:18.404128+00:00"}
+{"event": "reserve", "trial_id": "f46cb0d30446fc4932e150e9#t1", "attempt": 1, "usd": 0.00965976, "at": "2026-10-07T00:51:19.263192+00:00"}
+{"event": "reserve", "trial_id": "205199481db6b5e81b74d45e#t1", "attempt": 1, "usd": 0.010362, "at": "2026-10-07T00:51:19.344818+00:00"}
+{"event": "settle", "trial_id": "1076863fd4e0420e8ad21c9c#t1", "attempt": 1, "usd": 0.00144804, "input_tokens": 524, "output_tokens": 191, "at": "2026-10-07T00:51:19.516184+00:00"}
+{"event": "reserve", "trial_id": "9bfd9b4f83d334420bf65347#t1", "attempt": 1, "usd": 0.00964128, "at": "2026-10-07T00:51:20.184364+00:00"}
+{"event": "settle", "trial_id": "205199481db6b5e81b74d45e#t1", "attempt": 1, "usd": 0.0017028, "input_tokens": 657, "output_tokens": 211, "at": "2026-10-07T00:51:21.208465+00:00"}
+{"event": "reserve", "trial_id": "c4565dbcab9c752d089d9845#t1", "attempt": 1, "usd": 0.009663719999999999, "at": "2026-10-07T00:51:21.755016+00:00"}
+{"event": "settle", "trial_id": "f46cb0d30446fc4932e150e9#t1", "attempt": 1, "usd": 0.00259116, "input_tokens": 526, "output_tokens": 479, "at": "2026-10-07T00:51:22.555762+00:00"}
+{"event": "settle", "trial_id": "9bfd9b4f83d334420bf65347#t1", "attempt": 1, "usd": 0.00226908, "input_tokens": 522, "output_tokens": 399, "at": "2026-10-07T00:51:22.936764+00:00"}
+{"event": "reserve", "trial_id": "719651aa372cb45ed106c444#t1", "attempt": 1, "usd": 0.00924528, "at": "2026-10-07T00:51:23.125507+00:00"}
+{"event": "settle", "trial_id": "c4565dbcab9c752d089d9845#t1", "attempt": 1, "usd": 0.00129888, "input_tokens": 528, "output_tokens": 152, "at": "2026-10-07T00:51:23.320221+00:00"}
+{"event": "reserve", "trial_id": "4c2785d22bf8685789fb1d85#t1", "attempt": 1, "usd": 0.00959376, "at": "2026-10-07T00:51:23.536675+00:00"}
+{"event": "reserve", "trial_id": "9d6e399c37d44396a67b9aa4#t1", "attempt": 1, "usd": 0.01039632, "at": "2026-10-07T00:51:23.908190+00:00"}
+{"event": "settle", "trial_id": "719651aa372cb45ed106c444#t1", "attempt": 1, "usd": 0.00126852, "input_tokens": 436, "output_tokens": 175, "at": "2026-10-07T00:51:25.316151+00:00"}
+{"event": "settle", "trial_id": "4c2785d22bf8685789fb1d85#t1", "attempt": 1, "usd": 0.00146916, "input_tokens": 516, "output_tokens": 199, "at": "2026-10-07T00:51:25.399904+00:00"}
+{"event": "settle", "trial_id": "9d96f1ff0edaefe0d60b2e47#t1", "attempt": 1, "usd": 0.0074843999999999996, "input_tokens": 522, "output_tokens": 1716, "at": "2026-10-07T00:51:25.715798+00:00"}
+{"event": "reserve", "trial_id": "2afa1638c5f88b86db151c89#t1", "attempt": 1, "usd": 0.009614880000000001, "at": "2026-10-07T00:51:25.959474+00:00"}
+{"event": "reserve", "trial_id": "1b19dfe3c443bee3fcf86ec5#t1", "attempt": 1, "usd": 0.010350119999999999, "at": "2026-10-07T00:51:26.044273+00:00"}
+{"event": "reserve", "trial_id": "1c56ce6d090ce1bad344d54e#t1", "attempt": 1, "usd": 0.009581880000000001, "at": "2026-10-07T00:51:26.353600+00:00"}
+{"event": "settle", "trial_id": "9d6e399c37d44396a67b9aa4#t1", "attempt": 1, "usd": 0.00196152, "input_tokens": 655, "output_tokens": 277, "at": "2026-10-07T00:51:26.525444+00:00"}
+{"event": "reserve", "trial_id": "0beab34989bc277d269fe805#t1", "attempt": 1, "usd": 0.009622799999999999, "at": "2026-10-07T00:51:27.072034+00:00"}
+{"event": "settle", "trial_id": "1c56ce6d090ce1bad344d54e#t1", "attempt": 1, "usd": 0.00160644, "input_tokens": 515, "output_tokens": 234, "at": "2026-10-07T00:51:28.404815+00:00"}
+{"event": "settle", "trial_id": "2afa1638c5f88b86db151c89#t1", "attempt": 1, "usd": 0.0016895999999999999, "input_tokens": 515, "output_tokens": 255, "at": "2026-10-07T00:51:28.429340+00:00"}
+{"event": "settle", "trial_id": "0beab34989bc277d269fe805#t1", "attempt": 1, "usd": 0.0012645599999999999, "input_tokens": 523, "output_tokens": 145, "at": "2026-10-07T00:51:28.990702+00:00"}
+{"event": "reserve", "trial_id": "22bd9f484c44cb5f5eb004f0#t1", "attempt": 1, "usd": 0.01038708, "at": "2026-10-07T00:51:29.034370+00:00"}
+{"event": "reserve", "trial_id": "e30ce9d618418ba1a9e01b17#t1", "attempt": 1, "usd": 0.00960432, "at": "2026-10-07T00:51:29.058910+00:00"}
+{"event": "reserve", "trial_id": "7fb7896d1cdc8e520c836da8#t1", "attempt": 1, "usd": 0.00967296, "at": "2026-10-07T00:51:29.559558+00:00"}
+{"event": "settle", "trial_id": "e30ce9d618418ba1a9e01b17#t1", "attempt": 1, "usd": 0.0014031599999999999, "input_tokens": 520, "output_tokens": 181, "at": "2026-10-07T00:51:31.038786+00:00"}
+{"event": "settle", "trial_id": "22bd9f484c44cb5f5eb004f0#t1", "attempt": 1, "usd": 0.0016196399999999999, "input_tokens": 651, "output_tokens": 192, "at": "2026-10-07T00:51:31.050302+00:00"}
+{"event": "settle", "trial_id": "1b19dfe3c443bee3fcf86ec5#t1", "attempt": 1, "usd": 0.00338844, "input_tokens": 653, "output_tokens": 638, "at": "2026-10-07T00:51:31.419821+00:00"}
+{"event": "settle", "trial_id": "7fb7896d1cdc8e520c836da8#t1", "attempt": 1, "usd": 0.00162228, "input_tokens": 527, "output_tokens": 234, "at": "2026-10-07T00:51:31.447905+00:00"}
+{"event": "reserve", "trial_id": "17cfe51309a817a5364be8ff#t1", "attempt": 1, "usd": 0.00958584, "at": "2026-10-07T00:51:31.742184+00:00"}
+{"event": "reserve", "trial_id": "bf2f808f390e58b3958af17b#t1", "attempt": 1, "usd": 0.0105006, "at": "2026-10-07T00:51:31.777796+00:00"}
+{"event": "reserve", "trial_id": "f1b4cdc7fc280448259e8755#t1", "attempt": 1, "usd": 0.00967824, "at": "2026-10-07T00:51:32.137963+00:00"}
+{"event": "reserve", "trial_id": "a031c8deb591f754e5cf8468#t1", "attempt": 1, "usd": 0.0103356, "at": "2026-10-07T00:51:32.151100+00:00"}
+{"event": "settle", "trial_id": "a031c8deb591f754e5cf8468#t1", "attempt": 1, "usd": 0.0013134000000000002, "input_tokens": 650, "output_tokens": 115, "at": "2026-10-07T00:51:33.676431+00:00"}
+{"event": "settle", "trial_id": "f1b4cdc7fc280448259e8755#t1", "attempt": 1, "usd": 0.0013147200000000001, "input_tokens": 528, "output_tokens": 156, "at": "2026-10-07T00:51:33.907231+00:00"}
+{"event": "reserve", "trial_id": "b064684ba870ea3dc3782db7#t1", "attempt": 1, "usd": 0.01032504, "at": "2026-10-07T00:51:34.269983+00:00"}
+{"event": "reserve", "trial_id": "e78e708fe36e42d137106fc1#t1", "attempt": 1, "usd": 0.010342200000000001, "at": "2026-10-07T00:51:34.507128+00:00"}
+{"event": "settle", "trial_id": "17cfe51309a817a5364be8ff#t1", "attempt": 1, "usd": 0.00208692, "input_tokens": 519, "output_tokens": 354, "at": "2026-10-07T00:51:35.117596+00:00"}
+{"event": "settle", "trial_id": "bf2f808f390e58b3958af17b#t1", "attempt": 1, "usd": 0.00264264, "input_tokens": 691, "output_tokens": 437, "at": "2026-10-07T00:51:35.546106+00:00"}
+{"event": "reserve", "trial_id": "5f56b4bbb72148690defa9e5#t1", "attempt": 1, "usd": 0.009609600000000001, "at": "2026-10-07T00:51:35.675466+00:00"}
+{"event": "reserve", "trial_id": "a1d4eb8709c792920bdf77a5#t1", "attempt": 1, "usd": 0.00963732, "at": "2026-10-07T00:51:36.101120+00:00"}
+{"event": "settle", "trial_id": "b064684ba870ea3dc3782db7#t1", "attempt": 1, "usd": 0.0017133600000000001, "input_tokens": 650, "output_tokens": 216, "at": "2026-10-07T00:51:36.562166+00:00"}
+{"event": "reserve", "trial_id": "9ce2c9944714bc9555244570#t1", "attempt": 1, "usd": 0.01039632, "at": "2026-10-07T00:51:37.093379+00:00"}
+{"event": "settle", "trial_id": "e78e708fe36e42d137106fc1#t1", "attempt": 1, "usd": 0.00186516, "input_tokens": 651, "output_tokens": 254, "at": "2026-10-07T00:51:37.113234+00:00"}
+{"event": "reserve", "trial_id": "23fe678f1fc30150c50055c5#t1", "attempt": 1, "usd": 0.0100188, "at": "2026-10-07T00:51:37.654153+00:00"}
+{"event": "settle", "trial_id": "9ce2c9944714bc9555244570#t1", "attempt": 1, "usd": 0.00176088, "input_tokens": 659, "output_tokens": 225, "at": "2026-10-07T00:51:39.129089+00:00"}
+{"event": "reserve", "trial_id": "9ddeefc039a2afb0aaa00140#t1", "attempt": 1, "usd": 0.00960828, "at": "2026-10-07T00:51:39.878063+00:00"}
+{"event": "settle", "trial_id": "5f56b4bbb72148690defa9e5#t1", "attempt": 1, "usd": 0.003069, "input_tokens": 522, "output_tokens": 601, "at": "2026-10-07T00:51:39.903774+00:00"}
+{"event": "reserve", "trial_id": "c70e0ab0ea638e8a5fca9c85#t1", "attempt": 1, "usd": 0.009647880000000001, "at": "2026-10-07T00:51:40.438363+00:00"}
+{"event": "settle", "trial_id": "a1d4eb8709c792920bdf77a5#t1", "attempt": 1, "usd": 0.00352704, "input_tokens": 533, "output_tokens": 713, "at": "2026-10-07T00:51:41.279218+00:00"}
+{"event": "reserve", "trial_id": "ed9b000b49df48d49657b025#t1", "attempt": 1, "usd": 0.00961356, "at": "2026-10-07T00:51:41.863321+00:00"}
+{"event": "settle", "trial_id": "9ddeefc039a2afb0aaa00140#t1", "attempt": 1, "usd": 0.00179256, "input_tokens": 512, "output_tokens": 282, "at": "2026-10-07T00:51:42.917679+00:00"}
+{"event": "settle", "trial_id": "23fe678f1fc30150c50055c5#t1", "attempt": 1, "usd": 0.00328284, "input_tokens": 579, "output_tokens": 636, "at": "2026-10-07T00:51:43.117007+00:00"}
+{"event": "settle", "trial_id": "ed9b000b49df48d49657b025#t1", "attempt": 1, "usd": 0.00125004, "input_tokens": 527, "output_tokens": 140, "at": "2026-10-07T00:51:43.498288+00:00"}
+{"event": "settle", "trial_id": "c70e0ab0ea638e8a5fca9c85#t1", "attempt": 1, "usd": 0.00204996, "input_tokens": 527, "output_tokens": 342, "at": "2026-10-07T00:51:43.509128+00:00"}
+{"event": "reserve", "trial_id": "9c833632ff94cbe4aed5774b#t1", "attempt": 1, "usd": 0.00961356, "at": "2026-10-07T00:51:43.644829+00:00"}
+{"event": "reserve", "trial_id": "54d0cf67f21b04e772f563e9#t1", "attempt": 1, "usd": 0.00958056, "at": "2026-10-07T00:51:43.891513+00:00"}
+{"event": "reserve", "trial_id": "bd99ae5593898eacc93b6f50#t1", "attempt": 1, "usd": 0.0100386, "at": "2026-10-07T00:51:44.285630+00:00"}
+{"event": "reserve", "trial_id": "643c873350b48c65a4716e1c#t1", "attempt": 1, "usd": 0.01003464, "at": "2026-10-07T00:51:44.295951+00:00"}
+{"event": "settle", "trial_id": "bd99ae5593898eacc93b6f50#t1", "attempt": 1, "usd": 0.00140052, "input_tokens": 578, "output_tokens": 161, "at": "2026-10-07T00:51:45.784921+00:00"}
+{"event": "settle", "trial_id": "54d0cf67f21b04e772f563e9#t1", "attempt": 1, "usd": 0.00165264, "input_tokens": 511, "output_tokens": 247, "at": "2026-10-07T00:51:45.796430+00:00"}
+{"event": "settle", "trial_id": "643c873350b48c65a4716e1c#t1", "attempt": 1, "usd": 0.00151668, "input_tokens": 576, "output_tokens": 191, "at": "2026-10-07T00:51:45.982289+00:00"}
+{"event": "settle", "trial_id": "9c833632ff94cbe4aed5774b#t1", "attempt": 1, "usd": 0.00159852, "input_tokens": 527, "output_tokens": 228, "at": "2026-10-07T00:51:46.008765+00:00"}
+{"event": "reserve", "trial_id": "6907e4787ac92026f1d6d595#t1", "attempt": 1, "usd": 0.00977328, "at": "2026-10-07T00:51:46.763103+00:00"}
+{"event": "reserve", "trial_id": "454c5d6adf5ba8995e04717d#t1", "attempt": 1, "usd": 0.00963336, "at": "2026-10-07T00:51:46.781098+00:00"}
+{"event": "reserve", "trial_id": "59e4a300dbf943805b97cb60#t1", "attempt": 1, "usd": 0.00962808, "at": "2026-10-07T00:51:47.180602+00:00"}
+{"event": "reserve", "trial_id": "c7d5706c9fe9720f9cf9965a#t1", "attempt": 1, "usd": 0.0096162, "at": "2026-10-07T00:51:47.233611+00:00"}
+{"event": "settle", "trial_id": "454c5d6adf5ba8995e04717d#t1", "attempt": 1, "usd": 0.0015245999999999999, "input_tokens": 525, "output_tokens": 210, "at": "2026-10-07T00:51:49.061416+00:00"}
+{"event": "settle", "trial_id": "c7d5706c9fe9720f9cf9965a#t1", "attempt": 1, "usd": 0.0013886399999999998, "input_tokens": 521, "output_tokens": 177, "at": "2026-10-07T00:51:49.073092+00:00"}
+{"event": "reserve", "trial_id": "9f195bfdf07cdf7cf5947e1c#t1", "attempt": 1, "usd": 0.01038444, "at": "2026-10-07T00:51:49.721622+00:00"}
+{"event": "reserve", "trial_id": "7896cda649666767af311996#t1", "attempt": 1, "usd": 0.009605639999999999, "at": "2026-10-07T00:51:49.732268+00:00"}
+{"event": "settle", "trial_id": "6907e4787ac92026f1d6d595#t1", "attempt": 1, "usd": 0.00294096, "input_tokens": 557, "output_tokens": 557, "at": "2026-10-07T00:51:51.139148+00:00"}
+{"event": "reserve", "trial_id": "ef5dee3a74e0d69966533051#t1", "attempt": 1, "usd": 0.009632040000000001, "at": "2026-10-07T00:51:51.776227+00:00"}
+{"event": "settle", "trial_id": "7896cda649666767af311996#t1", "attempt": 1, "usd": 0.0014731199999999999, "input_tokens": 519, "output_tokens": 199, "at": "2026-10-07T00:51:51.796027+00:00"}
+{"event": "reserve", "trial_id": "3c69b0784ca1cc195fdf9a12#t1", "attempt": 1, "usd": 0.009605639999999999, "at": "2026-10-07T00:51:52.343395+00:00"}
+{"event": "settle", "trial_id": "59e4a300dbf943805b97cb60#t1", "attempt": 1, "usd": 0.0036168000000000003, "input_tokens": 526, "output_tokens": 738, "at": "2026-10-07T00:51:53.174524+00:00"}
+{"event": "reserve", "trial_id": "c07f78eff44eb065b5441e4a#t1", "attempt": 1, "usd": 0.0105006, "at": "2026-10-07T00:51:53.721456+00:00"}
+{"event": "settle", "trial_id": "ef5dee3a74e0d69966533051#t1", "attempt": 1, "usd": 0.00132924, "input_tokens": 524, "output_tokens": 161, "at": "2026-10-07T00:51:53.794932+00:00"}
+{"event": "settle", "trial_id": "3c69b0784ca1cc195fdf9a12#t1", "attempt": 1, "usd": 0.00139524, "input_tokens": 514, "output_tokens": 181, "at": "2026-10-07T00:51:54.169941+00:00"}
+{"event": "reserve", "trial_id": "c28cc4b5cb803891ad490647#t1", "attempt": 1, "usd": 0.00958584, "at": "2026-10-07T00:51:54.371727+00:00"}
+{"event": "reserve", "trial_id": "78f062d3cdcb0368a71cda61#t1", "attempt": 1, "usd": 0.009605639999999999, "at": "2026-10-07T00:51:54.771788+00:00"}
+{"event": "settle", "trial_id": "9f195bfdf07cdf7cf5947e1c#t1", "attempt": 1, "usd": 0.0039441599999999995, "input_tokens": 663, "output_tokens": 775, "at": "2026-10-07T00:51:55.698428+00:00"}
+{"event": "reserve", "trial_id": "68038373c440c6ab550cd989#t1", "attempt": 1, "usd": 0.01033164, "at": "2026-10-07T00:51:56.238703+00:00"}
+{"event": "settle", "trial_id": "c28cc4b5cb803891ad490647#t1", "attempt": 1, "usd": 0.00165, "input_tokens": 518, "output_tokens": 244, "at": "2026-10-07T00:51:56.555813+00:00"}
+{"event": "settle", "trial_id": "c07f78eff44eb065b5441e4a#t1", "attempt": 1, "usd": 0.0022268400000000003, "input_tokens": 685, "output_tokens": 334, "at": "2026-10-07T00:51:56.716684+00:00"}
+{"event": "reserve", "trial_id": "d3d24f26aa5a294f5c94aa0a#t1", "attempt": 1, "usd": 0.00961884, "at": "2026-10-07T00:51:57.195133+00:00"}
+{"event": "reserve", "trial_id": "7a035f72a07b2aef224e1e07#t1", "attempt": 1, "usd": 0.01034088, "at": "2026-10-07T00:51:57.372383+00:00"}
+{"event": "settle", "trial_id": "68038373c440c6ab550cd989#t1", "attempt": 1, "usd": 0.0024486, "input_tokens": 655, "output_tokens": 400, "at": "2026-10-07T00:51:59.141742+00:00"}
+{"event": "reserve", "trial_id": "b774aacce1297a22ec07c44b#t1", "attempt": 1, "usd": 0.01039104, "at": "2026-10-07T00:51:59.777227+00:00"}
+{"event": "settle", "trial_id": "d3d24f26aa5a294f5c94aa0a#t1", "attempt": 1, "usd": 0.0015945599999999999, "input_tokens": 524, "output_tokens": 228, "at": "2026-10-07T00:51:59.789098+00:00"}
+{"event": "reserve", "trial_id": "422cb794c4ce4dc19d6e22a6#t1", "attempt": 1, "usd": 0.009591119999999998, "at": "2026-10-07T00:52:00.393470+00:00"}
+{"event": "settle", "trial_id": "78f062d3cdcb0368a71cda61#t1", "attempt": 1, "usd": 0.00400356, "input_tokens": 522, "output_tokens": 837, "at": "2026-10-07T00:52:01.157634+00:00"}
+{"event": "settle", "trial_id": "7a035f72a07b2aef224e1e07#t1", "attempt": 1, "usd": 0.0028063199999999997, "input_tokens": 650, "output_tokens": 492, "at": "2026-10-07T00:52:01.205768+00:00"}
+{"event": "settle", "trial_id": "b774aacce1297a22ec07c44b#t1", "attempt": 1, "usd": 0.00162756, "input_tokens": 657, "output_tokens": 192, "at": "2026-10-07T00:52:01.759555+00:00"}
+{"event": "reserve", "trial_id": "4da21f78be671eb176bd187a#t1", "attempt": 1, "usd": 0.00967824, "at": "2026-10-07T00:52:01.986383+00:00"}
+{"event": "reserve", "trial_id": "54d6b04a8074d834eca44f81#t1", "attempt": 1, "usd": 0.00927828, "at": "2026-10-07T00:52:02.094199+00:00"}
+{"event": "reserve", "trial_id": "c296bd905c8ca8eb5f29dd2f#t1", "attempt": 1, "usd": 0.01034748, "at": "2026-10-07T00:52:02.926185+00:00"}
+{"event": "settle", "trial_id": "4da21f78be671eb176bd187a#t1", "attempt": 1, "usd": 0.0012711600000000001, "input_tokens": 528, "output_tokens": 145, "at": "2026-10-07T00:52:03.641243+00:00"}
+{"event": "settle", "trial_id": "54d6b04a8074d834eca44f81#t1", "attempt": 1, "usd": 0.00151272, "input_tokens": 447, "output_tokens": 233, "at": "2026-10-07T00:52:04.228469+00:00"}
+{"event": "settle", "trial_id": "c296bd905c8ca8eb5f29dd2f#t1", "attempt": 1, "usd": 0.0017226, "input_tokens": 657, "output_tokens": 216, "at": "2026-10-07T00:52:04.818472+00:00"}
+{"event": "reserve", "trial_id": "c13198d60790cb6668efb1bd#t1", "attempt": 1, "usd": 0.00966768, "at": "2026-10-07T00:52:04.849571+00:00"}
+{"event": "reserve", "trial_id": "0dfcef4e4db8f8df539583de#t1", "attempt": 1, "usd": 0.00925584, "at": "2026-10-07T00:52:05.223932+00:00"}
+{"event": "reserve", "trial_id": "534b4658891fdb902416b69a#t1", "attempt": 1, "usd": 0.01035804, "at": "2026-10-07T00:52:05.625372+00:00"}
+{"event": "settle", "trial_id": "0dfcef4e4db8f8df539583de#t1", "attempt": 1, "usd": 0.00104148, "input_tokens": 441, "output_tokens": 116, "at": "2026-10-07T00:52:07.071992+00:00"}
+{"event": "settle", "trial_id": "422cb794c4ce4dc19d6e22a6#t1", "attempt": 1, "usd": 0.00420684, "input_tokens": 517, "output_tokens": 890, "at": "2026-10-07T00:52:07.083359+00:00"}
+{"event": "reserve", "trial_id": "f8cda21171e57290fc7c6885#t1", "attempt": 1, "usd": 0.00963732, "at": "2026-10-07T00:52:08.266957+00:00"}
+{"event": "reserve", "trial_id": "4e1faa9540ff4287f183fe47#t1", "attempt": 1, "usd": 0.0096624, "at": "2026-10-07T00:52:08.282487+00:00"}
+{"event": "settle", "trial_id": "c13198d60790cb6668efb1bd#t1", "attempt": 1, "usd": 0.00322608, "input_tokens": 524, "output_tokens": 640, "at": "2026-10-07T00:52:09.649080+00:00"}
+{"event": "settle", "trial_id": "4e1faa9540ff4287f183fe47#t1", "attempt": 1, "usd": 0.0013595999999999999, "input_tokens": 526, "output_tokens": 168, "at": "2026-10-07T00:52:09.919409+00:00"}
+{"event": "settle", "trial_id": "f8cda21171e57290fc7c6885#t1", "attempt": 1, "usd": 0.0014176800000000002, "input_tokens": 519, "output_tokens": 185, "at": "2026-10-07T00:52:10.413649+00:00"}
+{"event": "reserve", "trial_id": "719438ea07d469467a4f6b78#t1", "attempt": 1, "usd": 0.01032504, "at": "2026-10-07T00:52:10.989358+00:00"}
+{"event": "reserve", "trial_id": "aef736027a5358e2dffc2928#t1", "attempt": 1, "usd": 0.009587159999999999, "at": "2026-10-07T00:52:11.324615+00:00"}
+{"event": "settle", "trial_id": "534b4658891fdb902416b69a#t1", "attempt": 1, "usd": 0.00421212, "input_tokens": 653, "output_tokens": 846, "at": "2026-10-07T00:52:11.618414+00:00"}
+{"event": "reserve", "trial_id": "ee7be3edba02967cead13af2#t1", "attempt": 1, "usd": 0.009609600000000001, "at": "2026-10-07T00:52:11.814068+00:00"}
+{"event": "reserve", "trial_id": "668ae84e872f6e3b80a9ed06#t1", "attempt": 1, "usd": 0.00970068, "at": "2026-10-07T00:52:12.989588+00:00"}
+{"event": "settle", "trial_id": "719438ea07d469467a4f6b78#t1", "attempt": 1, "usd": 0.00160116, "input_tokens": 652, "output_tokens": 187, "at": "2026-10-07T00:52:13.009411+00:00"}
+{"event": "settle", "trial_id": "ee7be3edba02967cead13af2#t1", "attempt": 1, "usd": 0.0012632400000000003, "input_tokens": 522, "output_tokens": 145, "at": "2026-10-07T00:52:13.121326+00:00"}
+{"event": "settle", "trial_id": "aef736027a5358e2dffc2928#t1", "attempt": 1, "usd": 0.00129492, "input_tokens": 513, "output_tokens": 156, "at": "2026-10-07T00:52:13.294597+00:00"}
+{"event": "reserve", "trial_id": "51650e3432f2c0768079636a#t1", "attempt": 1, "usd": 0.0095964, "at": "2026-10-07T00:52:14.232847+00:00"}
+{"event": "reserve", "trial_id": "20a2514ae2fc9b57c108d21a#t1", "attempt": 1, "usd": 0.00965316, "at": "2026-10-07T00:52:14.398389+00:00"}
+{"event": "reserve", "trial_id": "75907bbb9655f450bc65af28#t1", "attempt": 1, "usd": 0.0092466, "at": "2026-10-07T00:52:14.553580+00:00"}
+{"event": "settle", "trial_id": "51650e3432f2c0768079636a#t1", "attempt": 1, "usd": 0.0012592800000000002, "input_tokens": 519, "output_tokens": 145, "at": "2026-10-07T00:52:15.985550+00:00"}
+{"event": "settle", "trial_id": "20a2514ae2fc9b57c108d21a#t1", "attempt": 1, "usd": 0.00172128, "input_tokens": 521, "output_tokens": 261, "at": "2026-10-07T00:52:16.753874+00:00"}
+{"event": "reserve", "trial_id": "0c2541bf4c392e7ccf260b20#t1", "attempt": 1, "usd": 0.009647880000000001, "at": "2026-10-07T00:52:16.775776+00:00"}
+{"event": "reserve", "trial_id": "0c887f5a0dd83d3d41dfb25d#t1", "attempt": 1, "usd": 0.0092334, "at": "2026-10-07T00:52:17.472524+00:00"}
+{"event": "settle", "trial_id": "0c2541bf4c392e7ccf260b20#t1", "attempt": 1, "usd": 0.00218592, "input_tokens": 528, "output_tokens": 376, "at": "2026-10-07T00:52:19.586775+00:00"}
+{"event": "settle", "trial_id": "0c887f5a0dd83d3d41dfb25d#t1", "attempt": 1, "usd": 0.00150348, "input_tokens": 434, "output_tokens": 235, "at": "2026-10-07T00:52:20.031987+00:00"}
+{"event": "reserve", "trial_id": "0efb615363c91fdb1741e0e4#t1", "attempt": 1, "usd": 0.00960828, "at": "2026-10-07T00:52:20.400622+00:00"}
+{"event": "settle", "trial_id": "75907bbb9655f450bc65af28#t1", "attempt": 1, "usd": 0.0033726, "input_tokens": 434, "output_tokens": 707, "at": "2026-10-07T00:52:20.612070+00:00"}
+{"event": "reserve", "trial_id": "97d1ae0c88ed7b583b9b086f#t1", "attempt": 1, "usd": 0.00964392, "at": "2026-10-07T00:52:20.774657+00:00"}
+{"event": "settle", "trial_id": "668ae84e872f6e3b80a9ed06#t1", "attempt": 1, "usd": 0.0050358, "input_tokens": 533, "output_tokens": 1094, "at": "2026-10-07T00:52:21.230940+00:00"}
+{"event": "reserve", "trial_id": "4fae9abe6e749dfceac3059b#t1", "attempt": 1, "usd": 0.00961884, "at": "2026-10-07T00:52:21.257138+00:00"}
+{"event": "reserve", "trial_id": "296f7b69d8810d3215f226c7#t1", "attempt": 1, "usd": 0.00967296, "at": "2026-10-07T00:52:21.855819+00:00"}
+{"event": "settle", "trial_id": "0efb615363c91fdb1741e0e4#t1", "attempt": 1, "usd": 0.0014295599999999999, "input_tokens": 513, "output_tokens": 190, "at": "2026-10-07T00:52:22.457598+00:00"}
+{"event": "settle", "trial_id": "97d1ae0c88ed7b583b9b086f#t1", "attempt": 1, "usd": 0.00134244, "input_tokens": 522, "output_tokens": 165, "at": "2026-10-07T00:52:22.825468+00:00"}
+{"event": "reserve", "trial_id": "8c259ebda16f94d8c69a1f1a#t1", "attempt": 1, "usd": 0.00960696, "at": "2026-10-07T00:52:23.101974+00:00"}
+{"event": "settle", "trial_id": "296f7b69d8810d3215f226c7#t1", "attempt": 1, "usd": 0.0015061200000000001, "input_tokens": 529, "output_tokens": 204, "at": "2026-10-07T00:52:23.375004+00:00"}
+{"event": "reserve", "trial_id": "d84fe2e3a99db7cc79927521#t1", "attempt": 1, "usd": 0.01034088, "at": "2026-10-07T00:52:23.560291+00:00"}
+{"event": "settle", "trial_id": "4fae9abe6e749dfceac3059b#t1", "attempt": 1, "usd": 0.00181236, "input_tokens": 527, "output_tokens": 282, "at": "2026-10-07T00:52:23.765428+00:00"}
+{"event": "reserve", "trial_id": "c76f84d0f51a3a99f2513c84#t1", "attempt": 1, "usd": 0.00961092, "at": "2026-10-07T00:52:24.095432+00:00"}
+{"event": "reserve", "trial_id": "244268f147907c3d95598ecd#t1", "attempt": 1, "usd": 0.0096624, "at": "2026-10-07T00:52:24.504795+00:00"}
+{"event": "settle", "trial_id": "8c259ebda16f94d8c69a1f1a#t1", "attempt": 1, "usd": 0.00158532, "input_tokens": 517, "output_tokens": 228, "at": "2026-10-07T00:52:25.192937+00:00"}
+{"event": "settle", "trial_id": "c76f84d0f51a3a99f2513c84#t1", "attempt": 1, "usd": 0.00135168, "input_tokens": 523, "output_tokens": 167, "at": "2026-10-07T00:52:25.534390+00:00"}
+{"event": "reserve", "trial_id": "7a47f558093f1ecc7e77ac2c#t1", "attempt": 1, "usd": 0.00960036, "at": "2026-10-07T00:52:25.920817+00:00"}
+{"event": "settle", "trial_id": "d84fe2e3a99db7cc79927521#t1", "attempt": 1, "usd": 0.0016618800000000001, "input_tokens": 656, "output_tokens": 201, "at": "2026-10-07T00:52:25.934629+00:00"}
+{"event": "reserve", "trial_id": "5ce9c9debb69b06d1693e16a#t1", "attempt": 1, "usd": 0.00960696, "at": "2026-10-07T00:52:26.257191+00:00"}
+{"event": "settle", "trial_id": "244268f147907c3d95598ecd#t1", "attempt": 1, "usd": 0.0013648800000000002, "input_tokens": 524, "output_tokens": 170, "at": "2026-10-07T00:52:26.306606+00:00"}
+{"event": "reserve", "trial_id": "9448649ab52b8a306efb00bb#t1", "attempt": 1, "usd": 0.00962148, "at": "2026-10-07T00:52:26.781589+00:00"}
+{"event": "reserve", "trial_id": "530f4f4fe41e636558126985#t1", "attempt": 1, "usd": 0.00963996, "at": "2026-10-07T00:52:27.352395+00:00"}
+{"event": "settle", "trial_id": "7a47f558093f1ecc7e77ac2c#t1", "attempt": 1, "usd": 0.0013147200000000001, "input_tokens": 522, "output_tokens": 158, "at": "2026-10-07T00:52:27.616689+00:00"}
+{"event": "reserve", "trial_id": "289ba5d1ac9427edad142300#t1", "attempt": 1, "usd": 0.009632040000000001, "at": "2026-10-07T00:52:28.455655+00:00"}
+{"event": "settle", "trial_id": "5ce9c9debb69b06d1693e16a#t1", "attempt": 1, "usd": 0.0018097200000000003, "input_tokens": 522, "output_tokens": 283, "at": "2026-10-07T00:52:28.973211+00:00"}
+{"event": "settle", "trial_id": "530f4f4fe41e636558126985#t1", "attempt": 1, "usd": 0.00146124, "input_tokens": 528, "output_tokens": 193, "at": "2026-10-07T00:52:29.302385+00:00"}
+{"event": "settle", "trial_id": "9448649ab52b8a306efb00bb#t1", "attempt": 1, "usd": 0.0017912399999999997, "input_tokens": 520, "output_tokens": 279, "at": "2026-10-07T00:52:29.655120+00:00"}
+{"event": "reserve", "trial_id": "d26b34e37a231649d6450247#t1", "attempt": 1, "usd": 0.00925452, "at": "2026-10-07T00:52:29.676992+00:00"}
+{"event": "settle", "trial_id": "289ba5d1ac9427edad142300#t1", "attempt": 1, "usd": 0.0012460799999999999, "input_tokens": 527, "output_tokens": 139, "at": "2026-10-07T00:52:30.003795+00:00"}
+{"event": "reserve", "trial_id": "3a222a910b85281f409260c9#t1", "attempt": 1, "usd": 0.01033956, "at": "2026-10-07T00:52:30.288317+00:00"}
+{"event": "reserve", "trial_id": "87c7c520830a87a4b471e9f3#t1", "attempt": 1, "usd": 0.009243959999999999, "at": "2026-10-07T00:52:30.708629+00:00"}
+{"event": "reserve", "trial_id": "4e88254fd6bc4631d323821d#t1", "attempt": 1, "usd": 0.00980892, "at": "2026-10-07T00:52:31.102266+00:00"}
+{"event": "settle", "trial_id": "d26b34e37a231649d6450247#t1", "attempt": 1, "usd": 0.00113916, "input_tokens": 446, "output_tokens": 139, "at": "2026-10-07T00:52:31.474114+00:00"}
+{"event": "reserve", "trial_id": "409b6293c6aad032c19976b0#t1", "attempt": 1, "usd": 0.00967296, "at": "2026-10-07T00:52:32.068417+00:00"}
+{"event": "settle", "trial_id": "87c7c520830a87a4b471e9f3#t1", "attempt": 1, "usd": 0.00097152, "input_tokens": 439, "output_tokens": 99, "at": "2026-10-07T00:52:32.178986+00:00"}
+{"event": "reserve", "trial_id": "89fa287b50efe677924e9639#t1", "attempt": 1, "usd": 0.00967956, "at": "2026-10-07T00:52:32.954965+00:00"}
+{"event": "settle", "trial_id": "4e88254fd6bc4631d323821d#t1", "attempt": 1, "usd": 0.0012619200000000001, "input_tokens": 560, "output_tokens": 132, "at": "2026-10-07T00:52:33.020201+00:00"}
+{"event": "settle", "trial_id": "3a222a910b85281f409260c9#t1", "attempt": 1, "usd": 0.00287628, "input_tokens": 655, "output_tokens": 508, "at": "2026-10-07T00:52:33.951915+00:00"}
+{"event": "reserve", "trial_id": "57a298250a3ce6f61d197454#t1", "attempt": 1, "usd": 0.009306, "at": "2026-10-07T00:52:34.095434+00:00"}
+{"event": "settle", "trial_id": "409b6293c6aad032c19976b0#t1", "attempt": 1, "usd": 0.0016658400000000002, "input_tokens": 521, "output_tokens": 247, "at": "2026-10-07T00:52:34.528276+00:00"}
+{"event": "reserve", "trial_id": "caf73d1deec16541a2149eab#t1", "attempt": 1, "usd": 0.0098142, "at": "2026-10-07T00:52:34.788146+00:00"}
+{"event": "settle", "trial_id": "89fa287b50efe677924e9639#t1", "attempt": 1, "usd": 0.00136884, "input_tokens": 539, "output_tokens": 166, "at": "2026-10-07T00:52:34.927491+00:00"}
+{"event": "reserve", "trial_id": "b3c87047b3282cb255cf5b77#t1", "attempt": 1, "usd": 0.01036992, "at": "2026-10-07T00:52:35.626674+00:00"}
+{"event": "reserve", "trial_id": "308e41ed13655d9a328ac485#t1", "attempt": 1, "usd": 0.00961224, "at": "2026-10-07T00:52:36.171121+00:00"}
+{"event": "settle", "trial_id": "57a298250a3ce6f61d197454#t1", "attempt": 1, "usd": 0.00136884, "input_tokens": 446, "output_tokens": 197, "at": "2026-10-07T00:52:36.214762+00:00"}
+{"event": "reserve", "trial_id": "af54457474964acd38d6bc99#t1", "attempt": 1, "usd": 0.009630719999999999, "at": "2026-10-07T00:52:37.021234+00:00"}
+{"event": "settle", "trial_id": "308e41ed13655d9a328ac485#t1", "attempt": 1, "usd": 0.00123024, "input_tokens": 530, "output_tokens": 134, "at": "2026-10-07T00:52:37.879106+00:00"}
+{"event": "settle", "trial_id": "caf73d1deec16541a2149eab#t1", "attempt": 1, "usd": 0.0021846000000000005, "input_tokens": 563, "output_tokens": 364, "at": "2026-10-07T00:52:38.109886+00:00"}
+{"event": "settle", "trial_id": "b3c87047b3282cb255cf5b77#t1", "attempt": 1, "usd": 0.0021172799999999996, "input_tokens": 656, "output_tokens": 316, "at": "2026-10-07T00:52:38.369255+00:00"}
+{"event": "settle", "trial_id": "af54457474964acd38d6bc99#t1", "attempt": 1, "usd": 0.0013332, "input_tokens": 524, "output_tokens": 162, "at": "2026-10-07T00:52:38.780207+00:00"}
+{"event": "reserve", "trial_id": "77ccf837bb1aa6671fd7d77f#t1", "attempt": 1, "usd": 0.00962148, "at": "2026-10-07T00:52:39.021052+00:00"}
+{"event": "reserve", "trial_id": "8a65ca49d0ce621bd7c25198#t1", "attempt": 1, "usd": 0.00960828, "at": "2026-10-07T00:52:39.294779+00:00"}
+{"event": "reserve", "trial_id": "c392877df557196ba1f09c68#t1", "attempt": 1, "usd": 0.009669, "at": "2026-10-07T00:52:39.685968+00:00"}
+{"event": "reserve", "trial_id": "edff7dcba7874059393f54bc#t1", "attempt": 1, "usd": 0.009797040000000002, "at": "2026-10-07T00:52:39.937139+00:00"}
+{"event": "settle", "trial_id": "c392877df557196ba1f09c68#t1", "attempt": 1, "usd": 0.00269412, "input_tokens": 526, "output_tokens": 505, "at": "2026-10-07T00:52:43.739611+00:00"}
+{"event": "reserve", "trial_id": "f3aceef8e83507ef18f32760#t1", "attempt": 1, "usd": 0.010334280000000001, "at": "2026-10-07T00:52:44.328868+00:00"}
+{"event": "settle", "trial_id": "8a65ca49d0ce621bd7c25198#t1", "attempt": 1, "usd": 0.0032683200000000003, "input_tokens": 520, "output_tokens": 652, "at": "2026-10-07T00:52:44.724176+00:00"}
+{"event": "reserve", "trial_id": "32e9a08408b46dcc81564e18#t1", "attempt": 1, "usd": 0.010350119999999999, "at": "2026-10-07T00:52:45.315717+00:00"}
+{"event": "settle", "trial_id": "77ccf837bb1aa6671fd7d77f#t1", "attempt": 1, "usd": 0.00460944, "input_tokens": 528, "output_tokens": 988, "at": "2026-10-07T00:52:46.781664+00:00"}
+{"event": "reserve", "trial_id": "4a228880c7401a16419dda92#t1", "attempt": 1, "usd": 0.009996360000000001, "at": "2026-10-07T00:52:47.562992+00:00"}
+{"event": "settle", "trial_id": "32e9a08408b46dcc81564e18#t1", "attempt": 1, "usd": 0.001815, "input_tokens": 655, "output_tokens": 240, "at": "2026-10-07T00:52:47.837800+00:00"}
+{"event": "settle", "trial_id": "edff7dcba7874059393f54bc#t1", "attempt": 1, "usd": 0.00498036, "input_tokens": 551, "output_tokens": 1074, "at": "2026-10-07T00:52:47.913359+00:00"}
+{"event": "reserve", "trial_id": "ceada6962a092e8c8a17dd39#t1", "attempt": 1, "usd": 0.01035936, "at": "2026-10-07T00:52:48.584666+00:00"}
+{"event": "reserve", "trial_id": "ae4d5e017e9549fe27b1a099#t1", "attempt": 1, "usd": 0.0095964, "at": "2026-10-07T00:52:48.652129+00:00"}
+{"event": "settle", "trial_id": "4a228880c7401a16419dda92#t1", "attempt": 1, "usd": 0.0017028000000000002, "input_tokens": 576, "output_tokens": 238, "at": "2026-10-07T00:52:50.092334+00:00"}
+{"event": "settle", "trial_id": "ceada6962a092e8c8a17dd39#t1", "attempt": 1, "usd": 0.0013411200000000001, "input_tokens": 656, "output_tokens": 120, "at": "2026-10-07T00:52:50.103081+00:00"}
+{"event": "settle", "trial_id": "ae4d5e017e9549fe27b1a099#t1", "attempt": 1, "usd": 0.0013160399999999999, "input_tokens": 517, "output_tokens": 160, "at": "2026-10-07T00:52:50.441728+00:00"}
+{"event": "reserve", "trial_id": "a0e3eaeecb7d41ee1bb553af#t1", "attempt": 1, "usd": 0.009834, "at": "2026-10-07T00:52:50.835370+00:00"}
+{"event": "reserve", "trial_id": "5ec8976afb47c43dc65a9101#t1", "attempt": 1, "usd": 0.0096294, "at": "2026-10-07T00:52:50.844594+00:00"}
+{"event": "reserve", "trial_id": "8b3733332009340e0bb4102e#t1", "attempt": 1, "usd": 0.0096492, "at": "2026-10-07T00:52:51.177452+00:00"}
+{"event": "settle", "trial_id": "8b3733332009340e0bb4102e#t1", "attempt": 1, "usd": 0.0013160399999999999, "input_tokens": 529, "output_tokens": 156, "at": "2026-10-07T00:52:52.599427+00:00"}
+{"event": "reserve", "trial_id": "a31921cb50cec2e60902ddeb#t1", "attempt": 1, "usd": 0.00970332, "at": "2026-10-07T00:52:53.179699+00:00"}
+{"event": "settle", "trial_id": "a31921cb50cec2e60902ddeb#t1", "attempt": 1, "usd": 0.0013134000000000002, "input_tokens": 533, "output_tokens": 154, "at": "2026-10-07T00:52:55.007739+00:00"}
+{"event": "settle", "trial_id": "f3aceef8e83507ef18f32760#t1", "attempt": 1, "usd": 0.00677424, "input_tokens": 653, "output_tokens": 1493, "at": "2026-10-07T00:52:55.501587+00:00"}
+{"event": "reserve", "trial_id": "7357cf56e19b94c11dcf5fbe#t1", "attempt": 1, "usd": 0.009587159999999999, "at": "2026-10-07T00:52:55.596232+00:00"}
+{"event": "reserve", "trial_id": "8f9592f6dbbeeebf3a7135a8#t1", "attempt": 1, "usd": 0.00966636, "at": "2026-10-07T00:52:56.131399+00:00"}
+{"event": "settle", "trial_id": "5ec8976afb47c43dc65a9101#t1", "attempt": 1, "usd": 0.00396132, "input_tokens": 517, "output_tokens": 828, "at": "2026-10-07T00:52:56.646025+00:00"}
+{"event": "reserve", "trial_id": "e295ced2ae87b6183a1585e9#t1", "attempt": 1, "usd": 0.00966108, "at": "2026-10-07T00:52:57.247947+00:00"}
+{"event": "settle", "trial_id": "7357cf56e19b94c11dcf5fbe#t1", "attempt": 1, "usd": 0.00135696, "input_tokens": 518, "output_tokens": 170, "at": "2026-10-07T00:52:57.476986+00:00"}
+{"event": "settle", "trial_id": "8f9592f6dbbeeebf3a7135a8#t1", "attempt": 1, "usd": 0.0012856799999999998, "input_tokens": 536, "output_tokens": 146, "at": "2026-10-07T00:52:57.874717+00:00"}
+{"event": "reserve", "trial_id": "4b3ff98c5180872f463473a9#t1", "attempt": 1, "usd": 0.00960432, "at": "2026-10-07T00:52:58.102206+00:00"}
+{"event": "reserve", "trial_id": "3cfdbc0ca5fdee92e4c38d96#t1", "attempt": 1, "usd": 0.0096954, "at": "2026-10-07T00:52:58.502166+00:00"}
+{"event": "settle", "trial_id": "4b3ff98c5180872f463473a9#t1", "attempt": 1, "usd": 0.00121572, "input_tokens": 525, "output_tokens": 132, "at": "2026-10-07T00:52:59.884265+00:00"}
+{"event": "reserve", "trial_id": "292cc66ee7fcc4f70112bff7#t1", "attempt": 1, "usd": 0.00964128, "at": "2026-10-07T00:53:00.480437+00:00"}
+{"event": "settle", "trial_id": "a0e3eaeecb7d41ee1bb553af#t1", "attempt": 1, "usd": 0.0059597999999999995, "input_tokens": 561, "output_tokens": 1318, "at": "2026-10-07T00:53:00.558415+00:00"}
+{"event": "settle", "trial_id": "3cfdbc0ca5fdee92e4c38d96#t1", "attempt": 1, "usd": 0.00168168, "input_tokens": 530, "output_tokens": 248, "at": "2026-10-07T00:53:00.626747+00:00"}
+{"event": "reserve", "trial_id": "80383c9eeb2a33c83a2806c5#t1", "attempt": 1, "usd": 0.009589799999999999, "at": "2026-10-07T00:53:01.262785+00:00"}
+{"event": "reserve", "trial_id": "3f12fe6171cb4b9f717e7b48#t1", "attempt": 1, "usd": 0.0095832, "at": "2026-10-07T00:53:01.346223+00:00"}
+{"event": "settle", "trial_id": "292cc66ee7fcc4f70112bff7#t1", "attempt": 1, "usd": 0.0012645599999999999, "input_tokens": 529, "output_tokens": 143, "at": "2026-10-07T00:53:02.371559+00:00"}
+{"event": "reserve", "trial_id": "a14bfaaa4068da9158e59942#t1", "attempt": 1, "usd": 0.00961884, "at": "2026-10-07T00:53:03.093082+00:00"}
+{"event": "settle", "trial_id": "3f12fe6171cb4b9f717e7b48#t1", "attempt": 1, "usd": 0.0013068, "input_tokens": 513, "output_tokens": 159, "at": "2026-10-07T00:53:03.266057+00:00"}
+{"event": "reserve", "trial_id": "436bde0331ac3b1f2ebe0006#t1", "attempt": 1, "usd": 0.00967692, "at": "2026-10-07T00:53:03.941191+00:00"}
+{"event": "settle", "trial_id": "a14bfaaa4068da9158e59942#t1", "attempt": 1, "usd": 0.00129492, "input_tokens": 525, "output_tokens": 152, "at": "2026-10-07T00:53:04.562995+00:00"}
+{"event": "reserve", "trial_id": "99bf48645f669cfa524e2154#t1", "attempt": 1, "usd": 0.009614880000000001, "at": "2026-10-07T00:53:05.197742+00:00"}
+{"event": "settle", "trial_id": "436bde0331ac3b1f2ebe0006#t1", "attempt": 1, "usd": 0.00123552, "input_tokens": 528, "output_tokens": 136, "at": "2026-10-07T00:53:05.657971+00:00"}
+{"event": "reserve", "trial_id": "a377a91d880dd3a667cbf622#t1", "attempt": 1, "usd": 0.00962148, "at": "2026-10-07T00:53:06.251191+00:00"}
+{"event": "settle", "trial_id": "99bf48645f669cfa524e2154#t1", "attempt": 1, "usd": 0.0013002, "input_tokens": 529, "output_tokens": 152, "at": "2026-10-07T00:53:06.921627+00:00"}
+{"event": "reserve", "trial_id": "2e192528f8bf9b0cdbb672e7#t1", "attempt": 1, "usd": 0.010323720000000002, "at": "2026-10-07T00:53:07.583194+00:00"}
+{"event": "settle", "trial_id": "a377a91d880dd3a667cbf622#t1", "attempt": 1, "usd": 0.0013002, "input_tokens": 523, "output_tokens": 154, "at": "2026-10-07T00:53:07.822931+00:00"}
+{"event": "settle", "trial_id": "e295ced2ae87b6183a1585e9#t1", "attempt": 1, "usd": 0.00623568, "input_tokens": 530, "output_tokens": 1398, "at": "2026-10-07T00:53:08.481199+00:00"}
+{"event": "reserve", "trial_id": "53cde9c1f60eb3b73915c3ce#t1", "attempt": 1, "usd": 0.00963468, "at": "2026-10-07T00:53:08.769027+00:00"}
+{"event": "reserve", "trial_id": "d8a80bcd97e0fe3d95c9ddec#t1", "attempt": 1, "usd": 0.00965184, "at": "2026-10-07T00:53:09.513983+00:00"}
+{"event": "settle", "trial_id": "80383c9eeb2a33c83a2806c5#t1", "attempt": 1, "usd": 0.00631752, "input_tokens": 517, "output_tokens": 1423, "at": "2026-10-07T00:53:11.212794+00:00"}
+{"event": "settle", "trial_id": "2e192528f8bf9b0cdbb672e7#t1", "attempt": 1, "usd": 0.0029132399999999997, "input_tokens": 650, "output_tokens": 519, "at": "2026-10-07T00:53:11.622344+00:00"}
+{"event": "reserve", "trial_id": "6030813df0bd71a074cd2846#t1", "attempt": 1, "usd": 0.00962808, "at": "2026-10-07T00:53:12.110873+00:00"}
+{"event": "settle", "trial_id": "53cde9c1f60eb3b73915c3ce#t1", "attempt": 1, "usd": 0.0023337600000000003, "input_tokens": 517, "output_tokens": 417, "at": "2026-10-07T00:53:12.177060+00:00"}
+{"event": "settle", "trial_id": "d8a80bcd97e0fe3d95c9ddec#t1", "attempt": 1, "usd": 0.00159852, "input_tokens": 524, "output_tokens": 229, "at": "2026-10-07T00:53:12.181903+00:00"}
+{"event": "reserve", "trial_id": "2c1d2f63c8f8dfe53fad2a2f#t1", "attempt": 1, "usd": 0.009603, "at": "2026-10-07T00:53:12.596130+00:00"}
+{"event": "reserve", "trial_id": "56445bd0a4c3b4831abfaa90#t1", "attempt": 1, "usd": 0.0096294, "at": "2026-10-07T00:53:13.076073+00:00"}
+{"event": "reserve", "trial_id": "5b4c20dbb7929e4b069b0029#t1", "attempt": 1, "usd": 0.00959244, "at": "2026-10-07T00:53:13.086648+00:00"}
+{"event": "settle", "trial_id": "6030813df0bd71a074cd2846#t1", "attempt": 1, "usd": 0.0018414000000000002, "input_tokens": 525, "output_tokens": 290, "at": "2026-10-07T00:53:14.361228+00:00"}
+{"event": "reserve", "trial_id": "d90744cc32bef30d036a1674#t1", "attempt": 1, "usd": 0.01040556, "at": "2026-10-07T00:53:14.987392+00:00"}
+{"event": "settle", "trial_id": "5b4c20dbb7929e4b069b0029#t1", "attempt": 1, "usd": 0.00163944, "input_tokens": 513, "output_tokens": 243, "at": "2026-10-07T00:53:15.007977+00:00"}
+{"event": "reserve", "trial_id": "6d284768a5327ed200986ee0#t1", "attempt": 1, "usd": 0.0096888, "at": "2026-10-07T00:53:15.639781+00:00"}
+{"event": "settle", "trial_id": "d90744cc32bef30d036a1674#t1", "attempt": 1, "usd": 0.00139656, "input_tokens": 662, "output_tokens": 132, "at": "2026-10-07T00:53:16.716003+00:00"}
+{"event": "settle", "trial_id": "2c1d2f63c8f8dfe53fad2a2f#t1", "attempt": 1, "usd": 0.00275352, "input_tokens": 523, "output_tokens": 521, "at": "2026-10-07T00:53:16.726738+00:00"}
+{"event": "settle", "trial_id": "56445bd0a4c3b4831abfaa90#t1", "attempt": 1, "usd": 0.00295152, "input_tokens": 523, "output_tokens": 571, "at": "2026-10-07T00:53:17.030630+00:00"}
+{"event": "settle", "trial_id": "6d284768a5327ed200986ee0#t1", "attempt": 1, "usd": 0.00127512, "input_tokens": 531, "output_tokens": 145, "at": "2026-10-07T00:53:17.319262+00:00"}
+{"event": "reserve", "trial_id": "70385e7994eb5da94b7069de#t1", "attempt": 1, "usd": 0.00960828, "at": "2026-10-07T00:53:17.605805+00:00"}
+{"event": "reserve", "trial_id": "034bb9c8a91fb38b7f475607#t1", "attempt": 1, "usd": 0.01040688, "at": "2026-10-07T00:53:17.644880+00:00"}
+{"event": "reserve", "trial_id": "9291a37d5f03a6cb036db360#t1", "attempt": 1, "usd": 0.0099726, "at": "2026-10-07T00:53:17.917516+00:00"}
+{"event": "reserve", "trial_id": "9277421123f47f7b9434a23c#t1", "attempt": 1, "usd": 0.0103818, "at": "2026-10-07T00:53:18.149890+00:00"}
+{"event": "settle", "trial_id": "9291a37d5f03a6cb036db360#t1", "attempt": 1, "usd": 0.0012619200000000001, "input_tokens": 575, "output_tokens": 127, "at": "2026-10-07T00:53:19.528984+00:00"}
+{"event": "settle", "trial_id": "9277421123f47f7b9434a23c#t1", "attempt": 1, "usd": 0.00162888, "input_tokens": 655, "output_tokens": 193, "at": "2026-10-07T00:53:19.652922+00:00"}
+{"event": "settle", "trial_id": "034bb9c8a91fb38b7f475607#t1", "attempt": 1, "usd": 0.0013398, "input_tokens": 664, "output_tokens": 117, "at": "2026-10-07T00:53:19.714409+00:00"}
+{"event": "settle", "trial_id": "70385e7994eb5da94b7069de#t1", "attempt": 1, "usd": 0.00160644, "input_tokens": 521, "output_tokens": 232, "at": "2026-10-07T00:53:19.782753+00:00"}
+{"event": "reserve", "trial_id": "9c016c1602646e6e111bfe74#t1", "attempt": 1, "usd": 0.009630719999999999, "at": "2026-10-07T00:53:20.515486+00:00"}
+{"event": "reserve", "trial_id": "7680e62a3344c416cbe46e30#t1", "attempt": 1, "usd": 0.01032504, "at": "2026-10-07T00:53:20.659355+00:00"}
+{"event": "reserve", "trial_id": "7de1ba38a500221ed9c49df1#t1", "attempt": 1, "usd": 0.0095964, "at": "2026-10-07T00:53:20.734798+00:00"}
+{"event": "reserve", "trial_id": "48a8c3ba59226c7da21a78a3#t1", "attempt": 1, "usd": 0.00963336, "at": "2026-10-07T00:53:20.781328+00:00"}
+{"event": "settle", "trial_id": "7de1ba38a500221ed9c49df1#t1", "attempt": 1, "usd": 0.0009966, "input_tokens": 515, "output_tokens": 80, "at": "2026-10-07T00:53:21.956948+00:00"}
+{"event": "settle", "trial_id": "9c016c1602646e6e111bfe74#t1", "attempt": 1, "usd": 0.0014454000000000001, "input_tokens": 522, "output_tokens": 191, "at": "2026-10-07T00:53:22.486006+00:00"}
+{"event": "reserve", "trial_id": "3d51851f07eb2cc4f63dda7f#t1", "attempt": 1, "usd": 0.009698040000000002, "at": "2026-10-07T00:53:22.685570+00:00"}
+{"event": "settle", "trial_id": "7680e62a3344c416cbe46e30#t1", "attempt": 1, "usd": 0.0015945599999999999, "input_tokens": 656, "output_tokens": 184, "at": "2026-10-07T00:53:22.920826+00:00"}
+{"event": "reserve", "trial_id": "c24319fa5340e6d5dafd9634#t1", "attempt": 1, "usd": 0.010334280000000001, "at": "2026-10-07T00:53:23.190863+00:00"}
+{"event": "settle", "trial_id": "48a8c3ba59226c7da21a78a3#t1", "attempt": 1, "usd": 0.0014256, "input_tokens": 531, "output_tokens": 183, "at": "2026-10-07T00:53:23.218995+00:00"}
+{"event": "reserve", "trial_id": "44d965920836ea6c555d874a#t1", "attempt": 1, "usd": 0.0103818, "at": "2026-10-07T00:53:23.688887+00:00"}
+{"event": "reserve", "trial_id": "449c9c0fb84fbf7f3ca65ef6#t1", "attempt": 1, "usd": 0.009587159999999999, "at": "2026-10-07T00:53:23.971970+00:00"}
+{"event": "settle", "trial_id": "449c9c0fb84fbf7f3ca65ef6#t1", "attempt": 1, "usd": 0.0014321999999999998, "input_tokens": 518, "output_tokens": 189, "at": "2026-10-07T00:53:25.961652+00:00"}
+{"event": "settle", "trial_id": "3d51851f07eb2cc4f63dda7f#t1", "attempt": 1, "usd": 0.00264, "input_tokens": 530, "output_tokens": 490, "at": "2026-10-07T00:53:26.206178+00:00"}
+{"event": "reserve", "trial_id": "a0b6b8cb386fbdbedf7808b4#t1", "attempt": 1, "usd": 0.0097878, "at": "2026-10-07T00:53:26.626744+00:00"}
+{"event": "settle", "trial_id": "44d965920836ea6c555d874a#t1", "attempt": 1, "usd": 0.00227964, "input_tokens": 662, "output_tokens": 355, "at": "2026-10-07T00:53:26.649034+00:00"}
+{"event": "settle", "trial_id": "c24319fa5340e6d5dafd9634#t1", "attempt": 1, "usd": 0.002508, "input_tokens": 649, "output_tokens": 417, "at": "2026-10-07T00:53:26.727735+00:00"}
+{"event": "reserve", "trial_id": "2d25c925bad424f3a80c0eac#t1", "attempt": 1, "usd": 0.009605639999999999, "at": "2026-10-07T00:53:26.972785+00:00"}
+{"event": "reserve", "trial_id": "308471144aefff311c8fffe3#t1", "attempt": 1, "usd": 0.00959376, "at": "2026-10-07T00:53:27.428006+00:00"}
+{"event": "reserve", "trial_id": "451f0d8e5203e236cb747578#t1", "attempt": 1, "usd": 0.0095964, "at": "2026-10-07T00:53:27.494807+00:00"}
+{"event": "settle", "trial_id": "2d25c925bad424f3a80c0eac#t1", "attempt": 1, "usd": 0.0015338399999999999, "input_tokens": 520, "output_tokens": 214, "at": "2026-10-07T00:53:28.968607+00:00"}
+{"event": "reserve", "trial_id": "403a98aa28ea21f9c34c0854#t1", "attempt": 1, "usd": 0.0095964, "at": "2026-10-07T00:53:29.577106+00:00"}
+{"event": "settle", "trial_id": "451f0d8e5203e236cb747578#t1", "attempt": 1, "usd": 0.00146388, "input_tokens": 515, "output_tokens": 198, "at": "2026-10-07T00:53:29.597224+00:00"}
+{"event": "settle", "trial_id": "308471144aefff311c8fffe3#t1", "attempt": 1, "usd": 0.0016434000000000002, "input_tokens": 519, "output_tokens": 242, "at": "2026-10-07T00:53:29.600610+00:00"}
+{"event": "settle", "trial_id": "a0b6b8cb386fbdbedf7808b4#t1", "attempt": 1, "usd": 0.0021106799999999998, "input_tokens": 555, "output_tokens": 348, "at": "2026-10-07T00:53:29.707478+00:00"}
+{"event": "reserve", "trial_id": "a499a766eff83069d813601c#t1", "attempt": 1, "usd": 0.01032504, "at": "2026-10-07T00:53:30.447443+00:00"}
+{"event": "reserve", "trial_id": "c8e95b21f2118a74f51edd25#t1", "attempt": 1, "usd": 0.0103818, "at": "2026-10-07T00:53:30.457878+00:00"}
+{"event": "reserve", "trial_id": "07fef2579b16d593330f9e6d#t1", "attempt": 1, "usd": 0.01039236, "at": "2026-10-07T00:53:30.543327+00:00"}
+{"event": "settle", "trial_id": "403a98aa28ea21f9c34c0854#t1", "attempt": 1, "usd": 0.0012460799999999999, "input_tokens": 512, "output_tokens": 144, "at": "2026-10-07T00:53:31.525688+00:00"}
+{"event": "reserve", "trial_id": "725b5be96d28f26eafdc6156#t1", "attempt": 1, "usd": 0.01035804, "at": "2026-10-07T00:53:32.209231+00:00"}
+{"event": "settle", "trial_id": "a499a766eff83069d813601c#t1", "attempt": 1, "usd": 0.0017556, "input_tokens": 649, "output_tokens": 227, "at": "2026-10-07T00:53:32.241514+00:00"}
+{"event": "reserve", "trial_id": "92ed3e3ada54e0649460d91b#t1", "attempt": 1, "usd": 0.009622799999999999, "at": "2026-10-07T00:53:32.898391+00:00"}
+{"event": "settle", "trial_id": "725b5be96d28f26eafdc6156#t1", "attempt": 1, "usd": 0.001716, "input_tokens": 661, "output_tokens": 213, "at": "2026-10-07T00:53:34.125142+00:00"}
+{"event": "settle", "trial_id": "07fef2579b16d593330f9e6d#t1", "attempt": 1, "usd": 0.00286044, "input_tokens": 658, "output_tokens": 503, "at": "2026-10-07T00:53:34.533361+00:00"}
+{"event": "reserve", "trial_id": "4ab8fbc29a35638e72a3bf2d#t1", "attempt": 1, "usd": 0.009671639999999999, "at": "2026-10-07T00:53:34.783731+00:00"}
+{"event": "settle", "trial_id": "92ed3e3ada54e0649460d91b#t1", "attempt": 1, "usd": 0.0015813600000000002, "input_tokens": 523, "output_tokens": 225, "at": "2026-10-07T00:53:35.148363+00:00"}
+{"event": "reserve", "trial_id": "35527cf5327b6936f9895974#t1", "attempt": 1, "usd": 0.01039368, "at": "2026-10-07T00:53:35.212678+00:00"}
+{"event": "reserve", "trial_id": "db748c73cf43e78742e2d564#t1", "attempt": 1, "usd": 0.00977196, "at": "2026-10-07T00:53:35.837577+00:00"}
+{"event": "settle", "trial_id": "c8e95b21f2118a74f51edd25#t1", "attempt": 1, "usd": 0.00363396, "input_tokens": 659, "output_tokens": 698, "at": "2026-10-07T00:53:35.858350+00:00"}
+{"event": "reserve", "trial_id": "7f49aaee4f68f50adabcef9a#t1", "attempt": 1, "usd": 0.00962676, "at": "2026-10-07T00:53:36.506692+00:00"}
+{"event": "settle", "trial_id": "4ab8fbc29a35638e72a3bf2d#t1", "attempt": 1, "usd": 0.00176748, "input_tokens": 532, "output_tokens": 269, "at": "2026-10-07T00:53:37.107083+00:00"}
+{"event": "reserve", "trial_id": "fe62c18ada0b8e4d72aab787#t1", "attempt": 1, "usd": 0.009630719999999999, "at": "2026-10-07T00:53:37.705959+00:00"}
+{"event": "settle", "trial_id": "db748c73cf43e78742e2d564#t1", "attempt": 1, "usd": 0.0016447200000000001, "input_tokens": 553, "output_tokens": 231, "at": "2026-10-07T00:53:38.692643+00:00"}
+{"event": "reserve", "trial_id": "2ada162d542fcb3459904880#t1", "attempt": 1, "usd": 0.00968748, "at": "2026-10-07T00:53:39.323074+00:00"}
+{"event": "settle", "trial_id": "7f49aaee4f68f50adabcef9a#t1", "attempt": 1, "usd": 0.00247632, "input_tokens": 526, "output_tokens": 450, "at": "2026-10-07T00:53:40.473452+00:00"}
+{"event": "settle", "trial_id": "2ada162d542fcb3459904880#t1", "attempt": 1, "usd": 0.00125004, "input_tokens": 536, "output_tokens": 137, "at": "2026-10-07T00:53:40.839298+00:00"}
+{"event": "reserve", "trial_id": "766bc6b929b203a5d5edfead#t1", "attempt": 1, "usd": 0.0096294, "at": "2026-10-07T00:53:41.118079+00:00"}
+{"event": "reserve", "trial_id": "2a92da01d50bf33594ba8012#t1", "attempt": 1, "usd": 0.00970332, "at": "2026-10-07T00:53:41.487475+00:00"}
+{"event": "settle", "trial_id": "35527cf5327b6936f9895974#t1", "attempt": 1, "usd": 0.00500412, "input_tokens": 659, "output_tokens": 1044, "at": "2026-10-07T00:53:42.572960+00:00"}
+{"event": "settle", "trial_id": "766bc6b929b203a5d5edfead#t1", "attempt": 1, "usd": 0.00132528, "input_tokens": 521, "output_tokens": 161, "at": "2026-10-07T00:53:42.862056+00:00"}
+{"event": "reserve", "trial_id": "0a12358700e8f91c54b6341c#t1", "attempt": 1, "usd": 0.00961224, "at": "2026-10-07T00:53:43.257490+00:00"}
+{"event": "settle", "trial_id": "2a92da01d50bf33594ba8012#t1", "attempt": 1, "usd": 0.0013332, "input_tokens": 530, "output_tokens": 160, "at": "2026-10-07T00:53:43.271570+00:00"}
+{"event": "reserve", "trial_id": "669dfb5a7c8c4e381e154ccd#t1", "attempt": 1, "usd": 0.01033032, "at": "2026-10-07T00:53:43.566704+00:00"}
+{"event": "reserve", "trial_id": "0b89a5914464d521f2fbee52#t1", "attempt": 1, "usd": 0.009605639999999999, "at": "2026-10-07T00:53:43.922800+00:00"}
+{"event": "settle", "trial_id": "0a12358700e8f91c54b6341c#t1", "attempt": 1, "usd": 0.0013068, "input_tokens": 519, "output_tokens": 157, "at": "2026-10-07T00:53:45.260298+00:00"}
+{"event": "reserve", "trial_id": "25253aa3b1557197c21f2a7d#t1", "attempt": 1, "usd": 0.00926772, "at": "2026-10-07T00:53:45.874562+00:00"}
+{"event": "settle", "trial_id": "0b89a5914464d521f2fbee52#t1", "attempt": 1, "usd": 0.00139524, "input_tokens": 520, "output_tokens": 179, "at": "2026-10-07T00:53:45.894214+00:00"}
+{"event": "settle", "trial_id": "669dfb5a7c8c4e381e154ccd#t1", "attempt": 1, "usd": 0.00213444, "input_tokens": 654, "output_tokens": 321, "at": "2026-10-07T00:53:46.152018+00:00"}
+{"event": "reserve", "trial_id": "2fdd79865d5649219514310d#t1", "attempt": 1, "usd": 0.00926772, "at": "2026-10-07T00:53:46.552254+00:00"}
+{"event": "reserve", "trial_id": "d745067b955b8df110a9fd87#t1", "attempt": 1, "usd": 0.01031448, "at": "2026-10-07T00:53:46.842990+00:00"}
+{"event": "settle", "trial_id": "25253aa3b1557197c21f2a7d#t1", "attempt": 1, "usd": 0.0012632400000000003, "input_tokens": 438, "output_tokens": 173, "at": "2026-10-07T00:53:47.829828+00:00"}
+{"event": "reserve", "trial_id": "6707ddbea25b2e32a9c16766#t1", "attempt": 1, "usd": 0.00979836, "at": "2026-10-07T00:53:48.590270+00:00"}
+{"event": "settle", "trial_id": "2fdd79865d5649219514310d#t1", "attempt": 1, "usd": 0.00178728, "input_tokens": 442, "output_tokens": 304, "at": "2026-10-07T00:53:48.960910+00:00"}
+{"event": "settle", "trial_id": "fe62c18ada0b8e4d72aab787#t1", "attempt": 1, "usd": 0.00675312, "input_tokens": 520, "output_tokens": 1532, "at": "2026-10-07T00:53:49.112832+00:00"}
+{"event": "settle", "trial_id": "6707ddbea25b2e32a9c16766#t1", "attempt": 1, "usd": 0.0023667600000000003, "input_tokens": 557, "output_tokens": 412, "at": "2026-10-07T00:53:51.420284+00:00"}
+{"event": "settle", "trial_id": "d745067b955b8df110a9fd87#t1", "attempt": 1, "usd": 0.006910200000000001, "input_tokens": 642, "output_tokens": 1531, "at": "2026-10-07T00:53:58.078960+00:00"}

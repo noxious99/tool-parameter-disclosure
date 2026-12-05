@@ -1,0 +1,25 @@
+{
+  "experiment": "harvested-fields",
+  "stage": "S5",
+  "mode": "live",
+  "leg": "gemini-3.1-pro-preview",
+  "evidence": "live",
+  "design_sha256": "b0e11475f77e0392e0e90a9641b27a3add87ed9e91ec35379239056a28738491",
+  "expected_trials": 294,
+  "rows_written": 239,
+  "errors": 0,
+  "complete": false,
+  "stop_reason": "ClientError: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. ",
+  "resumes": 0,
+  "committed_usd": 1.573604,
+  "prices_usd_per_million": [
+    2.0,
+    12.0
+  ],
+  "max_tokens": 2048,
+  "workers": 4,
+  "include_replication": false,
+  "canonical_path": "extension_runs/study5/flagship-live-gemini-3.1-pro-preview-20261006-114739-259186.jsonl",
+  "started_at": "2026-10-06T11:47:39.259211+00:00",
+  "finished_at": "2026-10-06T12:03:28.188363+00:00"
+}

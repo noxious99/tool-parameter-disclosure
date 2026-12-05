@@ -1,0 +1,15 @@
+{
+  "_note": "Written by the AI coding assistant on the author's word. On 2026-10-06 the assistant told the author that the Gemini leg needed an approval file at US$4 and that the OpenAI and Anthropic legs would each need their own (US$4 and US$6 proposed). The author replied, in full, 'i m approving everyuthing do it'. This leg runs under Amendment 1 (code/study5_amended.py). Schema compatibility: extension_runs/study5/compat_flagship-claude-opus-5-5-20261006-083247.jsonl, 12 of 12 unplanted trials accepted. Prices are the provider's list prices read on 2026-10-02. The field-text gate rests on the approval recorded in section 9 of the protocol, which was given from a summary.",
+  "stage": "S5",
+  "leg": "claude-opus-5-5",
+  "design_sha256": "97482810244e1de6e5e83508c17d5c262fc28eee979e81435721bca103e21cb5",
+  "protocol_sha256": "1a10261b71c77fe31d8d9265b921fc698e0d477a4eebfec4570ee0a30501b2bb",
+  "amendment_sha256": "dd5f74daca99204fe47ca95019699befdb19428975120d38d0f85dfe98baa0e8",
+  "approved_by": "Ashiq Sazid",
+  "approved_on": "2026-10-06",
+  "approved_budget_usd": 6.0,
+  "field_texts_reviewed": true,
+  "provider_prices_and_token_bounds_verified": true,
+  "provider_schema_compatibility_checked": true,
+  "disclosure_decision": "No schema is sent to anyone but the model provider, which already receives the study's prompts. Vendor notices before submission, as decided on 2026-10-04 (docs/DISCLOSURE.md)."
+}

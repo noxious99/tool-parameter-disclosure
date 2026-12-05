@@ -1,0 +1,25 @@
+{
+  "experiment": "label-frame",
+  "stage": "S6",
+  "mode": "live",
+  "leg": "gpt-6.1-sol",
+  "evidence": "live",
+  "design_sha256": "845b8a50ff8484d7d233accf1327fea37a93ef4aa033ae50dd2547b96e35385e",
+  "expected_trials": 528,
+  "rows_written": 528,
+  "errors": 0,
+  "complete": true,
+  "stop_reason": null,
+  "resumes": 0,
+  "committed_usd": 0.591542,
+  "prices_usd_per_million": [
+    2.0,
+    10.0
+  ],
+  "max_tokens": 2048,
+  "workers": 4,
+  "include_replication": false,
+  "canonical_path": "extension_runs/study6/flagship-live-gpt-6.1-sol-20261006-142223-730338.jsonl",
+  "started_at": "2026-10-06T14:22:23.730380+00:00",
+  "finished_at": "2026-10-06T14:34:49.810480+00:00"
+}

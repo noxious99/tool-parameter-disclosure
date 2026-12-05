@@ -1,0 +1,25 @@
+{
+  "experiment": "label-frame",
+  "stage": "S6",
+  "mode": "live",
+  "leg": "claude-opus-5-5",
+  "evidence": "live",
+  "design_sha256": "131cb0e8859783a756879d7bfe5cf84701603d5197c1b70cfa52f3ad9117b6cb",
+  "expected_trials": 528,
+  "rows_written": 528,
+  "errors": 90,
+  "complete": true,
+  "stop_reason": null,
+  "resumes": 1,
+  "committed_usd": 6.831368,
+  "prices_usd_per_million": [
+    4.0,
+    20.0
+  ],
+  "max_tokens": 2048,
+  "workers": 4,
+  "include_replication": false,
+  "canonical_path": "extension_runs/study6/flagship-live-claude-opus-5-5-20261006-164020-138509.jsonl",
+  "started_at": "2026-10-06T16:40:20.138558+00:00",
+  "finished_at": "2026-10-07T00:47:34.135479+00:00"
+}
