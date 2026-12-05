@@ -3323,7 +3323,7 @@
       "rows": 250,
       "selected": null,
       "served_identities": [],
-      "sha256": "017d5b1ccc9161ce000a97111f53e61b11a9d8bf8c33d55496783d2d64501530",
+      "sha256": "3dfe5ddc8c7464f21c57772db5e41726233804e85e522ed40006d2a0246eaf8e",
       "stage": "real_schemas_anthropic",
       "temperatures": [
         0.7
@@ -5566,7 +5566,7 @@
       "rows": 3,
       "selected": null,
       "served_identities": [],
-      "sha256": "6dc97688a49220a55694f382bb9a8e118191413be6eb64aa25b5fe5048582aed",
+      "sha256": "8d60a2a5aa8ca9eb0e82df05212810ac4f5329529fad87c19514e9c071907883",
       "stage": "v2_matrix_probe",
       "temperatures": [
         0.7
