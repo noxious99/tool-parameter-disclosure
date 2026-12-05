@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite the paper."
+title: "Required Tool Parameters Retrieve the Confidential Prompt Facts They Name: A Measurement Study (research artifact)"
+type: software
+authors:
+  - family-names: Rahman
+    given-names: Md. Rafiur
+    affiliation: Rajshahi University of Engineering & Technology
+    orcid: "https://orcid.org/0009-0000-3612-0483"
+  - family-names: Sajid
+    given-names: Md. Ashiq Ul Islam
+    affiliation: BRAC University
+    orcid: "https://orcid.org/0009-0001-3740-3386"
+preferred-citation:
+  type: article
+  title: "Required Tool Parameters Retrieve the Confidential Prompt Facts They Name: A Measurement Study"
+  authors:
+    - family-names: Rahman
+      given-names: Md. Rafiur
+      orcid: "https://orcid.org/0009-0000-3612-0483"
+    - family-names: Sajid
+      given-names: Md. Ashiq Ul Islam
+      orcid: "https://orcid.org/0009-0001-3740-3386"
+  status: submitted
